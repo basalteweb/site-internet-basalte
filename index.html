@@ -1165,6 +1165,45 @@
         flex-direction:column;
       }
     }
+
+    /* Références clients — styles isolés */
+    .trust-section{scroll-margin-top:100px}
+    .trust-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:18px;
+    }
+    .trust-reference{
+      display:flex;
+      flex-direction:column;
+      align-items:flex-start;
+      padding:clamp(22px,3vw,34px);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      background:linear-gradient(145deg,rgba(141,182,63,.075),rgba(255,255,255,.025));
+      min-width:0;
+    }
+    .trust-type{
+      color:var(--green2);
+      font-size:11px;
+      letter-spacing:.09em;
+      text-transform:uppercase;
+      font-weight:900;
+      margin-bottom:16px;
+    }
+    .trust-reference h3{
+      font-size:clamp(24px,3vw,34px);
+      line-height:1.13;
+      letter-spacing:-.035em;
+      margin-bottom:8px;
+    }
+    .trust-location{font-size:13px;color:var(--muted);margin-bottom:18px}
+    .trust-description{color:var(--muted);margin-bottom:22px;max-width:48ch}
+    .trust-end{margin-top:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .trust-link{color:var(--green2);font-weight:800;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+    .trust-link:focus-visible{outline:2px solid var(--green2);outline-offset:5px}
+    .trust-status{color:var(--muted);font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+    @media (max-width:640px){.trust-grid{grid-template-columns:1fr}}
   </style>
 </head>
 
@@ -1332,6 +1371,40 @@
             </div>
           </div>
         </article>
+      </div>
+    </section>
+
+
+    <section id="confiance" class="trust-section" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Nos références</p>
+            <h2 id="trust-title">Ils nous ont fait confiance.</h2>
+          </div>
+          <p>Des projets locaux, des univers différents et une même ambition : créer une présence en ligne à la hauteur de chaque structure.</p>
+        </div>
+        <div class="trust-grid">
+          <article class="trust-reference">
+            <p class="trust-type">Commerce de proximité</p>
+            <h3>STOOM</h3>
+            <p class="trust-location">Clermont-Ferrand · Puy-de-Dôme</p>
+            <p class="trust-description">Création d’un site vitrine Signature avec catalogue, présentation des services et parcours mobile adapté aux clients de la boutique.</p>
+            <div class="trust-end">
+              <a class="trust-link" href="#realisation-stoom">Découvrir la réalisation</a>
+              <span class="trust-status">Site en ligne</span>
+            </div>
+          </article>
+          <article class="trust-reference">
+            <p class="trust-type">Association</p>
+            <h3>La Maison des Parents</h3>
+            <p class="trust-location">Clermont-Ferrand · Puy-de-Dôme</p>
+            <p class="trust-description">Refonte du site internet pour mieux présenter la maison, sa mission d’accueil des familles et ses partenaires, avec une navigation claire et chaleureuse.</p>
+            <div class="trust-end">
+              <span class="trust-status">Refonte en cours</span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
