@@ -186,3 +186,14 @@ footer .legal{font-size:12px;color:var(--soft)}
   .btn,.topbar,.menu a{transition:none}
   .btn:hover{transform:none}
 }
+
+/* Pictogrammes de contenu, même dessin vectoriel sur toutes les pages. */
+.bw-picto{display:block;width:21px;height:21px;flex-shrink:0;pointer-events:none}
+main .bw-picto-badge{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border:1px solid rgba(179,223,104,.31);border-radius:11px;background:rgba(141,182,63,.095);color:var(--green-light,#b3df68);line-height:1}
+main .focus-item .bw-picto-badge{width:42px;height:42px}
+main .process-number.bw-picto-badge,main .contact-start-steps li>span.bw-picto-badge{width:34px;height:34px;flex-basis:34px;border-radius:10px}
+main .process-number .bw-picto,main .contact-start-steps .bw-picto{width:19px;height:19px}
+main .testimonial .quote.bw-picto-badge{margin-bottom:16px;width:44px;height:44px}
+main .method-item>span.bw-picto-badge{width:40px;height:40px;border-radius:11px;margin-bottom:16px}
+main .principle-number.bw-picto-label{display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:0;width:auto;height:auto;letter-spacing:.1em;color:var(--green-light,#b3df68)}
+main .bw-step-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);border:0}
