@@ -197,3 +197,14 @@ main .testimonial .quote.bw-picto-badge{margin-bottom:16px;width:44px;height:44p
 main .method-item>span.bw-picto-badge{width:40px;height:40px;border-radius:11px;margin-bottom:16px}
 main .principle-number.bw-picto-label{display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:0;width:auto;height:auto;letter-spacing:.1em;color:var(--green-light,#b3df68)}
 main .bw-step-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);border:0}
+
+/* Pictos compacts : tailles bornées, indépendantes de la largeur des cartes. */
+main svg.bw-picto{display:block;width:18px!important;height:18px!important;max-width:18px;max-height:18px;flex:0 0 18px;stroke-width:1.55;pointer-events:none}
+main .bw-picto-badge{display:inline-flex!important;align-items:center;justify-content:center;box-sizing:border-box;width:36px!important;height:36px!important;max-width:36px;max-height:36px;flex-shrink:0;border:1px solid rgba(179,223,104,.19);border-radius:9px;background:rgba(141,182,63,.065);color:#aed46e;line-height:1}
+main .focus-item .bw-picto-badge{width:36px!important;height:36px!important}
+main .process-number.bw-picto-badge,main .contact-start-steps li>span.bw-picto-badge{width:34px!important;height:34px!important;flex-basis:34px}
+main .testimonial .quote.bw-picto-badge{margin-bottom:14px}
+main .method-item>span.bw-picto-badge{margin-bottom:13px}
+main .principle-number.bw-picto-label{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:11px;font-weight:800;letter-spacing:.1em;background:none;border:0;width:auto;height:auto}
+main .bw-picto-label .bw-picto-badge{width:32px!important;height:32px!important;flex-basis:32px}
+main .bw-picto-label svg.bw-picto{width:17px!important;height:17px!important;max-width:17px;max-height:17px;flex-basis:17px}
