@@ -1217,6 +1217,55 @@
       .topbar .nav{gap:16px}
       .topbar .menu a.btn{padding:12px 16px}
     }
+
+    /* Démonstration responsive : maquette HTML/CSS, sans iframe ni script. */
+    .hero-showcase{position:relative;min-width:0;padding:20px;border:1px solid rgba(255,255,255,.17);border-radius:26px;background:linear-gradient(145deg,rgba(18,25,19,.93),rgba(7,10,8,.95));box-shadow:0 28px 75px rgba(0,0,0,.5),0 0 35px rgba(141,182,63,.10)}
+    .showcase-label{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:#d9e3d4;margin:0 0 17px}
+    .showcase-dot{width:7px;height:7px;border-radius:50%;background:var(--green2);box-shadow:0 0 12px rgba(167,214,74,.7)}
+    .showcase-stage{position:relative;min-width:0;padding:0 12% 25px 0}
+    .showcase-desktop{border:1px solid #444d46;border-radius:13px;overflow:hidden;background:#151b18;box-shadow:0 16px 35px rgba(0,0,0,.5)}
+    .showcase-browser{height:27px;display:flex;gap:4px;align-items:center;padding:0 9px;background:#222924}
+    .showcase-browser>i{width:5px;height:5px;border-radius:50%;background:#68746a;flex:none}
+    .showcase-browser>div{display:flex;justify-content:center;align-items:center;gap:3px;background:#151a16;border-radius:4px;margin:0 8px;flex:1;font-size:8px;line-height:16px;color:#c3ccc2}
+    .showcase-browser svg{width:10px;height:10px}
+    .showcase-site{background:#f5f4ed;color:#243021}
+    .showcase-site-nav{height:38px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:6px;white-space:nowrap;overflow:hidden}
+    .showcase-site-nav b{font-size:8px;display:flex;align-items:center;gap:3px;letter-spacing:.045em}
+    .showcase-site-nav b span,.showcase-phone-nav b span{color:#648530}
+    .showcase-site-nav svg{width:17px;height:17px;color:#648530}
+    .showcase-site-nav small{font-size:7px;color:#52614f}
+    .showcase-site-hero{position:relative;min-height:204px;padding:26px 15px 20px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:white;background:linear-gradient(90deg,rgba(12,21,14,.86),rgba(12,21,14,.45)),url("assets/images/exemple-couvreur.webp") center/cover no-repeat}
+    .showcase-site-kicker{font-size:8px;letter-spacing:.12em;font-weight:850;color:#c7e59c;margin-bottom:8px}
+    .showcase-site-title{font-size:clamp(20px,2.4vw,36px);line-height:1.04;font-weight:900;letter-spacing:-.04em}
+    .showcase-site-copy{font-size:9px;color:#f0f3ed;margin:10px 0 14px}
+    .showcase-site-cta{font-size:9px;font-weight:850;color:#182214;background:#d3e6ac;border-radius:4px;padding:7px 10px}
+    .showcase-site-cta span{margin-left:4px}
+    .showcase-site-services{padding:12px 10px 15px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+    .showcase-site-services>div{background:white;border:1px solid #e3e5dc;border-radius:6px;padding:9px 5px}
+    .showcase-site-services i{display:block;width:13px;height:13px;border:2px solid #779b46;border-radius:4px;margin-bottom:5px}
+    .showcase-site-services b{display:block;font-size:9px}
+    .showcase-site-services div>span{display:block;height:3px;width:75%;background:#d9ded3;margin-top:5px;border-radius:2px}
+    .showcase-phone{position:absolute;width:31%;right:0;bottom:0;padding:5px;border:1px solid #637061;border-radius:21px;background:linear-gradient(145deg,#404941,#111713);box-shadow:0 13px 30px rgba(0,0,0,.65)}
+    .showcase-phone-screen{border-radius:15px;overflow:hidden;position:relative;background:#f5f4ed;color:#243021}
+    .showcase-phone-camera{position:absolute;top:3px;left:36%;width:28%;height:4px;border-radius:4px;background:#111713;z-index:1}
+    .showcase-phone-nav{height:33px;padding:7px 7px 0;display:flex;align-items:center;justify-content:space-between}
+    .showcase-phone-nav b{font-size:7px;letter-spacing:-.02em}
+    .showcase-phone-nav i{font-style:normal;font-size:10px;color:#52614f}
+    .showcase-phone-hero{min-height:130px;padding:13px 8px;background:linear-gradient(0deg,rgba(12,21,14,.9),rgba(12,21,14,.5)),url("assets/images/exemple-couvreur.webp") 54% center/cover;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .showcase-phone-hero small{font-size:6px;letter-spacing:.06em;font-weight:800;color:#c7e59c;margin-bottom:7px}
+    .showcase-phone-hero>b{font-size:clamp(11px,1.3vw,17px);line-height:1.13;letter-spacing:-.035em}
+    .showcase-phone-hero>div{background:#d3e6ac;color:#182214;padding:5px 4px;margin-top:10px;border-radius:3px;font-size:6px;font-weight:900}
+    .showcase-phone-content{padding:8px;display:grid;gap:4px;font-size:7px}
+    .showcase-phone-content>b{font-size:9px;margin-bottom:2px}
+    .showcase-phone-content>div{padding:5px;border:1px solid #e0e4d8;background:white;border-radius:3px;display:flex;justify-content:space-between}
+    .showcase-phone-call{background:#526e32;color:white;text-align:center;padding:7px;font-size:7px;font-weight:800}
+    .showcase-footer{margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+    .showcase-footer strong{display:block;font-size:16px;line-height:1.2;letter-spacing:-.025em}
+    .showcase-footer p{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.45}
+    .showcase-footer .btn{flex:none;padding:12px 13px;gap:6px;font-size:11px;white-space:nowrap}
+    @media(min-width:641px) and (max-width:980px){.hero-showcase{max-width:620px;margin-inline:auto}.showcase-site-hero{min-height:250px}.showcase-site-title{font-size:35px}.showcase-phone-hero>b{font-size:17px}}
+    @media(max-width:640px){.hero-showcase{padding:14px;border-radius:20px}.showcase-label{margin-bottom:13px;font-size:10px}.showcase-stage{padding-bottom:18px}.showcase-site-hero{min-height:160px;padding:18px 10px}.showcase-site-title{font-size:23px}.showcase-site-nav small{display:none}.showcase-phone{border-radius:16px;padding:4px;width:32%}.showcase-phone-screen{border-radius:11px}.showcase-phone-hero{min-height:94px;padding:9px 5px}.showcase-phone-content{padding:5px}.showcase-phone-content>div{padding:3px}.showcase-phone-nav{padding:5px 4px 0;height:26px}.showcase-footer{flex-direction:column;align-items:stretch;margin-top:18px}.showcase-footer .btn{width:100%}}
+    @media(max-width:360px){.showcase-site-title{font-size:19px}.showcase-site-services b{font-size:7px}.showcase-phone-nav b{font-size:6px}.showcase-phone-hero>b{font-size:10px}}
 </style>
 </head>
 
@@ -1296,19 +1345,39 @@
         <div class="hero-visual-column">
           <div class="hero-mobile-visual" aria-hidden="true"></div>
 
-          <div class="mockup" aria-label="Exemple de site vitrine BASALTE-WEB">
-            <div class="screen">
-            <div class="screen-card">
-              <h2>Un site qui présente clairement votre métier.</h2>
-              <p>Services, zone d’intervention, réalisations, avis, formulaire de contact et appel direct.</p>
-              <a href="exemples.html" class="btn primary">Voir un exemple</a>
-            </div>
-          </div>
-            <div class="mini-device">
-              <div class="mini-device-inner">
-                Version mobile
-                <span>soignée</span>
+          <div class="hero-showcase">
+            <div class="showcase-label"><span class="showcase-dot" aria-hidden="true"></span> Aperçu d’un site vitrine</div>
+            <div class="showcase-stage" aria-hidden="true">
+              <div class="showcase-desktop">
+                <div class="showcase-browser"><i></i><i></i><i></i><div><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="7" width="8" height="6" rx="1"/><path d="M6 7V5a2 2 0 0 1 4 0v2"/></svg> Votre site professionnel</div></div>
+                <div class="showcase-site">
+                  <div class="showcase-site-nav"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 3l10 9M6 10v10h12V10M10 20v-6h4v6"/></svg> ATELIER<span>TOITURE</span></b><small>Accueil &nbsp; Services &nbsp; Contact</small></div>
+                  <div class="showcase-site-hero">
+                    <div class="showcase-site-kicker">ARTISAN DE PROXIMITÉ</div>
+                    <div class="showcase-site-title">Un toit solide.<br>Un travail soigné.</div>
+                    <div class="showcase-site-copy">Couverture · Rénovation · Entretien</div>
+                    <div class="showcase-site-cta">Demander un devis <span>↗</span></div>
+                  </div>
+                  <div class="showcase-site-services">
+                    <div><i></i><b>Couverture</b><span></span></div>
+                    <div><i></i><b>Rénovation</b><span></span></div>
+                    <div><i></i><b>Entretien</b><span></span></div>
+                  </div>
+                </div>
               </div>
+              <div class="showcase-phone">
+                <div class="showcase-phone-screen">
+                  <div class="showcase-phone-camera"></div>
+                  <div class="showcase-phone-nav"><b>ATELIER<span>TOITURE</span></b><i>☰</i></div>
+                  <div class="showcase-phone-hero"><small>ARTISAN LOCAL</small><b>Un toit solide.<br>Un travail soigné.</b><div>Demander un devis ↗</div></div>
+                  <div class="showcase-phone-content"><b>Nos services</b><div>Couverture <span>›</span></div><div>Rénovation <span>›</span></div><div>Entretien <span>›</span></div></div>
+                  <div class="showcase-phone-call">Nous contacter</div>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-footer">
+              <div><strong>Un site. Tous les écrans.</strong><p>Une expérience professionnelle, sur ordinateur comme sur mobile.</p></div>
+              <a href="exemples.html" class="btn primary">Voir les exemples <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
