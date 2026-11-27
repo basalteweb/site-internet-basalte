@@ -517,6 +517,33 @@
     .association-terms .btn{text-align:center;white-space:normal}
     .association-reference{color:var(--green-light,#a7d64a);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
     @media(max-width:780px){.association-offer{grid-template-columns:1fr}.association-terms{padding:20px}}
+
+    /* Halo vert premium réservé à l’engagement associatif. */
+    #associations .association-offer{
+      position:relative;
+      isolation:isolate;
+      border-color:rgba(167,214,74,.68);
+      background:radial-gradient(ellipse at 0% 0%,rgba(141,182,63,.15),transparent 64%),linear-gradient(145deg,#151b14,#101310 70%);
+      box-shadow:0 18px 50px rgba(0,0,0,.32),0 0 0 1px rgba(167,214,74,.10) inset,0 0 22px rgba(167,214,74,.19),0 0 64px rgba(141,182,63,.12);
+    }
+    #associations .association-offer::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      border-radius:inherit;
+      pointer-events:none;
+      box-shadow:inset 0 1px 0 rgba(206,245,140,.35),inset 0 0 30px rgba(141,182,63,.055);
+    }
+    @media (hover:hover) and (prefers-reduced-motion:no-preference){
+      #associations .association-offer{transition:box-shadow .3s ease,border-color .3s ease}
+      #associations .association-offer:hover{
+        border-color:rgba(167,214,74,.85);
+        box-shadow:0 18px 50px rgba(0,0,0,.32),0 0 0 1px rgba(167,214,74,.12) inset,0 0 30px rgba(167,214,74,.26),0 0 76px rgba(141,182,63,.15);
+      }
+    }
+    @media(max-width:640px){
+      #associations .association-offer{box-shadow:0 12px 30px rgba(0,0,0,.25),0 0 16px rgba(167,214,74,.18),0 0 38px rgba(141,182,63,.10)}
+    }
 </style>
 </head>
 
