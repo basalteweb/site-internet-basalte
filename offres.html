@@ -481,7 +481,20 @@
         margin-top:24px;
       }
     }
-  </style>
+  
+    /* Navigation : passage au menu mobile avant que les liens ne débordent. */
+    @media (min-width:981px) and (max-width:1180px){
+      .topbar .burger{display:block}
+      .topbar .menu{position:absolute;left:18px;right:18px;top:82px;display:none;flex-direction:column;align-items:flex-start;gap:18px;background:#070907;border:1px solid var(--line);border-radius:18px;padding:22px}
+      .topbar .menu.open{display:flex}
+      .topbar .menu a.active:after{display:none}
+    }
+    @media (min-width:1181px){
+      .topbar .menu{gap:17px;font-size:13px}
+      .topbar .nav{gap:16px}
+      .topbar .menu a.btn{padding:12px 16px}
+    }
+</style>
 </head>
 
 <body>
@@ -503,6 +516,7 @@
         <a href="index.html">Accueil</a>
         <a href="offres.html" class="active">Offres & Tarifs</a>
         <a href="exemples.html">Exemples</a>
+        <a href="realisations.html">Nos réalisations</a>
         <a href="secteurs.html">Secteurs</a>
         <a href="a-propos.html">À propos</a>
         <a href="faq.html">FAQ</a>
@@ -860,6 +874,7 @@
           <a href="index.html">Accueil</a>
           <a href="offres.html">Offres & Tarifs</a>
           <a href="exemples.html">Exemples</a>
+        <a href="realisations.html">Nos réalisations</a>
           <a href="secteurs.html">Secteurs</a>
           <a href="a-propos.html">À propos</a>
           <a href="faq.html">FAQ</a>

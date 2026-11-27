@@ -1204,7 +1204,20 @@
     .trust-link:focus-visible{outline:2px solid var(--green2);outline-offset:5px}
     .trust-status{color:var(--muted);font-size:13px;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
     @media (max-width:640px){.trust-grid{grid-template-columns:1fr}}
-  </style>
+  
+    /* Navigation : passage au menu mobile avant que les liens ne débordent. */
+    @media (min-width:981px) and (max-width:1180px){
+      .topbar .burger{display:block}
+      .topbar .menu{position:absolute;left:18px;right:18px;top:82px;display:none;flex-direction:column;align-items:flex-start;gap:18px;background:#070907;border:1px solid var(--line);border-radius:18px;padding:22px}
+      .topbar .menu.open{display:flex}
+      .topbar .menu a.active:after{display:none}
+    }
+    @media (min-width:1181px){
+      .topbar .menu{gap:17px;font-size:13px}
+      .topbar .nav{gap:16px}
+      .topbar .menu a.btn{padding:12px 16px}
+    }
+</style>
 </head>
 
 <body>
@@ -1229,6 +1242,7 @@
         <a href="index.html" class="active">Accueil</a>
         <a href="offres.html">Offres & Tarifs</a>
         <a href="exemples.html">Exemples</a>
+        <a href="realisations.html">Nos réalisations</a>
         <a href="secteurs.html">Secteurs</a>
         <a href="a-propos.html">À propos</a>
         <a href="faq.html">FAQ</a>
@@ -1377,33 +1391,15 @@
 
     <section id="confiance" class="trust-section" aria-labelledby="trust-title">
       <div class="container">
-        <div class="section-title">
-          <div>
-            <p class="eyebrow">Nos références</p>
-            <h2 id="trust-title">Ils nous ont fait confiance.</h2>
+        <div class="focus-card large">
+          <div class="section-title" style="margin-bottom:18px">
+            <div>
+              <p class="eyebrow">Nos références</p>
+              <h2 id="trust-title">Ils nous ont fait confiance.</h2>
+            </div>
+            <p>Découvrez nos projets réels, de STOOM à la Maison des Parents, et le travail accompli pour chaque structure.</p>
           </div>
-          <p>Des projets locaux, des univers différents et une même ambition : créer une présence en ligne à la hauteur de chaque structure.</p>
-        </div>
-        <div class="trust-grid">
-          <article class="trust-reference">
-            <p class="trust-type">Commerce de proximité</p>
-            <h3>STOOM</h3>
-            <p class="trust-location">Clermont-Ferrand · Puy-de-Dôme</p>
-            <p class="trust-description">Création d’un site vitrine Signature avec catalogue, présentation des services et parcours mobile adapté aux clients de la boutique.</p>
-            <div class="trust-end">
-              <a class="trust-link" href="#realisation-stoom">Découvrir la réalisation</a>
-              <span class="trust-status">Site en ligne</span>
-            </div>
-          </article>
-          <article class="trust-reference">
-            <p class="trust-type">Association</p>
-            <h3>La Maison des Parents</h3>
-            <p class="trust-location">Clermont-Ferrand · Puy-de-Dôme</p>
-            <p class="trust-description">Refonte du site internet pour mieux présenter la maison, sa mission d’accueil des familles et ses partenaires, avec une navigation claire et chaleureuse.</p>
-            <div class="trust-end">
-              <span class="trust-status">Refonte en cours</span>
-            </div>
-          </article>
+          <a class="btn primary" href="realisations.html">Découvrir nos réalisations</a>
         </div>
       </div>
     </section>
@@ -1660,7 +1656,7 @@
 
             <div class="signature-actions">
               <a href="https://stoom.fr/" target="_blank" rel="noopener noreferrer" class="btn primary">Voir le site STOOM</a>
-              <a href="exemples.html" class="btn secondary">Voir les réalisations</a>
+              <a href="realisations.html" class="btn secondary">Voir les réalisations</a>
             </div>
           </div>
         </article>
@@ -1711,6 +1707,7 @@
           <a href="index.html">Accueil</a>
           <a href="offres.html">Offres & Tarifs</a>
           <a href="exemples.html">Exemples</a>
+        <a href="realisations.html">Nos réalisations</a>
           <a href="secteurs.html">Secteurs</a>
           <a href="a-propos.html">À propos</a>
           <a href="faq.html">FAQ</a>
