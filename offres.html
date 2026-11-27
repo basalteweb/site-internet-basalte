@@ -494,6 +494,29 @@
       .topbar .nav{gap:16px}
       .topbar .menu a.btn{padding:12px 16px}
     }
+
+    /* Engagement associatif : encart indépendant des offres commerciales */
+    #associations{scroll-margin-top:100px}
+    .association-offer{
+      display:grid;
+      grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);
+      gap:clamp(22px,4vw,48px);
+      align-items:center;
+      padding:clamp(24px,4vw,44px);
+      border:1px solid rgba(141,182,63,.42);
+      border-radius:28px;
+      background:radial-gradient(ellipse at 0% 0%,rgba(141,182,63,.12),transparent 65%),linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.02));
+      box-shadow:var(--shadow-soft);
+    }
+    .association-offer h2{font-size:clamp(28px,3.8vw,42px);line-height:1.12;letter-spacing:-.035em;margin-bottom:16px}
+    .association-offer p:not(.eyebrow){color:var(--muted);margin-bottom:14px;max-width:65ch}
+    .association-offer p:last-child{margin-bottom:0}
+    .association-terms{padding:24px;border:1px solid var(--line);border-radius:20px;background:rgba(0,0,0,.2);display:grid;gap:14px}
+    .association-terms strong{color:var(--green-light,#a7d64a);font-size:22px;line-height:1.2}
+    .association-terms p{font-size:14px;margin:0!important}
+    .association-terms .btn{text-align:center;white-space:normal}
+    .association-reference{color:var(--green-light,#a7d64a);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+    @media(max-width:780px){.association-offer{grid-template-columns:1fr}.association-terms{padding:20px}}
 </style>
 </head>
 
@@ -726,6 +749,27 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+
+    <section id="associations" aria-labelledby="association-title">
+      <div class="container">
+        <article class="association-offer">
+          <div>
+            <p class="eyebrow">Notre engagement local</p>
+            <h2 id="association-title">BASALTE-WEB s’engage auprès des associations de la région.</h2>
+            <p>Les associations font vivre nos territoires, créent du lien et accompagnent ceux qui en ont besoin. Parce que leurs moyens ne sont pas toujours à la hauteur de leurs ambitions, BASALTE-WEB souhaite leur rendre le numérique plus accessible.</p>
+            <p>Nous proposons des <strong>tarifs préférentiels aux associations d’Auvergne-Rhône-Alpes</strong> pour la création ou la refonte de leur site internet, sans compromis sur la qualité de réalisation.</p>
+            <p>Chaque projet est étudié individuellement, selon les besoins et les moyens de l’association.</p>
+          </div>
+          <div class="association-terms">
+            <strong>Un tarif adapté à votre association</strong>
+            <p>Sur devis personnalisé, pour valoriser votre mission, vos actions et vos partenaires tout en respectant votre budget.</p>
+            <a href="devis.html" class="btn primary" data-track="cta_devis_association">Demander un devis associatif</a>
+            <a href="realisations.html#maison-des-parents" class="association-reference">Découvrir notre projet pour la Maison des Parents</a>
+          </div>
+        </article>
       </div>
     </section>
 
