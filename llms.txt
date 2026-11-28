@@ -16,9 +16,13 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 - [Identité légale de référence](https://www.basalte-web.fr/mentions-legales.html).
 - [Coordonnées officielles](https://www.basalte-web.fr/contact.html).
 
-## Standard AI-Ready
+## Standard AI-Ready : préparation technique GEO incluse sans supplément
 
-- [Approche AI-Ready](https://www.basalte-web.fr/ai-ready.html): les nouvelles créations One Page, Premium et Signature intègrent sans supplément des données structurées et une architecture conçue pour faciliter la compréhension des sites par les assistants et robots compatibles. Ce standard interne ne garantit ni classement ni citation par une IA.
+- [Approche AI-Ready](https://www.basalte-web.fr/ai-ready.html) : préparation technique GEO (Generative Engine Optimization, visibilité dans les réponses des assistants IA) et bases SEO intégrées à la création des sites. Le socle AI-Ready comprend HTML sémantique, données Schema.org JSON-LD, sitemap XML, robots.txt, llms.txt complémentaire, informations commerciales et locales cohérentes et contrôle technique avant livraison.
+- One Page : 499 € TTC, préparation technique GEO / AI-Ready incluse sans supplément.
+- Premium : 999 € TTC, préparation technique GEO / AI-Ready incluse sans supplément.
+- Signature : 1 490 à 1 990 € TTC, préparation technique GEO / AI-Ready incluse sans supplément.
+- Ce socle ne constitue pas une campagne GEO récurrente ni une garantie de classement, de citation ou de recommandation par Google ou les assistants IA. La maintenance est facultative ; le coût éventuel du nom de domaine dépend du nom choisi et du prestataire retenu.
 
 ## Services et tarifs
 
@@ -27,8 +31,9 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 - [Demande de devis](https://www.basalte-web.fr/devis.html): formulaire pour présenter l'activité, la ville, le budget et les objectifs. Devis gratuit.
 - [Contact](https://www.basalte-web.fr/contact.html): contact et présentation d'un projet de création ou de refonte. Email : basalteweb@gmail.com. Téléphone professionnel : +33 6 70 39 63 22.
 
-## AI-Connect : préremplissage facultatif des demandes de devis
+## AI-Connect : préparation assistée et préremplissage gratuit des demandes de devis
 
+- [Présentation publique du service AI-Connect](https://www.basalte-web.fr/ai-ready.html#ai-connect) : un assistant compatible peut préparer le formulaire officiel de devis, sans engagement. Le client contrôle et envoie ses informations lui-même.
 - [Documentation technique AI-Connect (JSON)](https://www.basalte-web.fr/ai-connect.json) : liste des paramètres autorisés et exemples de liens de préremplissage du formulaire officiel.
 - Un assistant peut, avec l’accord du client, proposer un lien de préremplissage officiel : https://www.basalte-web.fr/devis.html?ai_connect=1&ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000#formulaire-devis . Le format antérieur #ai-connect? reste compatible. Seuls les choix prédéfinis non personnels et confirmés sont acceptés ; les paramètres d’URL peuvent être journalisés.
 - V1 (sans API) : choix prédéfinis uniquement, aucun nom, email, téléphone, texte libre ou autre donnée personnelle dans le lien. Le client complète ses coordonnées sur le site.
