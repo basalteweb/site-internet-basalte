@@ -293,11 +293,11 @@
             <p>Remplissez les informations principales. La demande sera envoyée directement à basalteweb@gmail.com.</p>
           </div>
 
-          <form id="bw-devis-form" action="https://formsubmit.co/basalteweb@gmail.com" method="POST">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_subject" value="Nouvelle demande de devis BASALTE-WEB">
-            <input type="hidden" name="_next" value="https://www.basalte-web.fr/merci.html">
-            <input type="hidden" name="_template" value="table">
+          <form data-bw-source="devis" id="bw-devis-form" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+
+
+
 
             <div class="field-group">
               <label class="field-label" for="nom">Nom et prénom</label>
@@ -435,12 +435,13 @@
             </div>
 
             <div class="submit-line">
-              <button class="btn primary" type="submit" data-track="envoi_formulaire_devis">Envoyer ma demande</button>
+              <button disabled  class="btn primary" type="submit" data-track="envoi_formulaire_devis">Envoyer ma demande</button>
               <p class="privacy-note">
                 Votre demande est envoyée à basalteweb@gmail.com. Les informations servent uniquement à vous répondre
                 et à préparer une proposition adaptée.
               </p>
             </div>
+          <noscript><p>Activez JavaScript pour envoyer votre demande ou écrivez-nous à <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>.</p></noscript>
           </form>
         </div>
 
@@ -555,5 +556,6 @@
 
   <script src="assets/js/script.js"></script>
   <script src="assets/js/ai-connect.js?v=1"></script>
+  <script src="/assets/js/bw-forms.js?v=1"></script>
 </body>
 </html>
