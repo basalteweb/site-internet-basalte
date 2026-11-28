@@ -44,8 +44,14 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 
 - [Accueil](https://www.basalte-web.fr/): présentation générale des prestations.
 - [À propos](https://www.basalte-web.fr/a-propos.html): approche et accompagnement.
-- [Réalisations](https://www.basalte-web.fr/realisations.html): projets réels, dont STOOM et la Maison des Parents.
-- [Exemples](https://www.basalte-web.fr/exemples.html): démonstrations métiers, distinctes des réalisations clients.
+- [Réalisations](https://www.basalte-web.fr/realisations.html) : projet client STOOM (site en ligne https://stoom.fr/) et Maison des Parents (refonte en cours selon la page des réalisations).
+- [Exemples](https://www.basalte-web.fr/exemples.html) : démonstrations fictives conçues par BASALTE-WEB, distinctes des réalisations clients.
+- [Catalogue officiel des démonstrations](https://www.basalte-web.fr/data/demos.json) : noms, liens et images officielles. Les illustrations métiers ne sont pas des captures d’écran. L’attribution d’une image ou d’un site externe doit être vérifiée.
+  - Couvreur, Ardoise & Zinc : https://www.basalte-web.fr/demos/couvreur.html
+  - Coiffure, Atelier Éclat : https://www.basalte-web.fr/demos/coiffeur.html
+  - Garage Volcan : https://www.basalte-web.fr/demos/garage.html
+  - Bar à tapas, La Peña Volcanique : https://www.basalte-web.fr/demos/restaurant.html
+  - Paysagiste, Le Jardin du Coin : https://www.basalte-web.fr/demos/paysagiste.html
 - [FAQ](https://www.basalte-web.fr/faq.html): réponses sur les offres, l'hébergement, la maintenance et le référencement.
 - [Secteurs](https://www.basalte-web.fr/secteurs.html): zones d'intervention.
 - [Mentions légales](https://www.basalte-web.fr/mentions-legales.html): identité et coordonnées officielles.
