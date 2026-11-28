@@ -1,14 +1,15 @@
 /* AI-Connect V2. Charger avant toute balise d'analyse. Aucun stockage local ni envoi automatique. */
 (function(){
 "use strict";
-const token=new URLSearchParams(location.search).get("draft")||"";
-try{history.replaceState(history.state,"",location.pathname+"#formulaire-devis");}catch(_){return;}
+const token=new URLSearchParams(location.search).get("draft")||(/^#draft=([A-Za-z0-9_-]{43})$/.exec(location.hash)||[])[1]||"";
+try{history.replaceState(history.state,"",location.pathname+(/^[A-Za-z0-9_-]{43}$/.test(token)?"#draft="+token:"#formulaire-devis"));}catch(_){return;}
 const endpoint="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-ai-connect/redeem";
 async function apply(){
  const form=document.getElementById("bw-devis-form");if(!form)return;
  const status=document.createElement("p");status.setAttribute("role","status");
  status.style.cssText="grid-column:1/-1;padding:14px 16px;border:1px solid #79934a;border-radius:12px;background:#1f2c19;color:#d4edaf;font-size:.95rem;margin:0 0 10px";form.prepend(status);
  if(!/^[A-Za-z0-9_-]{43}$/.test(token)){status.textContent="Aucun lien de brouillon valide. Vous pouvez remplir votre demande manuellement.";return;}
+ form.dataset.bwDraftToken=token;
  status.textContent="Chargement de votre brouillon sécurisé…";
  const section=document.getElementById("formulaire-devis");if(section)requestAnimationFrame(()=>{section.style.scrollMarginTop="100px";section.scrollIntoView({block:"start"});});
  // Ne pas écraser une saisie effectuée par le visiteur pendant le chargement.
@@ -45,8 +46,8 @@ async function apply(){
    const text=combined.length<=3000?combined:original;
    if(text){msg.value=text;count++;}
   }
-  status.textContent=count?"Votre brouillon a été prérempli. Relisez et complétez les champs manquants avant d'envoyer votre demande. Rien n'a été envoyé.":"Votre brouillon n'a ajouté aucun champ. Vérifiez vos informations avant l'envoi.";
- }catch(_){status.textContent="Impossible de charger ce brouillon. Le lien a peut-être expiré ou a déjà été utilisé. Vous pouvez remplir le formulaire manuellement ou demander un nouveau lien à votre assistant.";}
+  status.textContent=count?"Votre brouillon a été prérempli. Relisez et complétez les champs manquants avant d'envoyer votre demande. Rien n'a été envoyé. Vous pouvez rouvrir votre lien jusqu’à son expiration.":"Votre brouillon n'a ajouté aucun champ. Vérifiez vos informations avant l'envoi.";
+ }catch(_){status.textContent="Impossible de charger ce brouillon. Le lien a peut-être expiré ou la demande a déjà été envoyée. Demandez un nouveau lien à votre assistant ou ouvrez le formulaire de devis classique.";}
 }
 function visible(){if(document.visibilityState==="visible"&&!document.prerendering){document.removeEventListener("visibilitychange",visible);document.removeEventListener("prerenderingchange",visible);apply();}else{document.addEventListener("visibilitychange",visible);document.addEventListener("prerenderingchange",visible);}}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",visible,{once:true});else visible();
