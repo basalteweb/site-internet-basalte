@@ -41,37 +41,123 @@
   <link rel="stylesheet" href="assets/css/style.css" />
 
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question",
-        "name":"BASALTE-WEB crée-t-il des sites e-commerce ?",
-        "acceptedAnswer":{"@type":"Answer","text":"Non. BASALTE-WEB se concentre sur la création de sites vitrines pour artisans, commerçants et indépendants."}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.basalte-web.fr/#business",
+      "name": "BASALTE-WEB",
+      "url": "https://www.basalte-web.fr/",
+      "description": "BASALTE-WEB est une activité indépendante de création et de refonte de sites internet vitrines basée à Durtol (63830), dans le Puy-de-Dôme, pour les artisans, commerçants, indépendants et associations.",
+      "logo": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
+      "image": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
+      "areaServed": [
+        "Durtol",
+        "Clermont-Ferrand",
+        "Riom",
+        "Thiers",
+        "Chamalières",
+        "Aubière",
+        "Cournon-d'Auvergne",
+        "Beaumont",
+        "Cébazat",
+        "Gerzat",
+        "Mozac",
+        "Volvic",
+        "Lezoux",
+        "Puy-de-Dôme"
+      ],
+      "email": "basalteweb@gmail.com",
+      "telephone": "+33670396322",
+      "priceRange": "499 € – 1990 € pour la création de sites",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Demandes commerciales",
+        "email": "basalteweb@gmail.com",
+        "telephone": "+33670396322",
+        "url": "https://www.basalte-web.fr/contact.html",
+        "availableLanguage": "fr"
       },
-      {
-        "@type":"Question",
-        "name":"Combien coûte un site vitrine BASALTE-WEB ?",
-        "acceptedAnswer":{"@type":"Answer","text":"Les offres commencent à 499 € pour un site One Page, 999 € pour un site Premium et entre 1490 € et 1990 € pour une offre Signature."}
+      "hasOfferCatalog": {
+        "@id": "https://www.basalte-web.fr/offres.html#catalogue"
       },
-      {
-        "@type":"Question",
-        "name":"La maintenance est-elle obligatoire ?",
-        "acceptedAnswer":{"@type":"Answer","text":"Non, la maintenance n’est pas obligatoire. Elle peut être proposée autour de 14,90 € par mois pour garder le site propre et à jour."}
+      "legalName": "Arnaud BLANC, Entrepreneur individuel (EI)",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SIREN",
+        "value": "842782724"
       },
-      {
-        "@type":"Question",
-        "name":"Le site est-il adapté au mobile ?",
-        "acceptedAnswer":{"@type":"Answer","text":"Oui. Les sites BASALTE-WEB sont pensés mobile first, avec une attention particulière à l’affichage smartphone et Safari iPhone."}
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Durtol",
+        "postalCode": "63830",
+        "addressRegion": "Auvergne-Rhône-Alpes",
+        "addressCountry": "FR"
       },
-      {
-        "@type":"Question",
-        "name":"BASALTE-WEB travaille-t-il le SEO local ?",
-        "acceptedAnswer":{"@type":"Answer","text":"Oui. Les sites sont structurés avec les bases SEO locales pour Clermont-Ferrand, Riom, Thiers et alentours."}
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.basalte-web.fr/a-propos.html#fondateur",
+        "name": "Arnaud BLANC"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.basalte-web.fr/#website",
+      "url": "https://www.basalte-web.fr/",
+      "name": "BASALTE-WEB",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://www.basalte-web.fr/#business"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "BASALTE-WEB crée-t-il des sites e-commerce ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non. BASALTE-WEB se concentre sur la création de sites vitrines pour artisans, commerçants et indépendants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien coûte un site vitrine BASALTE-WEB ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les offres commencent à 499 € pour un site One Page, 999 € pour un site Premium et entre 1490 € et 1990 € pour une offre Signature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "La maintenance est-elle obligatoire ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, la maintenance n’est pas obligatoire. Elle peut être proposée autour de 14,90 € par mois pour garder le site propre et à jour."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Le site est-il adapté au mobile ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les sites BASALTE-WEB sont pensés mobile first, avec une attention particulière à l’affichage smartphone et Safari iPhone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "BASALTE-WEB travaille-t-il le SEO local ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les sites sont structurés avec les bases SEO locales pour Clermont-Ferrand, Riom, Thiers et alentours."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <style>
@@ -527,9 +613,12 @@
       <div>
         <h3>Contact</h3>
         <div class="footer-links">
-          <a href="tel:+33600000000">06 00 00 00 00</a>
-          <a href="mailto:contact@basalte-web.fr">contact@basalte-web.fr</a>
-          <span>Clermont-Ferrand, Auvergne</span>
+          <span>BASALTE-WEB · Arnaud BLANC</span>
+          <a href="tel:+33670396322">06 70 39 63 22</a>
+          <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>
+          <span>Basé à Durtol (63830), Puy-de-Dôme</span>
+          <span>SIREN : 842 782 724</span>
+          <a href="https://www.basalte-web.fr/">www.basalte-web.fr</a>
         </div>
       </div>
     </div>

@@ -41,53 +41,93 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://www.basalte-web.fr/cgv.html#webpage",
-        "url": "https://www.basalte-web.fr/cgv.html",
-        "name": "Conditions générales de vente | BASALTE-WEB",
-        "description": "Conditions générales de vente de BASALTE-WEB pour les prestations de création, maintenance et optimisation de sites internet destinées aux professionnels.",
-        "inLanguage": "fr-FR",
-        "isPartOf": { "@id": "https://www.basalte-web.fr/#website" },
-        "about": { "@id": "https://www.basalte-web.fr/#organization" }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://www.basalte-web.fr/#website",
-        "url": "https://www.basalte-web.fr/",
-        "name": "BASALTE-WEB",
-        "inLanguage": "fr-FR",
-        "publisher": { "@id": "https://www.basalte-web.fr/#organization" }
-      },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://www.basalte-web.fr/#organization",
-        "name": "BASALTE-WEB",
-        "legalName": "Arnaud BLANC, Entrepreneur individuel (EI)",
-        "url": "https://www.basalte-web.fr/",
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.basalte-web.fr/#business",
+      "name": "BASALTE-WEB",
+      "url": "https://www.basalte-web.fr/",
+      "description": "BASALTE-WEB est une activité indépendante de création et de refonte de sites internet vitrines basée à Durtol (63830), dans le Puy-de-Dôme, pour les artisans, commerçants, indépendants et associations.",
+      "logo": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
+      "image": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
+      "areaServed": [
+        "Durtol",
+        "Clermont-Ferrand",
+        "Riom",
+        "Thiers",
+        "Chamalières",
+        "Aubière",
+        "Cournon-d'Auvergne",
+        "Beaumont",
+        "Cébazat",
+        "Gerzat",
+        "Mozac",
+        "Volvic",
+        "Lezoux",
+        "Puy-de-Dôme"
+      ],
+      "email": "basalteweb@gmail.com",
+      "telephone": "+33670396322",
+      "priceRange": "499 € – 1990 € pour la création de sites",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Demandes commerciales",
         "email": "basalteweb@gmail.com",
         "telephone": "+33670396322",
-        "identifier": {
-          "@type": "PropertyValue",
-          "propertyID": "SIREN",
-          "value": "842782724"
-        },
-        "image": "https://www.basalte-web.fr/assets/images/og-basalte-web.webp",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "43 Rue de Montchany",
-          "postalCode": "63830",
-          "addressLocality": "Durtol",
-          "addressRegion": "Auvergne-Rhône-Alpes",
-          "addressCountry": "FR"
-        },
-        "areaServed": ["Clermont-Ferrand", "Riom", "Thiers", "Puy-de-Dôme", "Auvergne"]
+        "url": "https://www.basalte-web.fr/contact.html",
+        "availableLanguage": "fr"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.basalte-web.fr/offres.html#catalogue"
+      },
+      "legalName": "Arnaud BLANC, Entrepreneur individuel (EI)",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "SIREN",
+        "value": "842782724"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Durtol",
+        "postalCode": "63830",
+        "addressRegion": "Auvergne-Rhône-Alpes",
+        "addressCountry": "FR",
+        "streetAddress": "43 Rue de Montchany"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.basalte-web.fr/a-propos.html#fondateur",
+        "name": "Arnaud BLANC"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.basalte-web.fr/#website",
+      "url": "https://www.basalte-web.fr/",
+      "name": "BASALTE-WEB",
+      "inLanguage": "fr-FR",
+      "publisher": {
+        "@id": "https://www.basalte-web.fr/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.basalte-web.fr/cgv.html#webpage",
+      "url": "https://www.basalte-web.fr/cgv.html",
+      "name": "Conditions générales de vente | BASALTE-WEB",
+      "description": "Conditions générales de vente de BASALTE-WEB pour les prestations de création, maintenance et optimisation de sites internet destinées aux professionnels.",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://www.basalte-web.fr/#website"
+      },
+      "about": {
+        "@id": "https://www.basalte-web.fr/#business"
+      }
+    }
+  ]
+}
   </script>
 
   <style>
@@ -496,10 +536,12 @@
       <div>
         <h3>Contact</h3>
         <div class="footer-links">
-          <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>
+          <span>BASALTE-WEB · Arnaud BLANC</span>
           <a href="tel:+33670396322">06 70 39 63 22</a>
+          <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>
           <span>43 Rue de Montchany, 63830 Durtol</span>
           <span>SIREN : 842 782 724</span>
+          <a href="https://www.basalte-web.fr/">www.basalte-web.fr</a>
         </div>
       </div>
     </div>

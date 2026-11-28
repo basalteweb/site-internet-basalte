@@ -4,6 +4,18 @@
 
 BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamalières, Aubière, Cournon-d'Auvergne et dans le Puy-de-Dôme. Les sites sont adaptés aux mobiles et structurés pour le référencement local.
 
+## Identité officielle de l’entreprise
+
+- Nom commercial : BASALTE-WEB.
+- Exploitant : Arnaud BLANC, entrepreneur individuel.
+- SIREN : 842 782 724 (tel qu’indiqué dans les mentions légales).
+- Implantation : Durtol, 63830, Puy-de-Dôme (63), France. Clermont-Ferrand, Riom et Thiers sont des zones d’intervention, pas des adresses d’établissement.
+- Domaine officiel : https://www.basalte-web.fr/
+- Téléphone : +33 6 70 39 63 22.
+- Email : basalteweb@gmail.com.
+- [Identité légale de référence](https://www.basalte-web.fr/mentions-legales.html).
+- [Coordonnées officielles](https://www.basalte-web.fr/contact.html).
+
 ## Standard AI-Ready
 
 - [Approche AI-Ready](https://www.basalte-web.fr/ai-ready.html): les nouvelles créations One Page, Premium et Signature intègrent sans supplément des données structurées et une architecture conçue pour faciliter la compréhension des sites par les assistants et robots compatibles. Ce standard interne ne garantit ni classement ni citation par une IA.
