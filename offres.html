@@ -44,51 +44,140 @@
 
   <!-- Schema.org Service -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Création de sites vitrines BASALTE-WEB",
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "BASALTE-WEB",
-      "url": "https://www.basalte-web.fr/"
-    },
-    "areaServed": [
-      "Clermont-Ferrand",
-      "Riom",
-      "Thiers",
-      "Chamalières",
-      "Aubière",
-      "Cournon-d'Auvergne",
-      "Puy-de-Dôme"
-    ],
-    "serviceType": "Création de site internet vitrine",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Site One Page",
-        "price": "499",
-        "priceCurrency": "EUR"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.basalte-web.fr/offres.html#webpage",
+      "url": "https://www.basalte-web.fr/offres.html",
+      "name": "Offres & tarifs BASALTE-WEB",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://www.basalte-web.fr/#website"
       },
-      {
-        "@type": "Offer",
-        "name": "Site Premium",
-        "price": "999",
-        "priceCurrency": "EUR"
+      "about": {
+        "@id": "https://www.basalte-web.fr/#business"
       },
-      {
-        "@type": "Offer",
-        "name": "Site Signature",
-        "priceCurrency": "EUR",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": "1490",
-          "maxPrice": "1990",
-          "priceCurrency": "EUR"
-        }
+      "mainEntity": {
+        "@id": "https://www.basalte-web.fr/offres.html#catalogue"
       }
-    ]
-  }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.basalte-web.fr/offres.html#catalogue",
+      "name": "Offres de création de sites et maintenance",
+      "url": "https://www.basalte-web.fr/offres.html",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#one-page",
+          "name": "Site One Page",
+          "url": "https://www.basalte-web.fr/offres.html",
+          "priceCurrency": "EUR",
+          "price": 499,
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site One Page",
+            "description": "Une page complète, design professionnel, optimisation mobile, formulaire de contact et mise en ligne.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#premium",
+          "name": "Site Premium",
+          "url": "https://www.basalte-web.fr/offres.html",
+          "priceCurrency": "EUR",
+          "price": 999,
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site Premium",
+            "description": "5 à 8 pages selon le projet, design professionnel, optimisation mobile, balises SEO et formulaire de contact.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#signature",
+          "name": "Site Signature",
+          "url": "https://www.basalte-web.fr/offres.html",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 1490,
+            "maxPrice": 1990,
+            "priceCurrency": "EUR",
+            "valueAddedTaxIncluded": true
+          },
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site Signature",
+            "description": "Site sur mesure, design haut de gamme, SEO local renforcé et accompagnement complet.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#maintenance",
+          "name": "Maintenance",
+          "url": "https://www.basalte-web.fr/offres.html",
+          "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": 14.9,
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M"
+          },
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Maintenance",
+            "description": "Sauvegardes, modifications mineures, suivi technique et accompagnement.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#association",
+          "name": "Création ou refonte de site pour une association",
+          "url": "https://www.basalte-web.fr/offres.html#associations",
+          "priceCurrency": "EUR",
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création ou refonte de site pour une association",
+            "description": "Tarifs préférentiels pour les associations d’Auvergne-Rhône-Alpes, sur devis personnalisé.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="assets/css/style.css" />

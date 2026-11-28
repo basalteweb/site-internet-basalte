@@ -39,20 +39,28 @@
   </script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ContactPage",
-    "name": "Demande de devis BASALTE-WEB",
-    "description": "Formulaire de demande de devis pour la création d'un site internet vitrine.",
-    "url": "https://www.basalte-web.fr/devis.html",
-    "mainEntity": {
-      "@type": "LocalBusiness",
-      "name": "BASALTE-WEB",
-      "url": "https://www.basalte-web.fr/",
-      "email": "basalteweb@gmail.com",
-      "areaServed": ["Clermont-Ferrand", "Riom", "Thiers", "Puy-de-Dôme"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://www.basalte-web.fr/devis.html#webpage",
+      "url": "https://www.basalte-web.fr/devis.html",
+      "name": "Demande de devis BASALTE-WEB",
+      "inLanguage": "fr-FR",
+      "isPartOf": {
+        "@id": "https://www.basalte-web.fr/#website"
+      },
+      "about": {
+        "@id": "https://www.basalte-web.fr/#business"
+      },
+      "mainEntity": {
+        "@id": "https://www.basalte-web.fr/#business"
+      },
+      "description": "Formulaire de demande de devis pour un site internet vitrine."
     }
-  }
+  ]
+}
   </script>
 
   <link rel="stylesheet" href="assets/css/style.css" />
