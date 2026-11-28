@@ -11,7 +11,7 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 - SIREN : 842 782 724 (tel qu’indiqué dans les mentions légales).
 - Implantation : Durtol, 63830, Puy-de-Dôme (63), France. Clermont-Ferrand, Riom et Thiers sont des zones d’intervention, pas des adresses d’établissement.
 - Domaine officiel : https://www.basalte-web.fr/
-- Logo officiel : https://www.basalte-web.fr/assets/images/logobasaltenoir.webp (visuel de marque BASALTE-WEB, distinct des exemples de sites et des images de couverture).
+- Logo officiel : https://www.basalte-web.fr/logo.png (PNG, 512 × 512 pixels). Version WebP : https://www.basalte-web.fr/assets/images/logobasaltenoir.webp (visuel de marque BASALTE-WEB, distinct des exemples de sites et des images de couverture).
 - Téléphone : +33 6 70 39 63 22.
 - Email : basalteweb@gmail.com.
 - [Identité légale de référence](https://www.basalte-web.fr/mentions-legales.html).
@@ -46,12 +46,12 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 - [À propos](https://www.basalte-web.fr/a-propos.html): approche et accompagnement.
 - [Réalisations](https://www.basalte-web.fr/realisations.html) : projet client STOOM (site en ligne https://stoom.fr/) et Maison des Parents (refonte en cours selon la page des réalisations).
 - [Exemples](https://www.basalte-web.fr/exemples.html) : démonstrations fictives conçues par BASALTE-WEB, distinctes des réalisations clients.
-- [Catalogue officiel des démonstrations](https://www.basalte-web.fr/data/demos.json) : noms, liens et images officielles. Les illustrations métiers ne sont pas des captures d’écran. L’attribution d’une image ou d’un site externe doit être vérifiée.
-  - Couvreur, Ardoise & Zinc : https://www.basalte-web.fr/demos/couvreur.html
-  - Coiffure, Atelier Éclat : https://www.basalte-web.fr/demos/coiffeur.html
-  - Garage Volcan : https://www.basalte-web.fr/demos/garage.html
-  - Bar à tapas, La Peña Volcanique : https://www.basalte-web.fr/demos/restaurant.html
-  - Paysagiste, Le Jardin du Coin : https://www.basalte-web.fr/demos/paysagiste.html
+- [Catalogue officiel des démonstrations](https://www.basalte-web.fr/data/demos.json) : noms, liens et images officielles. Les champs captureOfficielle désignent les captures authentiques des sites conçus par BASALTE-WEB ; imageOfficielle désigne une illustration métier. Les sites externes ne constituent pas des réalisations BASALTE-WEB sans attribution vérifiée.
+  - Couvreur, Ardoise & Zinc : https://www.basalte-web.fr/demos/couvreur.html — capture : https://www.basalte-web.fr/assets/images/captures/couvreur.png
+  - Coiffure, Atelier Éclat : https://www.basalte-web.fr/demos/coiffeur.html — capture : https://www.basalte-web.fr/assets/images/captures/coiffeur.png
+  - Garage Volcan : https://www.basalte-web.fr/demos/garage.html — capture : https://www.basalte-web.fr/assets/images/captures/garage.png
+  - Bar à tapas, La Peña Volcanique : https://www.basalte-web.fr/demos/restaurant.html — capture : https://www.basalte-web.fr/assets/images/captures/restaurant.png
+  - Paysagiste, Le Jardin du Coin : https://www.basalte-web.fr/demos/paysagiste.html — capture : https://www.basalte-web.fr/assets/images/captures/paysagiste.png
 - [FAQ](https://www.basalte-web.fr/faq.html): réponses sur les offres, l'hébergement, la maintenance et le référencement.
 - [Secteurs](https://www.basalte-web.fr/secteurs.html): zones d'intervention.
 - [Mentions légales](https://www.basalte-web.fr/mentions-legales.html): identité et coordonnées officielles.

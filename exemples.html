@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+  <link rel="icon" type="image/png" sizes="512x512" href="/logo.png">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -369,8 +370,18 @@
       "name": "BASALTE-WEB",
       "url": "https://www.basalte-web.fr/",
       "description": "BASALTE-WEB est une activité indépendante de création et de refonte de sites internet vitrines basée à Durtol (63830), dans le Puy-de-Dôme, pour les artisans, commerçants, indépendants et associations.",
-      "logo": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
-      "image": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.basalte-web.fr/#logo",
+        "url": "https://www.basalte-web.fr/logo.png",
+        "contentUrl": "https://www.basalte-web.fr/logo.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Logo officiel BASALTE-WEB"
+      },
+      "image": {
+        "@id": "https://www.basalte-web.fr/#logo"
+      },
       "areaServed": [
         "Durtol",
         "Clermont-Ferrand",
@@ -465,8 +476,11 @@
             },
             "image": {
               "@type": "ImageObject",
-              "contentUrl": "https://www.basalte-web.fr/assets/images/exemple-couvreur.webp",
-              "caption": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+              "contentUrl": "https://www.basalte-web.fr/assets/images/captures/couvreur.png",
+              "url": "https://www.basalte-web.fr/assets/images/captures/couvreur.png",
+              "width": 1440,
+              "height": 900,
+              "caption": "Ardoise & Zinc — Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels)."
             }
           }
         },
@@ -484,8 +498,11 @@
             },
             "image": {
               "@type": "ImageObject",
-              "contentUrl": "https://www.basalte-web.fr/assets/images/exemple-coiffeur.webp",
-              "caption": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+              "contentUrl": "https://www.basalte-web.fr/assets/images/captures/coiffeur.png",
+              "url": "https://www.basalte-web.fr/assets/images/captures/coiffeur.png",
+              "width": 1440,
+              "height": 900,
+              "caption": "Atelier Éclat — Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels)."
             }
           }
         },
@@ -503,8 +520,11 @@
             },
             "image": {
               "@type": "ImageObject",
-              "contentUrl": "https://www.basalte-web.fr/assets/images/exemple-garage.webp",
-              "caption": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+              "contentUrl": "https://www.basalte-web.fr/assets/images/captures/garage.png",
+              "url": "https://www.basalte-web.fr/assets/images/captures/garage.png",
+              "width": 1440,
+              "height": 900,
+              "caption": "Garage Volcan — Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels)."
             }
           }
         },
@@ -522,8 +542,11 @@
             },
             "image": {
               "@type": "ImageObject",
-              "contentUrl": "https://www.basalte-web.fr/assets/images/exemple-restaurant.webp",
-              "caption": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+              "contentUrl": "https://www.basalte-web.fr/assets/images/captures/restaurant.png",
+              "url": "https://www.basalte-web.fr/assets/images/captures/restaurant.png",
+              "width": 1440,
+              "height": 900,
+              "caption": "La Peña Volcanique — Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels)."
             }
           }
         },
@@ -541,8 +564,11 @@
             },
             "image": {
               "@type": "ImageObject",
-              "contentUrl": "https://www.basalte-web.fr/assets/images/exemple-paysagiste.webp",
-              "caption": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+              "contentUrl": "https://www.basalte-web.fr/assets/images/captures/paysagiste.png",
+              "url": "https://www.basalte-web.fr/assets/images/captures/paysagiste.png",
+              "width": 1440,
+              "height": 900,
+              "caption": "Le Jardin du Coin — Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels)."
             }
           }
         }
@@ -629,11 +655,11 @@
         </div>
 
         <div class="demo-filters" id="demoFilters" aria-label="Filtrer les démonstrations"></div>
-        <div class="demo-grid" id="demoGrid" aria-live="polite"><article class="demo-card simple-reveal is-visible delay-0" style="--demo-accent:#d6a21e"><div class="demo-card-media" style="background-image:url('assets/images/exemple-couvreur.webp')" role="img" aria-label="Couvreur au travail sur une toiture"></div><span class="demo-tag">Artisan</span><div class="demo-content"><h3>Couvreur</h3><p>Ardoise &amp; Zinc · Démonstration fictive BASALTE-WEB</p><p>Une vitrine solide et rassurante, pensée pour générer des demandes de devis.</p><div class="demo-tags"><span>Devis</span><span>Rénovation</span><span>Local</span></div><a href="demos/couvreur.html" class="btn primary" data-demo-open="couvreur">Découvrir ce projet</a></div></article>
-<article class="demo-card simple-reveal is-visible delay-1" style="--demo-accent:#ef6cae"><div class="demo-card-media" style="background-image:url('assets/images/exemple-coiffeur.webp')" role="img" aria-label="Coiffeuse au travail dans un salon moderne"></div><span class="demo-tag">Commerce</span><div class="demo-content"><h3>Salon de coiffure</h3><p>Atelier Éclat · Démonstration fictive BASALTE-WEB</p><p>Une expérience visuelle élégante, émotionnelle et orientée prise de rendez-vous.</p><div class="demo-tags"><span>Réservation</span><span>Beauté</span><span>Image</span></div><a href="demos/coiffeur.html" class="btn primary" data-demo-open="coiffeur">Découvrir ce projet</a></div></article>
-<article class="demo-card simple-reveal is-visible delay-2" style="--demo-accent:#ff404a"><div class="demo-card-media" style="background-image:url('assets/images/exemple-garage.webp')" role="img" aria-label="Mécanicien intervenant dans un garage automobile"></div><span class="demo-tag">Service</span><div class="demo-content"><h3>Garage automobile</h3><p>Garage Volcan · Démonstration fictive BASALTE-WEB</p><p>Un site net, efficace et rassurant pour transformer les visites en rendez-vous.</p><div class="demo-tags"><span>Diagnostic</span><span>Entretien</span><span>Rendez-vous</span></div><a href="demos/garage.html" class="btn primary" data-demo-open="garage">Découvrir ce projet</a></div></article>
-<article class="demo-card simple-reveal is-visible delay-3" style="--demo-accent:#f0a82f"><div class="demo-card-media" style="background-image:url('assets/images/exemple-restaurant.webp')" role="img" aria-label="Ambiance conviviale dans un bar à tapas"></div><span class="demo-tag">Restaurant</span><div class="demo-content"><h3>Bar à tapas</h3><p>La Peña Volcanique · Démonstration fictive BASALTE-WEB</p><p>Un univers vivant, chaleureux et festif, pensé pour donner envie de réserver.</p><div class="demo-tags"><span>Tapas</span><span>Concerts</span><span>Réservation</span></div><a href="demos/restaurant.html" class="btn primary" data-demo-open="restaurant">Découvrir ce projet</a></div></article>
-<article class="demo-card simple-reveal is-visible delay-3" style="--demo-accent:#89B84A"><div class="demo-card-media" style="background-image:url('assets/images/exemple-paysagiste.webp')" role="img" aria-label="Paysagiste aménageant un jardin contemporain avec terrasse et végétaux"></div><span class="demo-tag">Artisan</span><div class="demo-content"><h3>Paysagiste</h3><p>Le Jardin du Coin · Démonstration fictive BASALTE-WEB</p><p>Nature, réalisations extérieures et mise en valeur du savoir-faire.</p><div class="demo-tags"><span>Jardins</span><span>Extérieur</span><span>Réalisations</span></div><a href="demos/paysagiste.html" class="btn primary" data-demo-open="paysagiste">Découvrir ce projet</a></div></article></div>
+        <div class="demo-grid" id="demoGrid" aria-live="polite"><article class="demo-card simple-reveal is-visible delay-0" style="--demo-accent:#d6a21e"><div class="demo-card-media" style="background-image:url('assets/images/exemple-couvreur.webp')" role="img" aria-label="Couvreur au travail sur une toiture"></div><span class="demo-tag">Artisan</span><div class="demo-content"><h3>Couvreur</h3><p>Ardoise &amp; Zinc · Démonstration fictive BASALTE-WEB</p><p>Une vitrine solide et rassurante, pensée pour générer des demandes de devis.</p><div class="demo-tags"><span>Devis</span><span>Rénovation</span><span>Local</span></div><a href="demos/couvreur.html" class="btn primary" data-demo-open="couvreur">Découvrir ce projet</a><p style="margin:10px 0 0;font-size:13px"><a href="https://www.basalte-web.fr/assets/images/captures/couvreur.png" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p></div></article>
+<article class="demo-card simple-reveal is-visible delay-1" style="--demo-accent:#ef6cae"><div class="demo-card-media" style="background-image:url('assets/images/exemple-coiffeur.webp')" role="img" aria-label="Coiffeuse au travail dans un salon moderne"></div><span class="demo-tag">Commerce</span><div class="demo-content"><h3>Salon de coiffure</h3><p>Atelier Éclat · Démonstration fictive BASALTE-WEB</p><p>Une expérience visuelle élégante, émotionnelle et orientée prise de rendez-vous.</p><div class="demo-tags"><span>Réservation</span><span>Beauté</span><span>Image</span></div><a href="demos/coiffeur.html" class="btn primary" data-demo-open="coiffeur">Découvrir ce projet</a><p style="margin:10px 0 0;font-size:13px"><a href="https://www.basalte-web.fr/assets/images/captures/coiffeur.png" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p></div></article>
+<article class="demo-card simple-reveal is-visible delay-2" style="--demo-accent:#ff404a"><div class="demo-card-media" style="background-image:url('assets/images/exemple-garage.webp')" role="img" aria-label="Mécanicien intervenant dans un garage automobile"></div><span class="demo-tag">Service</span><div class="demo-content"><h3>Garage automobile</h3><p>Garage Volcan · Démonstration fictive BASALTE-WEB</p><p>Un site net, efficace et rassurant pour transformer les visites en rendez-vous.</p><div class="demo-tags"><span>Diagnostic</span><span>Entretien</span><span>Rendez-vous</span></div><a href="demos/garage.html" class="btn primary" data-demo-open="garage">Découvrir ce projet</a><p style="margin:10px 0 0;font-size:13px"><a href="https://www.basalte-web.fr/assets/images/captures/garage.png" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p></div></article>
+<article class="demo-card simple-reveal is-visible delay-3" style="--demo-accent:#f0a82f"><div class="demo-card-media" style="background-image:url('assets/images/exemple-restaurant.webp')" role="img" aria-label="Ambiance conviviale dans un bar à tapas"></div><span class="demo-tag">Restaurant</span><div class="demo-content"><h3>Bar à tapas</h3><p>La Peña Volcanique · Démonstration fictive BASALTE-WEB</p><p>Un univers vivant, chaleureux et festif, pensé pour donner envie de réserver.</p><div class="demo-tags"><span>Tapas</span><span>Concerts</span><span>Réservation</span></div><a href="demos/restaurant.html" class="btn primary" data-demo-open="restaurant">Découvrir ce projet</a><p style="margin:10px 0 0;font-size:13px"><a href="https://www.basalte-web.fr/assets/images/captures/restaurant.png" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p></div></article>
+<article class="demo-card simple-reveal is-visible delay-3" style="--demo-accent:#89B84A"><div class="demo-card-media" style="background-image:url('assets/images/exemple-paysagiste.webp')" role="img" aria-label="Paysagiste aménageant un jardin contemporain avec terrasse et végétaux"></div><span class="demo-tag">Artisan</span><div class="demo-content"><h3>Paysagiste</h3><p>Le Jardin du Coin · Démonstration fictive BASALTE-WEB</p><p>Nature, réalisations extérieures et mise en valeur du savoir-faire.</p><div class="demo-tags"><span>Jardins</span><span>Extérieur</span><span>Réalisations</span></div><a href="demos/paysagiste.html" class="btn primary" data-demo-open="paysagiste">Découvrir ce projet</a><p style="margin:10px 0 0;font-size:13px"><a href="https://www.basalte-web.fr/assets/images/captures/paysagiste.png" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p></div></article></div>
       </div>
     </section>
 
@@ -869,7 +895,11 @@
     "auteur": "BASALTE-WEB",
     "urlOfficielle": "https://www.basalte-web.fr/demos/couvreur.html",
     "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-couvreur.webp",
-    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+    "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/couvreur.png",
+    "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+    "largeurCapture": 1440,
+    "hauteurCapture": 900
   },
   {
     "id": "coiffeur",
@@ -892,7 +922,11 @@
     "auteur": "BASALTE-WEB",
     "urlOfficielle": "https://www.basalte-web.fr/demos/coiffeur.html",
     "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-coiffeur.webp",
-    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+    "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/coiffeur.png",
+    "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+    "largeurCapture": 1440,
+    "hauteurCapture": 900
   },
   {
     "id": "garage",
@@ -915,7 +949,11 @@
     "auteur": "BASALTE-WEB",
     "urlOfficielle": "https://www.basalte-web.fr/demos/garage.html",
     "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-garage.webp",
-    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+    "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/garage.png",
+    "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+    "largeurCapture": 1440,
+    "hauteurCapture": 900
   },
   {
     "id": "restaurant",
@@ -938,7 +976,11 @@
     "auteur": "BASALTE-WEB",
     "urlOfficielle": "https://www.basalte-web.fr/demos/restaurant.html",
     "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-restaurant.webp",
-    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+    "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/restaurant.png",
+    "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+    "largeurCapture": 1440,
+    "hauteurCapture": 900
   },
   {
     "id": "paysagiste",
@@ -961,7 +1003,11 @@
     "auteur": "BASALTE-WEB",
     "urlOfficielle": "https://www.basalte-web.fr/demos/paysagiste.html",
     "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-paysagiste.webp",
-    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+    "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+    "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/paysagiste.png",
+    "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+    "largeurCapture": 1440,
+    "hauteurCapture": 900
   }
 ];
 
@@ -1023,6 +1069,7 @@
               <p>${escapeHtml(demo.sousTitre)}</p>
               <div class="demo-tags">${tags.map(tag => `<span>${escapeHtml(tag)}</span>`).join("")}</div>
               <a href="${escapeHtml(url)}" class="btn primary" data-demo-open="${escapeHtml(demo.id)}">Découvrir ce projet</a>
+              ${demo.captureOfficielle ? `<p style="margin:10px 0 0;font-size:13px"><a href="${escapeHtml(demo.captureOfficielle)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Voir la capture du site ↗</a></p>` : ""}
             </div>
           </article>
         `;

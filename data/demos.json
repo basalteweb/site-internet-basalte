@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "demos": [
     {
       "id": "couvreur",
@@ -22,7 +22,11 @@
       "auteur": "BASALTE-WEB",
       "urlOfficielle": "https://www.basalte-web.fr/demos/couvreur.html",
       "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-couvreur.webp",
-      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+      "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/couvreur.png",
+      "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+      "largeurCapture": 1440,
+      "hauteurCapture": 900
     },
     {
       "id": "coiffeur",
@@ -45,7 +49,11 @@
       "auteur": "BASALTE-WEB",
       "urlOfficielle": "https://www.basalte-web.fr/demos/coiffeur.html",
       "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-coiffeur.webp",
-      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+      "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/coiffeur.png",
+      "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+      "largeurCapture": 1440,
+      "hauteurCapture": 900
     },
     {
       "id": "garage",
@@ -68,7 +76,11 @@
       "auteur": "BASALTE-WEB",
       "urlOfficielle": "https://www.basalte-web.fr/demos/garage.html",
       "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-garage.webp",
-      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+      "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/garage.png",
+      "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+      "largeurCapture": 1440,
+      "hauteurCapture": 900
     },
     {
       "id": "restaurant",
@@ -91,7 +103,11 @@
       "auteur": "BASALTE-WEB",
       "urlOfficielle": "https://www.basalte-web.fr/demos/restaurant.html",
       "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-restaurant.webp",
-      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+      "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/restaurant.png",
+      "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+      "largeurCapture": 1440,
+      "hauteurCapture": 900
     },
     {
       "id": "paysagiste",
@@ -114,7 +130,11 @@
       "auteur": "BASALTE-WEB",
       "urlOfficielle": "https://www.basalte-web.fr/demos/paysagiste.html",
       "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-paysagiste.webp",
-      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site.",
+      "captureOfficielle": "https://www.basalte-web.fr/assets/images/captures/paysagiste.png",
+      "typeCapture": "Capture authentique de la démonstration BASALTE-WEB (1440 × 900 pixels).",
+      "largeurCapture": 1440,
+      "hauteurCapture": 900
     }
   ],
   "publisher": "BASALTE-WEB",
