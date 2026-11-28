@@ -31,7 +31,8 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 
 - [Documentation technique AI-Connect (JSON)](https://www.basalte-web.fr/ai-connect.json) : liste des paramètres autorisés et exemples de liens de préremplissage du formulaire officiel.
 - Un assistant peut, avec l’accord du client, proposer un lien de préremplissage officiel : https://www.basalte-web.fr/devis.html?ai_connect=1&ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000#formulaire-devis . Le format antérieur #ai-connect? reste compatible. Seuls les choix prédéfinis non personnels et confirmés sont acceptés ; les paramètres d’URL peuvent être journalisés.
-- Les valeurs sont des choix prédéfinis ; aucun nom, email, téléphone, texte libre ou autre donnée personnelle ne doit figurer dans le lien. Le client complète ses coordonnées sur le site, vérifie et envoie lui-même. Aucun envoi automatique, aucune API nécessaire.
+- V1 (sans API) : choix prédéfinis uniquement, aucun nom, email, téléphone, texte libre ou autre donnée personnelle dans le lien. Le client complète ses coordonnées sur le site.
+- V2 (brouillon sécurisé) : si l’assistant dispose d’une capacité POST HTTPS, demander l’accord explicite du client, puis appeler le service documenté dans `secure_draft` de ai-connect.json avec les informations confirmées (nom, email, téléphone facultatif, entreprise, projet et choix structurés). L’API renvoie un lien privé à usage unique, valable 30 minutes. Ne jamais fabriquer le jeton, ne pas ouvrir le lien à la place du client. Sans POST, utiliser V1. Le client relit et envoie lui-même ; aucun envoi automatique.
 
 ## Informations de référence
 
