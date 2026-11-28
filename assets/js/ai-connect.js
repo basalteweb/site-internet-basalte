@@ -163,7 +163,7 @@ function run(){
  if(!form)return;
  const values=parseLink(window.location.search,window.location.hash,fields);
  if(!Object.keys(values).length)return;
- applyValues(values,form,fields);
+ if(applyValues(values,form,fields)>0)form.dataset.bwAssisted='v1';
  const section=document.getElementById("formulaire-devis");
  if(section)requestAnimationFrame(()=>section.scrollIntoView({block:"start",behavior:"auto"}));
 }
