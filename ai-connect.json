@@ -1,6 +1,6 @@
 {
   "name": "BASALTE-WEB AI-Connect",
-  "version": "1.0",
+  "version": "2.0",
   "type": "documented_link_prefill",
   "provider": {
     "name": "BASALTE-WEB",
@@ -177,5 +177,54 @@
     "agent_discovery": "Documentation publique d’une fonctionnalité facultative, non standardisée. Les assistants compatibles peuvent proposer le lien à un client intéressé, avec son accord. Ne pas supposer que tous les assistants consultent cette documentation."
   },
   "offers_url": "https://www.basalte-web.fr/offres.html",
-  "privacy_url": "https://www.basalte-web.fr/confidentialite.html"
+  "privacy_url": "https://www.basalte-web.fr/confidentialite.html",
+  "secure_draft": {
+    "status": "requires_backend_deployment",
+    "prepare_url": "https://api.basalte-web.fr/ai-connect/v2/prepare",
+    "method": "POST",
+    "content_type": "application/json",
+    "request": {
+      "consent": true,
+      "draft": {
+        "nom": "Nom et prénom",
+        "entreprise": "Entreprise (facultatif)",
+        "email": "Adresse e-mail",
+        "telephone": "Téléphone (facultatif)",
+        "message": "Description factuelle confirmée",
+        "ville": "clermont-ferrand",
+        "offre": "premium",
+        "budget": "500-1000",
+        "objectifs": [
+          "seo",
+          "local",
+          "ai-ready"
+        ]
+      }
+    },
+    "response": {
+      "reviewUrl": "URL privée renvoyée par le serveur",
+      "expiresAt": "Date d'expiration ISO 8601",
+      "transmitted": false
+    },
+    "instructions": "Ne pas fabriquer de jeton. Confirmer l'accord de la personne avant de transmettre les coordonnées nécessaires à l'API. Reprendre uniquement les réponses confirmées; demander les informations obligatoires manquantes. La personne ouvre le lien privé, relit et envoie manuellement. Sans capacité POST ou si le service est indisponible, utiliser la V1 sans données personnelles. Ne jamais présenter le service comme actif avant vérification du déploiement.",
+    "ttl_minutes": 30,
+    "single_use": true,
+    "private_fields": {
+      "nom": 120,
+      "entreprise": 160,
+      "email": 254,
+      "telephone": 40,
+      "message": 2500
+    },
+    "required_for_submission": [
+      "nom",
+      "email",
+      "ville",
+      "secteur",
+      "budget",
+      "message"
+    ],
+    "storage": "Mémoire volatile du service, suppression à la lecture ou à expiration; aucun envoi à BASALTE-WEB avant validation du formulaire.",
+    "allowed_structured_fields": "action.parameters (valeurs et tableaux exacts)."
+  }
 }
