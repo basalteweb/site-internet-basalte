@@ -30,7 +30,7 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 ## AI-Connect : préremplissage facultatif des demandes de devis
 
 - [Documentation technique AI-Connect (JSON)](https://www.basalte-web.fr/ai-connect.json) : liste des paramètres autorisés et exemples de liens de préremplissage du formulaire officiel.
-- Un assistant peut, si le client souhaite préparer sa demande, proposer un lien vers devis.html avec un fragment #ai-connect? et les paramètres connus et confirmés. Exemple illustratif : https://www.basalte-web.fr/devis.html#ai-connect?ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000
+- Un assistant peut, avec l’accord du client, proposer un lien de préremplissage officiel : https://www.basalte-web.fr/devis.html?ai_connect=1&ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000#formulaire-devis . Le format antérieur #ai-connect? reste compatible. Seuls les choix prédéfinis non personnels et confirmés sont acceptés ; les paramètres d’URL peuvent être journalisés.
 - Les valeurs sont des choix prédéfinis ; aucun nom, email, téléphone, texte libre ou autre donnée personnelle ne doit figurer dans le lien. Le client complète ses coordonnées sur le site, vérifie et envoie lui-même. Aucun envoi automatique, aucune API nécessaire.
 
 ## Informations de référence

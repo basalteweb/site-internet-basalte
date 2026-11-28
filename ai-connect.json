@@ -1,6 +1,6 @@
 {
   "name": "BASALTE-WEB AI-Connect",
-  "version": "1.0",
+  "version": "1.1",
   "type": "documented_link_prefill",
   "provider": {
     "name": "BASALTE-WEB",
@@ -14,9 +14,9 @@
     "description": "Préremplir le formulaire officiel dans le navigateur à partir de choix structurés non sensibles. Le client peut modifier chaque champ, compléter ses coordonnées et envoyer lui-même sa demande.",
     "form_url": "https://www.basalte-web.fr/devis.html",
     "method": "GET",
-    "url_template": "https://www.basalte-web.fr/devis.html#ai-connect?ville={ville}&secteur={secteur}&offre={offre}&budget={budget}",
-    "parameters_location": "URL fragment (après #ai-connect?), jamais dans la query HTTP",
-    "format": "Clés et valeurs exactes ci-dessous, séparées par &, valeurs multiples séparées par des virgules. Encoder les valeurs si nécessaire. Omettre les paramètres inconnus ou non confirmés.",
+    "url_template": "https://www.basalte-web.fr/devis.html?ai_connect=1&ville={ville}&secteur={secteur}&offre={offre}&budget={budget}#formulaire-devis",
+    "parameters_location": "Paramètres de requête (ai_connect=1) pour les choix prédéfinis non personnels, ou ancien format de fragment #ai-connect? pour compatibilité. Ne jamais inclure de coordonnées ni de texte libre. Les paramètres de requête sont visibles dans l’URL et peuvent être journalisés.",
+    "format": "Clés et valeurs exactes ci-dessous, séparées par &, valeurs multiples séparées par des virgules. Omettre les paramètres inconnus ou non confirmés. Utiliser ai_connect=1 pour le format query.",
     "parameters": {
       "ville": {
         "type": "string",
@@ -155,7 +155,7 @@
         "separator": ","
       }
     },
-    "example_url": "https://www.basalte-web.fr/devis.html#ai-connect?ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis",
+    "example_url": "https://www.basalte-web.fr/devis.html?ai_connect=1&ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis#formulaire-devis",
     "example_is_illustrative": true,
     "personal_details": "Les champs nom, entreprise, email et téléphone restent à remplir sur le site. Ne pas placer de données personnelles, coordonnées, texte libre ou secrets dans le lien, même dans le fragment.",
     "required_on_site": [
@@ -174,7 +174,8 @@
       "webmcp": false,
       "quote_tracking": false
     },
-    "agent_discovery": "Documentation publique d’une fonctionnalité facultative, non standardisée. Les assistants compatibles peuvent proposer le lien à un client intéressé, avec son accord. Ne pas supposer que tous les assistants consultent cette documentation."
+    "agent_discovery": "Documentation publique d’une fonctionnalité facultative, non standardisée. Les assistants compatibles peuvent proposer le lien à un client intéressé, avec son accord. Ne pas supposer que tous les assistants consultent cette documentation.",
+    "legacy_example_url": "https://www.basalte-web.fr/devis.html#ai-connect?ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis"
   },
   "offers_url": "https://www.basalte-web.fr/offres.html",
   "privacy_url": "https://www.basalte-web.fr/confidentialite.html"

@@ -1,4 +1,4 @@
-/* AI-Connect v1 — remplissage local uniquement, aucun envoi ni stockage. */
+/* AI-Connect v1.1 — choix prédéfinis, aucun envoi ni stockage. */
 (function(){
 "use strict";
 const fields={
@@ -119,32 +119,54 @@ const fields={
     }
   }
 };
-function prefill(fragment, form, fields){
- if(typeof fragment!=="string"||!fragment.startsWith("#ai-connect?")||fragment.length>2048)return 0;
- const values=Object.create(null), allowed=Object.prototype.hasOwnProperty;
- for(const part of fragment.slice("#ai-connect?".length).split("&")){
-  const i=part.indexOf("=");if(i<1)continue;
-  let k,v;try{k=decodeURIComponent(part.slice(0,i));v=decodeURIComponent(part.slice(i+1));}catch(_){continue;}
-  if(!allowed.call(fields,k)||allowed.call(values,k))continue;
-  const spec=fields[k]; const tokens=spec.multiple?v.split(","): [v];
-  const clean=[...new Set(tokens.filter(t=>allowed.call(spec.values,t)))].map(t=>spec.values[t]);
-  if(clean.length)values[k]=clean;
+function parseLink(search,hash,fields){
+ const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+ const result=Object.create(null);
+ function read(raw,query){
+  if(typeof raw!=="string"||raw.length>2048)return;
+  const pairs=[];
+  for(const part of raw.split("&")){
+   const i=part.indexOf("=");if(i<1)continue;
+   try{pairs.push([decodeURIComponent(part.slice(0,i).replace(/\+/g," ")),decodeURIComponent(part.slice(i+1).replace(/\+/g," "))]);}catch(_){}
+  }
+  if(query&&!pairs.some(([k,v])=>k==="ai_connect"&&v==="1"))return;
+  for(const [k,v] of pairs){
+   if(!own(fields,k)||own(result,k))continue;
+   const spec=fields[k];
+   const clean=[...new Set((spec.multiple?v.split(","):[v]).filter(t=>own(spec.values,t)))].map(t=>spec.values[t]);
+   if(clean.length)result[k]=clean;
+  }
  }
+ if(typeof hash==="string"&&hash.startsWith("#ai-connect?"))read(hash.slice(12),false);
+ if(typeof search==="string"&&search.startsWith("?"))read(search.slice(1),true);
+ return result;
+}
+function applyValues(values,form,fields){
  let count=0;const message=[];
  for(const k of Object.keys(fields)){
-  if(!allowed.call(values,k))continue;
-  const spec=fields[k], v=values[k];
-  if(spec.id){const el=form.querySelector("#"+spec.id);if(el&&(!el.value)&&Array.from(el.options).some(o=>o.value===v[0])){el.value=v[0];count++;}}
-  else if(spec.name){const controls=Array.from(form.querySelectorAll("input")).filter(e=>e.name===spec.name);if(spec.multiple){for(const el of controls){if(v.includes(el.value)&&!el.checked){el.checked=true;count++;}}}else{const selected=controls.find(e=>e.checked);if(!selected||selected.value==="Je ne sais pas encore"){const el=controls.find(e=>e.value===v[0]);if(el){el.checked=true;count++;}}}}
-  else if(spec.messageLabel){message.push(spec.messageLabel+" : "+v.join(", "));}
+  if(!Object.prototype.hasOwnProperty.call(values,k))continue;
+  const spec=fields[k],v=values[k];
+  if(spec.id){
+   const el=form.querySelector("#"+spec.id);
+   if(el&&(!el.value)&&Array.from(el.options).some(o=>o.value===v[0])){el.value=v[0];count++;}
+  }else if(spec.name){
+   const controls=Array.from(form.querySelectorAll("input")).filter(e=>e.name===spec.name);
+   if(spec.multiple){for(const el of controls){if(v.includes(el.value)&&!el.checked){el.checked=true;count++;}}}
+   else{const selected=controls.find(e=>e.checked);if(!selected||selected.value==="Je ne sais pas encore"){const el=controls.find(e=>e.value===v[0]);if(el){el.checked=true;count++;}}}
+  }else if(spec.messageLabel){message.push(spec.messageLabel+" : "+v.join(", "));}
  }
  const box=form.querySelector("#message");if(box&&!box.value.trim()&&message.length){box.value=message.join("\n");count++;}
  return count;
 }
-const form=document.getElementById("bw-devis-form");
-if(!form)return;
-const fragment=window.location.hash;
-if(!fragment.startsWith("#ai-connect?"))return;
-const count=prefill(fragment,form,fields);
-if(count>0){try{history.replaceState(history.state,"",window.location.pathname+window.location.search+"#formulaire-devis");}catch(_){}const section=document.getElementById("formulaire-devis");if(section)requestAnimationFrame(()=>section.scrollIntoView({block:"start",behavior:"instant"}));}
+function run(){
+ const form=document.getElementById("bw-devis-form")||document.querySelector('form[data-bw-source="devis"]');
+ if(!form)return;
+ const values=parseLink(window.location.search,window.location.hash,fields);
+ if(!Object.keys(values).length)return;
+ applyValues(values,form,fields);
+ const section=document.getElementById("formulaire-devis");
+ if(section)requestAnimationFrame(()=>section.scrollIntoView({block:"start",behavior:"auto"}));
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run,{once:true});else run();
+window.addEventListener("hashchange",run);
 })();
