@@ -1,6 +1,6 @@
 {
   "name": "BASALTE-WEB AI-Connect",
-  "version": "2.0",
+  "version": "2.1",
   "type": "documented_link_prefill",
   "provider": {
     "name": "BASALTE-WEB",
@@ -205,7 +205,7 @@
       "transmitted": false
     },
     "ttl_minutes": 30,
-    "single_use": true,
+    "single_use": false,
     "private_fields": {
       "nom": 120,
       "entreprise": 160,
@@ -222,7 +222,8 @@
       "budget",
       "message"
     ],
-    "instructions": "Demander et obtenir l'accord explicite du client pour transmettre ses informations au service de brouillon BASALTE-WEB. Ne pas inventer de données. Appeler l'API POST uniquement si votre environnement dispose d'une capacité HTTP adaptée. Proposer le reviewUrl exact renvoyé, sans fabriquer ni modifier le jeton, sans le partager ni le consulter à la place du client. L'ouverture consomme le brouillon. Le jeton opaque peut figurer dans les journaux techniques de l'hébergeur : traiter le lien comme confidentiel. Le client relit et envoie manuellement. Sans capacité POST, utiliser le lien V1 en paramètres de requête sans données personnelles et indiquer les champs à compléter.",
-    "storage": "Brouillon chiffré, accès à usage unique, expiration logique à 30 minutes, suppression automatique périodique. Aucune demande commerciale ni notification avant validation manuelle."
+    "instructions": "Demander et obtenir l'accord explicite du client pour transmettre ses informations au service de brouillon BASALTE-WEB. Ne pas inventer de données. Appeler l'API POST uniquement si votre environnement dispose d'une capacité HTTP adaptée. Proposer le reviewUrl exact renvoyé, sans fabriquer ni modifier le jeton, sans le partager ni le consulter à la place du client. Le lien peut être rouvert jusqu’à expiration (30 minutes) ou jusqu’à l’enregistrement réussi de la demande. Les modifications non envoyées ne sont pas sauvegardées. Le jeton opaque peut figurer dans les journaux techniques de l'hébergeur : traiter le lien comme confidentiel. Le client relit et envoie manuellement. Sans capacité POST, utiliser le lien V1 en paramètres de requête sans données personnelles et indiquer les champs à compléter.",
+    "storage": "Brouillon chiffré, réutilisable pendant 30 minutes au maximum, suppression lors de l’enregistrement du devis ou automatiquement à expiration. Aucune demande commerciale ni notification avant validation manuelle.",
+    "reusable_until_submission": true
   }
 }
