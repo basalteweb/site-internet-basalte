@@ -407,11 +407,11 @@
             Plus votre demande est précise, plus la réponse pourra être utile.
           </p>
 
-          <form class="contact-form" action="https://formsubmit.co/basalteweb@gmail.com" method="POST">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_subject" value="Nouvelle demande de contact BASALTE-WEB">
-            <input type="hidden" name="_next" value="https://www.basalte-web.fr/merci.html">
-            <input type="hidden" name="_template" value="table">
+          <form data-bw-source="contact" class="contact-form" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
+
+
+
+
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
             <input type="text" name="nom" placeholder="Nom / Prénom" required>
             <input type="email" name="email" placeholder="Email" required>
@@ -437,7 +437,8 @@
 
             <textarea name="message" placeholder="Décrivez votre activité, votre besoin, vos objectifs ou le site que vous imaginez." required></textarea>
 
-            <button class="btn primary" type="submit">Envoyer ma demande</button>
+            <button disabled  class="btn primary" type="submit">Envoyer ma demande</button>
+          <noscript><p>Activez JavaScript pour envoyer votre demande ou écrivez-nous à <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>.</p></noscript>
           </form>
         </div>
       </div>
@@ -589,5 +590,6 @@
 
     reveals.forEach(el => revealObserver.observe(el));
   </script>
+  <script src="/assets/js/bw-forms.js?v=1"></script>
 </body>
 </html>
