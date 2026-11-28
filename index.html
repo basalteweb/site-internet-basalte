@@ -1924,10 +1924,10 @@
             <p>Remplissez ce formulaire : réponse rapide pour cadrer votre site et vous proposer la bonne formule.</p>
           </div>
 
-          <form action="https://formsubmit.co/basalteweb@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="Nouvelle demande de devis BASALTE-WEB — accueil">
-            <input type="hidden" name="_next" value="https://www.basalte-web.fr/merci.html">
-            <input type="hidden" name="_template" value="table">
+          <form data-bw-source="accueil" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
+
+
+
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
             <input type="text" name="nom" placeholder="Nom / Prénom" required>
             <input type="tel" name="telephone" placeholder="Téléphone" required>
@@ -1943,7 +1943,8 @@
               <option>Autre</option>
             </select>
             <textarea name="message" placeholder="Votre message"></textarea>
-            <button class="btn primary" type="submit">Demander mon devis</button>
+            <button disabled  class="btn primary" type="submit">Demander mon devis</button>
+          <noscript><p>Activez JavaScript pour envoyer votre demande ou écrivez-nous à <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>.</p></noscript>
           </form>
         </div>
       </div>
@@ -2010,5 +2011,6 @@
       burger.setAttribute("aria-expanded", String(isOpen));
     });
   </script>
+  <script src="/assets/js/bw-forms.js?v=1"></script>
 </body>
 </html>
