@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "demos": [
     {
       "id": "couvreur",
@@ -16,7 +16,13 @@
         "Local"
       ],
       "statut": "en_ligne",
-      "ordre": 1
+      "ordre": 1,
+      "nomFictif": "Ardoise & Zinc",
+      "type": "demonstration_fictive",
+      "auteur": "BASALTE-WEB",
+      "urlOfficielle": "https://www.basalte-web.fr/demos/couvreur.html",
+      "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-couvreur.webp",
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
     },
     {
       "id": "coiffeur",
@@ -33,7 +39,13 @@
         "Image"
       ],
       "statut": "en_ligne",
-      "ordre": 2
+      "ordre": 2,
+      "nomFictif": "Atelier Éclat",
+      "type": "demonstration_fictive",
+      "auteur": "BASALTE-WEB",
+      "urlOfficielle": "https://www.basalte-web.fr/demos/coiffeur.html",
+      "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-coiffeur.webp",
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
     },
     {
       "id": "garage",
@@ -50,7 +62,13 @@
         "Rendez-vous"
       ],
       "statut": "en_ligne",
-      "ordre": 3
+      "ordre": 3,
+      "nomFictif": "Garage Volcan",
+      "type": "demonstration_fictive",
+      "auteur": "BASALTE-WEB",
+      "urlOfficielle": "https://www.basalte-web.fr/demos/garage.html",
+      "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-garage.webp",
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
     },
     {
       "id": "restaurant",
@@ -67,7 +85,13 @@
         "Réservation"
       ],
       "statut": "en_ligne",
-      "ordre": 4
+      "ordre": 4,
+      "nomFictif": "La Peña Volcanique",
+      "type": "demonstration_fictive",
+      "auteur": "BASALTE-WEB",
+      "urlOfficielle": "https://www.basalte-web.fr/demos/restaurant.html",
+      "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-restaurant.webp",
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
     },
     {
       "id": "paysagiste",
@@ -84,7 +108,15 @@
         "Réalisations"
       ],
       "statut": "en_ligne",
-      "ordre": 5
+      "ordre": 5,
+      "nomFictif": "Le Jardin du Coin",
+      "type": "demonstration_fictive",
+      "auteur": "BASALTE-WEB",
+      "urlOfficielle": "https://www.basalte-web.fr/demos/paysagiste.html",
+      "imageOfficielle": "https://www.basalte-web.fr/assets/images/exemple-paysagiste.webp",
+      "typeImage": "Illustration métier utilisée dans le catalogue, pas une capture du site."
     }
-  ]
+  ],
+  "publisher": "BASALTE-WEB",
+  "catalogue_type": "Démonstrations fictives de sites conçues par BASALTE-WEB, distinctes des réalisations clients."
 }
