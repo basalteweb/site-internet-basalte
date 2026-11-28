@@ -22,13 +22,13 @@ for(const form of document.querySelectorAll("form[data-bw-source]")){
   if(lastPayload!==fingerprint||!requestId){requestId=crypto.randomUUID();lastPayload=fingerprint;}
   busy=true;button.disabled=true;button.textContent="Envoi en cours…";status.textContent="Enregistrement de votre demande…";
   try{
-   const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source,requestId,fields,honey:String(fd.get("_honey")||"")}),cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(25000)});
+   const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source,requestId,fields,honey:String(fd.get("_honey")||""),...(form.dataset.bwDraftToken?{draftToken:form.dataset.bwDraftToken}:{})}),cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(25000)});
    const result=await response.json();
-   if(!response.ok||result.ok!==true||typeof result.reference!=="string")throw new Error(response.status===429?"rate":"not_saved");
+   if(!response.ok||result.ok!==true||typeof result.reference!=="string")throw new Error(response.status===429?"rate":result.error==="draft_expired_or_sent"?"draft_expired":"not_saved");
    status.textContent="Votre demande a bien été enregistrée.";
    window.location.assign("/merci.html");
   }catch(err){
-   status.textContent=err.message==="rate"?"Trop de tentatives. Veuillez réessayer un peu plus tard.":"La confirmation d’enregistrement n’a pas pu être obtenue. Vos informations restent dans le formulaire. Réessayez ou contactez-nous directement à basalteweb@gmail.com.";
+   status.textContent=err.message==="draft_expired"?"Ce brouillon a expiré ou a déjà été envoyé. Si vous avez déjà reçu une confirmation, ne renvoyez pas la demande. Sinon, ouvrez un nouveau formulaire de devis.":err.message==="rate"?"Trop de tentatives. Veuillez réessayer un peu plus tard.":"La confirmation d’enregistrement n’a pas pu être obtenue. Vos informations restent dans le formulaire. Réessayez ou contactez-nous directement à basalteweb@gmail.com.";
    busy=false;button.disabled=false;button.textContent=label;
   }
  });
