@@ -590,12 +590,10 @@
         </div>
 
         <div class="request-form-wrap simple-reveal delay-1">
-          <form class="request-form" action="https://formsubmit.co/basalteweb@gmail.com" method="POST" id="demoRequestForm">
-            <input type="hidden" name="_subject" value="Nouvelle demande d’ajout de démo — BASALTE-WEB">
-            <input type="hidden" name="_template" value="table">
-            <!-- Redirection temporaire vers GitHub Pages : le sous-domaine www.basalte-web.fr n’est pas encore accessible. -->
-            <input type="hidden" name="_next" value="https://www.basalte-web.fr/merci.html?source=demande-demo">
-            <input type="hidden" name="source" value="Page Exemples — demande de nouvelle démo">
+          <form class="request-form" data-bw-source="demo" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST" id="demoRequestForm">
+
+
+
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 
             <div class="field">
@@ -669,7 +667,7 @@
               <span>J’accepte que BASALTE-WEB utilise ces informations pour me recontacter au sujet de ma demande. *</span>
             </label>
 
-            <button class="btn primary" type="submit">Envoyer ma demande</button>
+            <button class="btn primary" type="submit" disabled>Envoyer ma demande</button>
             <p class="form-note">Les champs marqués d’un astérisque sont nécessaires pour étudier la demande.</p>
           </form>
         </div>
@@ -909,5 +907,6 @@
     observeReveals();
     loadDemos();
   </script>
+<script src="/assets/js/bw-forms.js?v=2.2"></script>
 </body>
 </html>
