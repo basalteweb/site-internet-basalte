@@ -1,6 +1,6 @@
 {
   "name": "BASALTE-WEB AI-Connect",
-  "version": "1.1",
+  "version": "2.0",
   "type": "documented_link_prefill",
   "provider": {
     "name": "BASALTE-WEB",
@@ -157,7 +157,7 @@
     },
     "example_url": "https://www.basalte-web.fr/devis.html?ai_connect=1&ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis#formulaire-devis",
     "example_is_illustrative": true,
-    "personal_details": "Les champs nom, entreprise, email et téléphone restent à remplir sur le site. Ne pas placer de données personnelles, coordonnées, texte libre ou secrets dans le lien, même dans le fragment.",
+    "personal_details": "V1 : aucun nom, email, téléphone, entreprise ni texte libre dans l'URL. V2 : utiliser le service de brouillons sécurisés après accord explicite.",
     "required_on_site": [
       "Nom et prénom",
       "Email",
@@ -178,5 +178,51 @@
     "legacy_example_url": "https://www.basalte-web.fr/devis.html#ai-connect?ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis"
   },
   "offers_url": "https://www.basalte-web.fr/offres.html",
-  "privacy_url": "https://www.basalte-web.fr/confidentialite.html"
+  "privacy_url": "https://www.basalte-web.fr/confidentialite.html",
+  "secure_draft": {
+    "status": "active",
+    "prepare_url": "https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-ai-connect/prepare",
+    "method": "POST",
+    "content_type": "application/json",
+    "request": {
+      "consent": true,
+      "draft": {
+        "nom": "Nom et prénom",
+        "entreprise": "Entreprise (facultatif)",
+        "email": "Adresse e-mail",
+        "telephone": "Téléphone (facultatif)",
+        "message": "Description confirmée",
+        "ville": "clermont-ferrand",
+        "secteur": "commerce",
+        "offre": "one-page",
+        "budget": "500-1000",
+        "metier": "fleuriste"
+      }
+    },
+    "response": {
+      "reviewUrl": "URL privée renvoyée par le serveur",
+      "expiresAt": "Date d'expiration ISO 8601",
+      "transmitted": false
+    },
+    "ttl_minutes": 30,
+    "single_use": true,
+    "private_fields": {
+      "nom": 120,
+      "entreprise": 160,
+      "email": 254,
+      "telephone": 40,
+      "message": 2500
+    },
+    "allowed_structured_fields": "action.parameters (valeurs et tableaux exacts)",
+    "required_for_submission": [
+      "nom",
+      "email",
+      "ville",
+      "secteur",
+      "budget",
+      "message"
+    ],
+    "instructions": "Demander et obtenir l'accord explicite du client pour transmettre ses informations au service de brouillon BASALTE-WEB. Ne pas inventer de données. Appeler l'API POST uniquement si votre environnement dispose d'une capacité HTTP adaptée. Proposer le reviewUrl exact renvoyé, sans fabriquer ni modifier le jeton, sans le partager ni le consulter à la place du client. L'ouverture consomme le brouillon. Le jeton opaque peut figurer dans les journaux techniques de l'hébergeur : traiter le lien comme confidentiel. Le client relit et envoie manuellement. Sans capacité POST, utiliser le lien V1 en paramètres de requête sans données personnelles et indiquer les champs à compléter.",
+    "storage": "Brouillon chiffré, accès à usage unique, expiration logique à 30 minutes, suppression automatique périodique. Aucune demande commerciale ni notification avant validation manuelle."
+  }
 }
