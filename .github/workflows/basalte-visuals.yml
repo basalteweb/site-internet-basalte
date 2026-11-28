@@ -1,0 +1,61 @@
+name: Générer les visuels officiels BASALTE-WEB
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/basalte-visuals.yml'
+permissions:
+  contents: write
+concurrency:
+  group: basalte-visuals
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Convertir le logo original sans le redessiner
+        run: |
+          python3 -m pip install --user Pillow==11.3.0
+          python3 - <<'PY'
+          from PIL import Image, ImageOps
+          im=Image.open('assets/images/logobasaltenoir.webp').convert('RGB')
+          canvas=Image.new('RGB',(512,512),im.getpixel((0,0)))
+          im.thumbnail((512,512),Image.Resampling.LANCZOS)
+          canvas.paste(im,((512-im.width)//2,(512-im.height)//2))
+          canvas.save('logo.png',optimize=True)
+          PY
+      - name: Capturer les cinq démonstrations originales
+        run: |
+          mkdir -p assets/images/captures
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/bw-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/demos/couvreur.html >/dev/null && break; sleep 1; done
+          browser=$(command -v google-chrome || command -v chromium)
+          test -n "$browser"
+          for demo in couvreur coiffeur garage restaurant paysagiste; do
+            "$browser" --headless --no-sandbox --disable-gpu --disable-dev-shm-usage --hide-scrollbars --window-size=1440,900 --virtual-time-budget=3000 --user-data-dir="/tmp/bw-chrome-$demo" --screenshot="$PWD/assets/images/captures/$demo.png" "http://127.0.0.1:8765/demos/$demo.html"
+            test -s "assets/images/captures/$demo.png"
+          done
+      - name: Vérifier puis enregistrer les visuels
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          assert Image.open('logo.png').size == (512,512)
+          for name in ['couvreur','coiffeur','garage','restaurant','paysagiste']:
+              im=Image.open(Path('assets/images/captures')/(name+'.png'))
+              assert im.size == (1440,900) and im.convert('RGB').getextrema()[0][0] != im.convert('RGB').getextrema()[0][1]
+          PY
+          git config user.name "BASALTE-WEB visuals"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add logo.png assets/images/captures/*.png
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Ajouter le logo PNG et les captures originales des démonstrations"
+          git pull --rebase origin main
+          git push origin HEAD:main
