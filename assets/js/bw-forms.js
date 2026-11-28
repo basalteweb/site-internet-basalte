@@ -5,6 +5,7 @@ const endpoint="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-we
 const names={
  accueil:{nom:"nom",email:"email",telephone:"telephone",activite:"activite",message:"message"},
  contact:{nom:"nom",email:"email",entreprise:"entreprise",offre:"type_projet",ville:"secteur",message:"message"},
+ demo:{nom:"Nom et prénom",entreprise:"Entreprise ou enseigne",email:"E-mail",telephone:"Téléphone",activite:"Secteur d’activité ou métier",ville:"Ville principale",offre:"Type de demande",budget:"Budget envisagé",inspiration:"Site actuel ou liens d’inspiration",services:"Services principaux",message:"Univers recherché et détails du projet",accord:"Accord de contact"},
  devis:{nom:"Nom et prénom",entreprise:"Entreprise",email:"Email",telephone:"Téléphone",ville:"Ville principale ciblée",activite:"Secteur d'activité",offre:"Type de site souhaité",budget:"Budget estimé",delai:"Délai souhaité",elements:"Éléments disponibles",message:"Description du projet"}
 };
 for(const form of document.querySelectorAll("form[data-bw-source]")){
