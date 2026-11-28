@@ -6,7 +6,7 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 
 ## Standard AI-Ready
 
-- [Approche AI-Ready](https://www.basalte-web.fr/#ai-ready): les nouvelles créations One Page, Premium et Signature intègrent sans supplément des données structurées et une architecture conçue pour faciliter la compréhension des sites par les assistants et robots compatibles. Ce standard interne ne garantit ni classement ni citation par une IA.
+- [Approche AI-Ready](https://www.basalte-web.fr/ai-ready.html): les nouvelles créations One Page, Premium et Signature intègrent sans supplément des données structurées et une architecture conçue pour faciliter la compréhension des sites par les assistants et robots compatibles. Ce standard interne ne garantit ni classement ni citation par une IA.
 
 ## Services et tarifs
 
