@@ -1,0 +1,181 @@
+{
+  "name": "BASALTE-WEB AI-Connect",
+  "version": "1.0",
+  "type": "documented_link_prefill",
+  "provider": {
+    "name": "BASALTE-WEB",
+    "website": "https://www.basalte-web.fr/",
+    "siren": "842782724",
+    "location": "Durtol, Puy-de-Dôme, France"
+  },
+  "language": "fr-FR",
+  "action": {
+    "name": "Préparer une demande de devis",
+    "description": "Préremplir le formulaire officiel dans le navigateur à partir de choix structurés non sensibles. Le client peut modifier chaque champ, compléter ses coordonnées et envoyer lui-même sa demande.",
+    "form_url": "https://www.basalte-web.fr/devis.html",
+    "method": "GET",
+    "url_template": "https://www.basalte-web.fr/devis.html#ai-connect?ville={ville}&secteur={secteur}&offre={offre}&budget={budget}",
+    "parameters_location": "URL fragment (après #ai-connect?), jamais dans la query HTTP",
+    "format": "Clés et valeurs exactes ci-dessous, séparées par &, valeurs multiples séparées par des virgules. Encoder les valeurs si nécessaire. Omettre les paramètres inconnus ou non confirmés.",
+    "parameters": {
+      "ville": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "clermont-ferrand": "Clermont-Ferrand",
+          "riom": "Riom",
+          "thiers": "Thiers",
+          "chamalieres": "Chamalières",
+          "aubiere": "Aubière",
+          "cournon": "Cournon-d'Auvergne",
+          "autre": "Autre ville du Puy-de-Dôme"
+        },
+        "form_target": "ville"
+      },
+      "secteur": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "batiment": "Artisan du bâtiment",
+          "commerce": "Commerçant",
+          "restaurant": "Restaurant",
+          "garage": "Garage automobile",
+          "coiffure": "Coiffeur / institut",
+          "liberal": "Profession libérale",
+          "association": "Association",
+          "autre": "Autre activité"
+        },
+        "form_target": "activite"
+      },
+      "offre": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "one-page": "Site One Page",
+          "premium": "Site Premium",
+          "signature": "Site Signature",
+          "conseil": "Je ne sais pas encore"
+        },
+        "form_target": "Type de site souhaité"
+      },
+      "budget": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "moins-500": "Moins de 500 €",
+          "500-1000": "500 € à 1000 €",
+          "1000-2000": "1000 € à 2000 €",
+          "plus-2000": "Plus de 2000 €",
+          "conseil": "Je souhaite être conseillé"
+        },
+        "form_target": "budget"
+      },
+      "delai": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "urgent": "Dès que possible",
+          "1-mois": "Dans le mois",
+          "2-3-mois": "Dans les 2 à 3 mois",
+          "flexible": "Pas d’urgence"
+        },
+        "form_target": "delai"
+      },
+      "elements": {
+        "type": "array",
+        "required": false,
+        "allowed_values": {
+          "logo": "Logo",
+          "photos": "Photos",
+          "domaine": "Nom de domaine",
+          "site": "Ancien site"
+        },
+        "form_target": "Éléments disponibles",
+        "separator": ","
+      },
+      "metier": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "macon": "Maçonnerie",
+          "plombier": "Plomberie",
+          "couvreur": "Couverture",
+          "electricien": "Électricité",
+          "menuisier": "Menuiserie",
+          "peintre": "Peinture",
+          "carreleur": "Carrelage",
+          "chauffagiste": "Chauffage",
+          "paysagiste": "Paysagisme",
+          "fleuriste": "Fleuriste",
+          "coiffeur": "Coiffure",
+          "garagiste": "Garage automobile",
+          "restaurateur": "Restauration",
+          "photographe": "Photographie"
+        },
+        "form_target": "Description du projet"
+      },
+      "projet": {
+        "type": "string",
+        "required": false,
+        "allowed_values": {
+          "creation": "Création d’un premier site",
+          "refonte": "Refonte d’un site existant"
+        },
+        "form_target": "Description du projet"
+      },
+      "objectifs": {
+        "type": "array",
+        "required": false,
+        "allowed_values": {
+          "seo": "Référencement naturel Google",
+          "local": "Visibilité locale",
+          "ai-ready": "Compréhension par les assistants IA (standard AI-Ready)",
+          "devis": "Recevoir des demandes de devis",
+          "image": "Valoriser l’image de l’entreprise",
+          "contact": "Faciliter la prise de contact"
+        },
+        "form_target": "Description du projet",
+        "separator": ","
+      },
+      "fonctionnalites": {
+        "type": "array",
+        "required": false,
+        "allowed_values": {
+          "services": "Présentation des prestations",
+          "galerie": "Galerie de réalisations",
+          "contact": "Formulaire de contact",
+          "devis": "Formulaire de demande de devis",
+          "carte": "Carte et zone d’intervention",
+          "horaires": "Horaires et coordonnées",
+          "avis": "Présentation des avis clients",
+          "reservation": "Lien de réservation",
+          "faq": "Questions fréquentes"
+        },
+        "form_target": "Description du projet",
+        "separator": ","
+      }
+    },
+    "example_url": "https://www.basalte-web.fr/devis.html#ai-connect?ville=clermont-ferrand&secteur=batiment&offre=premium&budget=500-1000&delai=1-mois&elements=photos&metier=macon&projet=creation&objectifs=seo,local,ai-ready,devis&fonctionnalites=services,galerie,devis",
+    "example_is_illustrative": true,
+    "personal_details": "Les champs nom, entreprise, email et téléphone restent à remplir sur le site. Ne pas placer de données personnelles, coordonnées, texte libre ou secrets dans le lien, même dans le fragment.",
+    "required_on_site": [
+      "Nom et prénom",
+      "Email",
+      "Ville principale ciblée",
+      "Secteur d’activité",
+      "Budget estimé",
+      "Description du projet"
+    ],
+    "submission": "Aucun envoi automatique. Le formulaire ne transmet la demande qu’après l’action manuelle du client sur Envoyer ma demande.",
+    "capabilities": {
+      "prefill": true,
+      "auto_submit": false,
+      "api": false,
+      "webmcp": false,
+      "quote_tracking": false
+    },
+    "agent_discovery": "Documentation publique d’une fonctionnalité facultative, non standardisée. Les assistants compatibles peuvent proposer le lien à un client intéressé, avec son accord. Ne pas supposer que tous les assistants consultent cette documentation."
+  },
+  "offers_url": "https://www.basalte-web.fr/offres.html",
+  "privacy_url": "https://www.basalte-web.fr/confidentialite.html"
+}

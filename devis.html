@@ -223,6 +223,7 @@
     }
 </style>
   <link rel="stylesheet" href="assets/css/refonte-2026.css?v=3" />
+  <link rel="alternate" type="application/json" title="BASALTE-WEB AI-Connect – documentation du préremplissage de devis" href="/ai-connect.json" />
 </head>
 
 <body>
@@ -292,7 +293,7 @@
             <p>Remplissez les informations principales. La demande sera envoyée directement à basalteweb@gmail.com.</p>
           </div>
 
-          <form action="https://formsubmit.co/basalteweb@gmail.com" method="POST">
+          <form id="bw-devis-form" action="https://formsubmit.co/basalteweb@gmail.com" method="POST">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_subject" value="Nouvelle demande de devis BASALTE-WEB">
             <input type="hidden" name="_next" value="https://www.basalte-web.fr/merci.html">
@@ -553,5 +554,6 @@
   </footer>
 
   <script src="assets/js/script.js"></script>
+  <script src="assets/js/ai-connect.js?v=1"></script>
 </body>
 </html>
