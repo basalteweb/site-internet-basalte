@@ -8,6 +8,15 @@ const names={
  demo:{nom:"Nom et prénom",entreprise:"Entreprise ou enseigne",email:"E-mail",telephone:"Téléphone",activite:"Secteur d’activité ou métier",ville:"Ville principale",offre:"Type de demande",budget:"Budget envisagé",inspiration:"Site actuel ou liens d’inspiration",services:"Services principaux",message:"Univers recherché et détails du projet",accord:"Accord de contact"},
  devis:{nom:"Nom et prénom",entreprise:"Entreprise",email:"Email",telephone:"Téléphone",ville:"Ville principale ciblée",activite:"Secteur d'activité",offre:"Type de site souhaité",budget:"Budget estimé",delai:"Délai souhaité",elements:"Éléments disponibles",message:"Description du projet"}
 };
+function referral(){
+ const platforms={chatgpt:["chatgpt.com","chat.openai.com"],gemini:["gemini.google.com"],perplexity:["perplexity.ai","www.perplexity.ai"],claude:["claude.ai"],copilot:["copilot.microsoft.com"],google:["google.com","www.google.com","google.fr","www.google.fr"],bing:["bing.com","www.bing.com"]};
+ let host="";try{host=new URL(document.referrer).hostname.toLowerCase();}catch(_){}
+ const match=Object.keys(platforms).find(k=>platforms[k].includes(host));
+ if(match)return match;
+ const source=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase();
+ return Object.keys(platforms).find(k=>k===source||platforms[k].includes(source))||undefined;
+}
+const visitReferral=referral();
 for(const form of document.querySelectorAll("form[data-bw-source]")){
  const source=form.dataset.bwSource, map=names[source];if(!map)continue;
  const button=form.querySelector('button[type="submit"]');if(!button)continue;
@@ -23,7 +32,7 @@ for(const form of document.querySelectorAll("form[data-bw-source]")){
   if(lastPayload!==fingerprint||!requestId){requestId=crypto.randomUUID();lastPayload=fingerprint;}
   busy=true;button.disabled=true;button.textContent="Envoi en cours…";status.textContent="Enregistrement de votre demande…";
   try{
-   const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source,requestId,fields,honey:String(fd.get("_honey")||""),...(form.dataset.bwDraftToken?{draftToken:form.dataset.bwDraftToken}:{})}),cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(25000)});
+   const response=await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source,requestId,fields,assisted:form.dataset.bwAssisted,referral:visitReferral,honey:String(fd.get("_honey")||""),...(form.dataset.bwDraftToken?{draftToken:form.dataset.bwDraftToken}:{})}),cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(25000)});
    const result=await response.json();
    if(!response.ok||result.ok!==true||typeof result.reference!=="string")throw new Error(response.status===429?"rate":result.error==="draft_expired_or_sent"?"draft_expired":"not_saved");
    status.textContent="Votre demande a bien été enregistrée.";
