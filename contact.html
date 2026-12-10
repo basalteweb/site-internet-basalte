@@ -407,6 +407,13 @@
             Plus votre demande est précise, plus la réponse pourra être utile.
           </p>
 
+          <aside id="starter-candidature" hidden style="margin:18px 0;padding:18px;border:1px solid rgba(167,214,74,.55);border-radius:16px;background:rgba(141,182,63,.09)">
+            <p class="eyebrow">BASALTE STARTER · 99,90 €</p>
+            <p><strong>Votre candidature au coup de pouce entrepreneurs.</strong></p>
+            <p>Indiquez dans le message votre SIRET, la date de création de votre entreprise et votre activité. Le tarif s’applique après vérification de votre éligibilité et dans la limite des 10 premières candidatures acceptées. Hébergement et nom de domaine non inclus.</p>
+            <p><a href="offres.html#starter" style="text-decoration:underline">Relire toutes les conditions de l’offre</a></p>
+          </aside>
+
           <form data-bw-source="contact" class="contact-form" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
 
 
@@ -589,6 +596,20 @@
     }, { threshold: 0.15 });
 
     reveals.forEach(el => revealObserver.observe(el));
+  </script>
+  <script>
+    (function(){
+      if(new URLSearchParams(location.search).get("offre") !== "starter") return;
+      var form=document.querySelector('form[data-bw-source="contact"]');
+      var intro=document.getElementById("starter-candidature");
+      if(!form || !intro) return;
+      intro.hidden=false;
+      form.elements.type_projet.value="Site One Page";
+      var msg=form.elements.message;
+      if(!msg.value.trim()) msg.value="Candidature BASALTE STARTER — 99,90 €\nSIRET : \nDate de création : \nActivité : \nPrésentation du projet : ";
+      msg.setAttribute("aria-label","Candidature Basalte Starter : SIRET, date de création, activité et projet");
+      form.querySelector('button[type="submit"]').textContent="Envoyer ma candidature";
+    })();
   </script>
   <script src="/assets/js/bw-forms.js?v=2.3"></script>
 </body>
