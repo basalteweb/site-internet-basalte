@@ -228,6 +228,25 @@
               "@id": "https://www.basalte-web.fr/#business"
             }
           }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#starter",
+          "name": "Basalte Starter — site One Page",
+          "url": "https://www.basalte-web.fr/offres.html#starter",
+          "priceCurrency": "EUR",
+          "price": 99.9,
+          "description": "Tarif de création réservé aux entrepreneurs immatriculés depuis moins de 12 mois, premier site vitrine, une offre par entreprise, dans la limite de 10 candidatures acceptées après vérification. Hors hébergement et nom de domaine.",
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site One Page Basalte Starter",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
         }
       ]
     }
@@ -1436,6 +1455,17 @@
     @media(min-width:641px) and (max-width:980px){.hero-showcase{max-width:620px;margin-inline:auto}.showcase-site-hero{min-height:250px}.showcase-site-title{font-size:35px}.showcase-phone-hero>b{font-size:17px}}
     @media(max-width:640px){.hero-showcase{padding:14px;border-radius:20px}.showcase-label{margin-bottom:13px;font-size:10px}.showcase-stage{padding-bottom:18px}.showcase-site-hero{min-height:160px;padding:18px 10px}.showcase-site-title{font-size:23px}.showcase-site-nav small{display:none}.showcase-phone{border-radius:16px;padding:4px;width:32%}.showcase-phone-screen{border-radius:11px}.showcase-phone-hero{min-height:94px;padding:9px 5px}.showcase-phone-content{padding:5px}.showcase-phone-content>div{padding:3px}.showcase-phone-nav{padding:5px 4px 0;height:26px}.showcase-footer{flex-direction:column;align-items:stretch;margin-top:18px}.showcase-footer .btn{width:100%}}
     @media(max-width:360px){.showcase-site-title{font-size:19px}.showcase-site-services b{font-size:7px}.showcase-phone-nav b{font-size:6px}.showcase-phone-hero>b{font-size:10px}}
+
+    /* Basalte Starter — offre d'accès au numérique */
+    .starter-banner{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center;gap:clamp(18px,4vw,36px);padding:clamp(20px,4vw,36px);border:1px solid rgba(167,214,74,.68);border-radius:24px;background:radial-gradient(ellipse at 0% 0%,rgba(141,182,63,.18),transparent 65%),linear-gradient(145deg,#161c14,#101310);box-shadow:0 12px 40px rgba(0,0,0,.24),0 0 32px rgba(141,182,63,.15)}
+    .starter-banner h2{font-size:clamp(25px,3.8vw,40px);line-height:1.13;letter-spacing:-.035em;margin:8px 0 12px}
+    .starter-banner p{color:var(--muted);margin:0 0 10px}
+    .starter-banner .eyebrow{color:#bfe77a}
+    .starter-banner .starter-price{display:block;color:#c5ed79;font-size:clamp(36px,5vw,58px);line-height:1.05;font-weight:900;letter-spacing:-.045em;margin-bottom:8px}
+    .starter-banner .starter-small{font-size:14px}
+    .starter-banner .btn{width:100%;text-align:center;white-space:normal;margin-top:8px}
+    @media(max-width:780px){.starter-banner{grid-template-columns:1fr}}
+
 </style>
   <link rel="stylesheet" href="assets/css/refonte-2026.css?v=3" />
   <link rel="stylesheet" href="assets/css/ai-ready.css?v=1" />
@@ -1475,6 +1505,24 @@
   </header>
 
   <main>
+    <section id="starter" aria-labelledby="starter-title" style="padding:24px 0 0">
+      <div class="container">
+        <article class="starter-banner">
+          <div>
+            <p class="eyebrow">BASALTE STARTER · COUP DE POUCE ENTREPRENEURS</p>
+            <h2 id="starter-title">Vous vous lancez ? Votre site aussi.</h2>
+            <p>Parce que le budget ne devrait jamais vous empêcher d’être visible, nous accompagnons les artisans, commerçants et indépendants qui démarrent leur activité avec un site One Page professionnel et personnalisé.</p>
+            <p class="starter-small">Entreprises de moins de 12 mois · 10 premières candidatures acceptées après vérification.</p>
+          </div>
+          <div>
+            <span class="starter-price">99,90 €</span>
+            <p class="starter-small">Paiement unique pour la création, hors hébergement et nom de domaine.</p>
+            <a href="offres.html#starter" class="btn primary" data-track="cta_starter_accueil">Découvrir l’offre et ses conditions</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="hero">
       <div class="container hero-grid">
         <div>
