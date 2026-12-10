@@ -27,6 +27,8 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 
 ## Services et tarifs
 
+- [Basalte Starter](https://www.basalte-web.fr/offres.html#starter) : création d’un premier site vitrine One Page professionnel à 99,90 € (paiement unique, hors hébergement et nom de domaine), pour artisans, commerçants, indépendants et microentrepreneurs immatriculés depuis moins de 12 mois. Une offre par entreprise ; 10 premières candidatures acceptées après vérification du SIRET et de la date de création. Une série d’ajustements, mise en ligne et socle AI-Ready inclus ; maintenance facultative. [Candidature gratuite, sans engagement](https://www.basalte-web.fr/contact.html?offre=starter#formulaire-contact).
+
 - [Offres et tarifs](https://www.basalte-web.fr/offres.html): One Page 499 € TTC (une page), Premium 999 € TTC (5 à 8 pages), Signature 1 490 à 1 990 € TTC (sur mesure et SEO local renforcé). Maintenance facultative à 14,90 €/mois. Les conditions et prix en vigueur sont publiés sur cette page.
 - [Associations](https://www.basalte-web.fr/offres.html#associations): tarifs préférentiels sur devis personnalisé pour les associations d'Auvergne-Rhône-Alpes.
 - [Demande de devis](https://www.basalte-web.fr/devis.html): formulaire pour présenter l'activité, la ville, le budget et les objectifs. Devis gratuit.
