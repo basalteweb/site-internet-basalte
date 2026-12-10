@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Offres & tarifs | BASALTE-WEB | Sites vitrines à Clermont-Ferrand, Riom & Thiers</title>
-  <meta name="description" content="Découvrez les offres BASALTE-WEB : site One Page, site Premium, site Signature et maintenance mensuelle pour artisans, commerçants et indépendants à Clermont-Ferrand, Riom, Thiers et alentours." />
+  <meta name="description" content="Découvrez les offres BASALTE-WEB : One Page, Premium, Signature, maintenance et Basalte Starter à 99,90 € sous conditions pour les entrepreneurs qui se lancent." />
   <link rel="canonical" href="https://www.basalte-web.fr/offres.html" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#050505" />
@@ -247,6 +247,25 @@
             "@type": "Service",
             "name": "Création ou refonte de site pour une association",
             "description": "Tarifs préférentiels pour les associations d’Auvergne-Rhône-Alpes, sur devis personnalisé.",
+            "provider": {
+              "@id": "https://www.basalte-web.fr/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "@id": "https://www.basalte-web.fr/offres.html#starter",
+          "name": "Basalte Starter — site One Page",
+          "url": "https://www.basalte-web.fr/offres.html#starter",
+          "priceCurrency": "EUR",
+          "price": 99.9,
+          "description": "Tarif de création réservé aux entrepreneurs immatriculés depuis moins de 12 mois, premier site vitrine, une offre par entreprise, dans la limite de 10 candidatures acceptées après vérification. Hors hébergement et nom de domaine.",
+          "seller": {
+            "@id": "https://www.basalte-web.fr/#business"
+          },
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Site One Page Basalte Starter",
             "provider": {
               "@id": "https://www.basalte-web.fr/#business"
             }
@@ -711,6 +730,24 @@
     @media(max-width:640px){
       #associations .association-offer{box-shadow:0 12px 30px rgba(0,0,0,.25),0 0 16px rgba(167,214,74,.18),0 0 38px rgba(141,182,63,.10)}
     }
+
+    /* Basalte Starter — coup de pouce entrepreneurs */
+    #starter{scroll-margin-top:100px}
+    .starter-panel{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,48px);padding:clamp(22px,4vw,44px);border:1px solid rgba(167,214,74,.68);border-radius:26px;background:radial-gradient(ellipse at 0% 0%,rgba(141,182,63,.18),transparent 65%),linear-gradient(145deg,#161c14,#101310);box-shadow:0 12px 45px rgba(0,0,0,.3),0 0 34px rgba(141,182,63,.14)}
+    .starter-panel h2{font-size:clamp(27px,3.8vw,42px);line-height:1.13;letter-spacing:-.035em;margin:10px 0 16px}
+    .starter-panel h3{font-size:18px;margin:18px 0 10px}
+    .starter-panel p{color:var(--muted);margin:0 0 14px}
+    .starter-panel .starter-price{font-size:clamp(40px,6vw,66px);font-weight:900;color:#c5ed79;line-height:1.05;letter-spacing:-.045em;margin:20px 0 8px}
+    .starter-panel .starter-caption{font-size:14px}
+    .starter-panel .starter-list{list-style:none;padding:0;display:grid;gap:9px;margin:12px 0 20px}
+    .starter-panel .starter-list li{position:relative;padding-left:23px;color:#e5e9e3;line-height:1.5}
+    .starter-panel .starter-list li::before{content:"✓";position:absolute;left:0;color:#a7d64a;font-weight:800}
+    .starter-terms{padding:clamp(18px,3vw,26px);border-radius:18px;border:1px solid rgba(255,255,255,.13);background:rgba(0,0,0,.22)}
+    .starter-terms h3:first-child{margin-top:0}
+    .starter-terms p{font-size:14px}
+    .starter-terms .btn{width:100%;text-align:center;white-space:normal;margin-top:8px}
+    @media(max-width:780px){.starter-panel{grid-template-columns:1fr}}
+
 </style>
   <link rel="stylesheet" href="assets/css/refonte-2026.css" />
   <link rel="stylesheet" href="assets/css/ai-ready.css?v=1" />
@@ -767,6 +804,7 @@
           <div class="hero-actions">
             <a href="devis.html" class="btn primary" data-track="cta_devis_hero_offres">Demander un devis</a>
             <a href="#comparatif" class="btn secondary">Comparer les offres</a>
+            <a href="#starter" class="btn secondary">Je lance mon activité · 99,90 €</a>
           </div>
         </div>
 
@@ -792,6 +830,45 @@
             </div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <section id="starter" aria-labelledby="starter-title">
+      <div class="container">
+        <article class="starter-panel">
+          <div>
+            <p class="eyebrow">BASALTE STARTER · COUP DE POUCE ENTREPRENEURS</p>
+            <h2 id="starter-title">Les grandes aventures commencent parfois par une seule page.</h2>
+            <p>Se lancer demande déjà beaucoup d’énergie et d’investissement. Parce que le budget ne devrait pas être un obstacle à votre visibilité, BASALTE-WEB accompagne les entrepreneurs qui démarrent leur activité avec un tarif exceptionnel sur la création de leur premier site professionnel.</p>
+            <div class="starter-price">99,90 €</div>
+            <p class="starter-caption">Prix de création en paiement unique, hors hébergement et nom de domaine. Offre soumise à éligibilité.</p>
+            <h3>Votre site One Page comprend</h3>
+            <ul class="starter-list">
+              <li>Une page complète, personnalisée à votre activité</li>
+              <li>Un design professionnel adapté à tous les écrans</li>
+              <li>Présentation de vos services, photos, logo et coordonnées</li>
+              <li>Formulaire de contact et boutons de prise de contact</li>
+              <li>Référencement de base et socle AI-Ready</li>
+              <li>Mise en ligne et une série d’ajustements avant livraison</li>
+            </ul>
+            <p><strong>Vous croyez en votre projet. Nous aussi.</strong></p>
+          </div>
+          <div class="starter-terms">
+            <h3>Qui peut en bénéficier ?</h3>
+            <ul class="starter-list">
+              <li>Artisans, commerçants, indépendants et microentrepreneurs qui se lancent</li>
+              <li>Entreprise immatriculée depuis moins de 12 mois au moment de la demande</li>
+              <li>Premier site vitrine pour l’activité, une offre par entreprise</li>
+              <li>SIRET et date de création à communiquer lors de la candidature</li>
+              <li>10 premières candidatures acceptées, après vérification de l’éligibilité</li>
+            </ul>
+            <h3>Les modalités, en toute transparence</h3>
+            <p>Le client fournit ses informations, ses textes, ses photos et son logo s’il en dispose. Le périmètre et le délai sont confirmés par devis avant tout engagement.</p>
+            <p>Hébergement et nom de domaine facturés séparément selon le prestataire choisi. Maintenance facultative, sans abonnement obligatoire. Pages supplémentaires, boutique en ligne, fonctionnalités spécifiques et modifications supplémentaires sur devis.</p>
+            <p>Déposer une candidature est gratuit et sans engagement. L’acceptation n’est pas automatique.</p>
+            <a href="contact.html?offre=starter#formulaire-contact" class="btn primary" data-track="cta_candidature_starter">Vérifier mon éligibilité et candidater</a>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -912,6 +989,7 @@
                 <li>Préparation aux recherches par IA incluse, sans supplément</li>
               </ul>
               <a href="devis.html" class="btn secondary" data-track="cta_devis_one_page">Demander cette offre</a>
+              <p style="margin-top:12px;font-size:14px">Vous démarrez votre activité ? <a href="#starter" style="color:#a7d64a;text-decoration:underline">Découvrez Basalte Starter à 99,90 € sous conditions.</a></p>
             </div>
           </article>
 
