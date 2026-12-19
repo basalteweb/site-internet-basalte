@@ -44,6 +44,8 @@ BASALTE-WEB intervient principalement à Clermont-Ferrand, Riom, Thiers, Chamali
 
 ## Informations de référence
 
+- [Refonte de site vitrine](https://www.basalte-web.fr/refonte.html) — exemple fictif avant et après, présentation des améliorations sur mobile et demande de refonte.
+
 - [Accueil](https://www.basalte-web.fr/): présentation générale des prestations.
 - [À propos](https://www.basalte-web.fr/a-propos.html): approche et accompagnement.
 - [Réalisations](https://www.basalte-web.fr/realisations.html) : projet client STOOM (site en ligne https://stoom.fr/) et Maison des Parents (refonte en cours selon la page des réalisations).
