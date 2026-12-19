@@ -161,14 +161,67 @@ header .link{min-height:38px;font-size:.875rem;padding:0 10px}main.wrap{padding-
 .request-form button{justify-self:start;background:var(--key);color:#101610;font-weight:bold;padding:14px 25px;border-radius:6px}
 .request-form button:disabled{opacity:.6;cursor:progress}.request-form .form-note{font-size:.92rem;color:#c3c6c1}
 @media(max-width:720px){.request-form{grid-template-columns:minmax(0,1fr)}.request-form button{width:100%}}
+</style><style>html{scroll-padding-top:100px}
+.bwTop,.bwTop *{box-sizing:border-box}
+header.bwTop{--bh:82px;position:sticky;z-index:90;top:0;background:#080908fa;border-bottom:1px solid #ffffff1a;color:white;font:400 16px/1.35 'Manrope',DM,Arial,sans-serif}
+.bwShell,.bwLogo,.bwActions,.bwMain,.bwTop summary,.bwQuote{display:flex;align-items:center}
+.bwShell{margin:0 auto;width:min(90%,1380px);height:var(--bh);justify-content:space-between;gap:22px}
+.bwTop a,.bwTop summary,.bwLogo{color:inherit;text-decoration:none;transition:color .18s,background .18s;cursor:pointer}
+.bwLogo{font:700 21px/1 'Space Grotesk',Space,Arial,sans-serif;letter-spacing:-.06em;gap:9px;white-space:nowrap;flex-shrink:0}
+.bwLogo>span{display:block;width:52px;height:44px;position:relative;overflow:hidden;mix-blend-mode:screen}
+.bwLogo img{width:100px;height:100px;position:absolute;max-width:none;top:-12px;left:-24px}
+.bwLogo b span{color:#c2f66a;margin-left:.14em}.bwLogo b{color:#fff}
+.bwMain{font-size:15px;gap:clamp(20px,2.2vw,41px);color:#e1e3e1;font-weight:600}
+.bwTop summary{list-style:none;gap:7px;min-height:44px;user-select:none}.bwTop summary::-webkit-details-marker{display:none}
+.bwTop a:focus-visible,.bwTop summary:focus-visible{outline:2px solid #c2f66a;outline-offset:3px}
+.bwTop [aria-current=page],.bwMain a:hover,.bwTop summary:hover,.bwMain details[open] summary,.bwDrawerBody a:hover{color:#c2f66a}
+.bwSub{position:relative}.bwSub svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.75}.bwSub[open] svg{transform:rotate(180deg)}
+.bwSub>div,.bwDrawerBody{position:absolute;background:#111412;box-shadow:0 24px 60px #0008;border:1px solid #ffffff29}
+.bwSub>div{left:-22px;top:calc(100% + 6px);padding:9px;border-radius:12px;width:max-content}
+.bwSub>div a{display:block;padding:13px 15px;border-radius:6px}.bwSub>div a:hover{background:#ffffff09}
+.bwTop .bwQuote{color:#111511;background:#c2f66a;min-height:46px;padding:12px 21px;border-radius:8px;font-size:14px;font-weight:700;white-space:nowrap;justify-content:center}
+.bwTop .bwQuote:hover{background:#d4fc93;color:#111511}.bwDrawer,.bwQuote span+span{display:none}
+@media(max-width:1110px){
+ header.bwTop{--bh:72px}.bwMain{display:none}.bwDrawer{display:block}.bwActions{gap:20px}.bwDrawer summary{gap:9px;font-weight:700;font-size:15px}
+ .bwDrawer i{display:grid;align-content:center;gap:5px;width:22px;height:44px}
+ .bwDrawer i:before,.bwDrawer i:after{content:'';display:block;width:100%;height:2px;background:currentColor;transition:transform .18s}
+ .bwDrawer[open] i:before{transform:translateY(3.5px) rotate(45deg)}.bwDrawer[open] i:after{transform:translateY(-3.5px) rotate(-45deg)}
+ .bwDrawerBody{position:absolute;right:4%;top:100%;width:min(430px,100%);max-height:calc(100dvh - var(--bh));overflow:auto;overscroll-behavior:contain;padding:7px 25px max(16px,env(safe-area-inset-bottom));border-radius:0 0 16px 16px}
+ .bwDrawerBody a{font-size:17px;font-weight:600;min-height:49px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff17}
+ .bwDrawerBody a:last-child{border:0;color:#c2f66a}.bwDrawerBody a[aria-current]:after{content:"";width:6px;height:6px;background:#c2f66a;border-radius:50%}
+}
+@media(max-width:620px){
+ html{scroll-padding-top:80px}header.bwTop{--bh:65px}.bwShell{width:92%;gap:8px}
+ .bwLogo{font-size:17px;gap:6px}.bwLogo>span{width:36px;height:32px}.bwLogo img{width:70px;height:70px;top:-8px;left:-17px}
+ .bwTop .bwQuote{font-size:13px;min-height:38px;padding:10px 12px;border-radius:6px}.bwQuote span+span{display:inline}.bwQuote span:first-child{display:none}
+ .bwDrawerBody{right:0;width:100%;border-radius:0}.bwActions{gap:14px}.bwDrawer summary{font-size:14px;gap:7px}.bwDrawer i{width:20px}
+}
+@media(max-width:380px){.bwDrawer summary span{display:none}.bwDrawer summary{padding:0 5px}.bwLogo{font-size:16px}.bwActions{gap:10px}.bwTop .bwQuote{font-size:12px;padding:9px 10px}}
+@media(max-width:318px){.bwLogo b{display:none}}
 </style></head>
 <body>
 <noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNDD93QP" height="0" width="0" style="display:none;visibility:hidden"></iframe>
   </noscript>
-<header><div class="wrap">
-<a class="brand" href="https://www.basalte-web.fr/" aria-label="Accueil de Basalte Web"><span class="glyph"><img alt="" src="assets/images/logobasaltenoir.webp"></span><b>BASALTE<span>-WEB</span></b></a>
-<nav aria-label="Navigation principale"><a href="https://www.basalte-web.fr/">Accueil</a><a href="#demos" aria-current="page">Démos</a><a href="https://www.basalte-web.fr/realisations.html">Réalisations</a><a href="https://www.basalte-web.fr/offres.html">Tarifs</a><a class="link" href="https://www.basalte-web.fr/contact.html#formulaire-contact">Parler de mon projet</a></nav></div></header>
+<header class="bwTop">
+<div class="bwShell">
+  <a class="bwLogo" href="/index.html" aria-label="Basalte Web, accueil"><span><img src="/assets/images/logobasaltenoir.webp" alt="" width="100" height="100"></span><b>BASALTE<span>WEB</span></b></a>
+  <div class="bwMain" role="navigation" aria-label="Navigation principale">
+   <a href="/index.html">Accueil</a><a href="/exemples.html" aria-current="page">Démos</a><a href="/realisations.html">Réalisations</a><a href="/offres.html">Tarifs</a>
+   <details class="bwSub"><summary>Le studio<svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><div>
+   <a href="/a-propos.html">À propos</a><a href="/secteurs.html">Secteurs d’intervention</a><a href="/ai-ready.html">AI-Ready</a><a href="/faq.html">Questions fréquentes</a>
+   </div></details><a href="/contact.html">Contact</a>
+  </div>
+  <div class="bwActions"><a href="/devis.html" class="bwQuote"><span>Demander un devis</span><span>Devis gratuit</span></a>
+  <details class="bwDrawer">
+   <summary aria-label="Menu"><span>Menu</span><i></i></summary>
+   <div role="navigation" aria-label="Menu du site" class="bwDrawerBody">
+   <a href="/index.html">Accueil</a><a href="/exemples.html" aria-current="page">Démos par métier</a><a href="/realisations.html">Nos réalisations</a><a href="/offres.html">Offres et tarifs</a><a href="/a-propos.html">À propos</a><a href="/secteurs.html">Secteurs d’intervention</a><a href="/ai-ready.html">AI-Ready</a><a href="/faq.html">Questions fréquentes</a><a href="/contact.html">Contact</a>
+   <a href="/devis.html">Demander un devis</a><a href="tel:+33670396322">06 70 39 63 22</a>
+   </div>
+  </details></div>
+</div></header>
+
 <main class="wrap" id="demos"><span id="catalogue" style="position:absolute"></span>
 <section aria-labelledby="galleryTitle"><h1 id="galleryTitle">Les démos <span>par métier.</span></h1>
 <p class="intro">Choisissez une activité et essayez le site comme le ferait votre client.</p>
@@ -335,4 +388,14 @@ window.addEventListener('hashchange',()=>{if(['#proposer-demo','#demoRequestForm
 
 </script>
 <script src="/assets/js/bw-forms.js?v=2.3"></script>
-</body></html>
+<script>(()=>{const root=document.querySelector('.bwTop');if(!root)return;
+const panels=Array.from(root.querySelectorAll('details'));
+function hide(e){for(const d of panels)if(d.open&&!d.contains(e.target))d.open=false}
+document.addEventListener('click',hide);document.addEventListener('focusin',hide);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')panels.forEach(d=>{if(d.open){d.open=false;d.querySelector('summary').focus()}})});
+root.addEventListener('click',e=>{if(e.target.closest('a'))panels.forEach(d=>d.open=false)});
+window.addEventListener('pageshow',()=>panels.forEach(d=>d.open=false));
+matchMedia('(max-width:1110px)').addEventListener('change',()=>panels.forEach(d=>d.open=false));
+})();
+</script></body></html>
+
