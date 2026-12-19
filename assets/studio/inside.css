@@ -1,0 +1,29 @@
+.seat{padding-block:clamp(54px,6.6vw,114px)}.seat .title{max-width:16ch}
+.seat .photo{aspect-ratio:1.04}.seat .portrait{max-height:590px;aspect-ratio:1;object-position:center 31%}
+.paperHero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(65px,8.5vw,160px) 0}
+.paperHero img,.paperHero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.paperHero:before{content:'';background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.7) 41%,rgba(0,0,0,.1)),linear-gradient(0deg,#0005,transparent);z-index:-1}
+.paperHero .title{max-width:15ch}.paperHero .lede{color:#ecece4;max-width:48ch}.paperHero .btn.ghost{background:#0005}
+.states{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,54px);margin-top:42px}
+.states h3{margin:21px 0 15px;font-size:clamp(1.54rem,2.1vw,2.25rem)}
+.states p{color:var(--dim);line-height:1.63}.states article{border-top:1px solid var(--line);padding-top:27px}.states article b{font:700 1rem var(--font);color:#51682e}
+.states figure{overflow:hidden;border-radius:12px}
+.states figure img{width:100%;aspect-ratio:1.47;object-fit:cover;transition:transform .65s}
+.states a:hover img{transform:scale(1.04)}.states a .lineLink{margin-top:20px}
+.projectNote{max-width:760px;padding-top:clamp(49px,6vw,104px)}.projectNote .title{margin-bottom:0}
+.projectFirst{padding-top:clamp(41px,5vw,90px)}
+.projectFirst .photo{aspect-ratio:1.05}.listLine{list-style:none;padding:0;margin:28px 0}.listLine li{padding:13px 0;border-top:1px solid var(--line)}
+.listLine li:last-child{border-bottom:1px solid var(--line)}
+.listLine strong{display:block;font-weight:700}.listLine p{color:var(--dim);font-size:.975rem}
+.emblem{border-radius:16px;background:#dfeadf;aspect-ratio:1.3;display:grid;place-items:center}
+.emblem svg{width:62%;height:auto}.emblem path{stroke-linecap:round;stroke-linejoin:round}
+.encounter{text-align:center}.encounter h2,.encounter p{margin-inline:auto}.encounter .actions{justify-content:center}
+.law{background:var(--paper);color:var(--ink)}.law .container{max-width:min(90%,920px);margin:auto}
+.law .hero{background:#111410;color:#fff;padding:clamp(45px,5vw,92px) 0}
+.law .eyebrow{letter-spacing:.085em;text-transform:uppercase;font-size:.81rem;color:var(--lime)}
+.law h1{font-size:clamp(2.4rem,5.6vw,5.5rem);letter-spacing:-.06em;margin:19px 0}.law .lead{font-size:1.15rem;line-height:1.6;color:#e3e5e0}
+.law .notice{margin-top:15px}.law .legal-grid{padding:34px 0 85px;overflow-wrap:anywhere;line-height:1.77}
+.law .legal-card{border-bottom:1px solid #0002;padding:35px 0;color:#33372f}.law h2{color:var(--ink);font-size:clamp(1.6rem,2.3vw,2.18rem);margin-bottom:23px}
+.law .legal-card p+p{margin-top:12px}.law .legal-grid a{text-decoration:underline;text-underline-offset:3px}
+.law .legal-grid ul{padding-left:22px;margin:17px 0}.law .legal-grid h3{margin:21px 0 11px}
+@media(max-width:720px){.states{grid-template-columns:1fr;margin-top:30px;gap:32px}.states h3{margin-top:12px}.states a .lineLink{margin-top:11px}.states article{padding-top:17px}.seat .portrait{aspect-ratio:1.14}.paperHero .title{font-size:clamp(2.48rem,10vw,4rem);overflow-wrap:break-word}.paperHero:before{background:linear-gradient(90deg,#080908d6,#0007),linear-gradient(0deg,#0005,transparent)}.paperHero{padding:52px 0}.seat{padding:43px 0}.projectFirst .photo{aspect-ratio:1.45}.emblem{aspect-ratio:1.7}.emblem svg{width:54%}.region.swap .photo{grid-row:1}}

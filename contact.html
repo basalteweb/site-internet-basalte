@@ -1,616 +1,104 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Contact | BASALTE-WEB | Création de sites vitrines en Auvergne</title>
-  <meta name="description" content="Contactez BASALTE-WEB pour créer un site vitrine professionnel à Clermont-Ferrand, Riom, Thiers et alentours. Demande de devis en ligne." />
-  <link rel="canonical" href="https://www.basalte-web.fr/contact.html" />
-  <meta name="robots" content="index, follow" />
-  <meta name="theme-color" content="#050505" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Contact | BASALTE-WEB" />
-  <meta property="og:description" content="Demandez un devis pour votre site vitrine professionnel avec BASALTE-WEB." />
-  <meta property="og:url" content="https://www.basalte-web.fr/contact.html" />
-  <meta property="og:image" content="https://www.basalte-web.fr/assets/images/og-basalte-web.webp" />
-  <meta property="og:locale" content="fr_FR" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Contact | BASALTE-WEB" />
-  <meta name="twitter:description" content="Création de sites vitrines pour artisans, commerçants et indépendants en Auvergne." />
-  <meta name="twitter:image" content="https://www.basalte-web.fr/assets/images/og-basalte-web.webp" />
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFS158TME5"></script>
-  <script>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Contact | BASALTE-WEB | Création de sites vitrines en Auvergne</title><meta name="description" content="Contactez BASALTE-WEB pour créer un site vitrine professionnel à Clermont-Ferrand, Riom, Thiers et alentours. Demande de devis en ligne."><meta name="theme-color" content="#080908">
+ <meta name="robots" content="index, follow"><link rel="canonical" href="https://www.basalte-web.fr/contact.html"><link rel="icon" type="image/png" href="/logo.png">
+ <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Contact | BASALTE-WEB | Création de sites vitrines en Auvergne"><meta property="og:description" content="Contactez BASALTE-WEB pour créer un site vitrine professionnel à Clermont-Ferrand, Riom, Thiers et alentours. Demande de devis en ligne."><meta property="og:url" content="https://www.basalte-web.fr/contact.html"><meta property="og:image" content="https://www.basalte-web.fr/assets/images/og-basalte-web.webp">
+ <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Contact | BASALTE-WEB | Création de sites vitrines en Auvergne"><meta name="twitter:description" content="Contactez BASALTE-WEB pour créer un site vitrine professionnel à Clermont-Ferrand, Riom, Thiers et alentours. Demande de devis en ligne."><meta name="twitter:image" content="https://www.basalte-web.fr/assets/images/og-basalte-web.webp">
+ <link rel="alternate" type="application/json" title="Basalte Web AI-Connect" href="/ai-connect.json">
+ <link rel="preload" href="/assets/fonts/basalte-demos/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+ <link rel="stylesheet" href="/assets/css/studio.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-MFS158TME5"></script><script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag("js", new Date());
     gtag("config", "G-MFS158TME5");
-  </script>
-
-  <script>
+  </script><script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":
     new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
     "https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,"script","dataLayer","GTM-KNDD93QP");
-  </script>
-
-  <link rel="stylesheet" href="assets/css/style.css" />
-
-  <style>
-    .contact-grid{
-      display:grid;
-      grid-template-columns:0.9fr 1.1fr;
-      gap:26px;
-      align-items:stretch;
-    }
-
-    .contact-panel{
-      border:1px solid rgba(141,182,63,.35);
-      border-radius:28px;
-      background:linear-gradient(145deg,rgba(141,182,63,.10),rgba(255,255,255,.035));
-      box-shadow:var(--shadow);
-      padding:32px;
-    }
-
-    .contact-panel p{
-      color:var(--muted);
-      margin-bottom:16px;
-    }
-
-    .contact-points{
-      display:grid;
-      gap:14px;
-      margin-top:24px;
-    }
-
-    .contact-point{
-      border:1px solid var(--line);
-      border-radius:18px;
-      background:rgba(255,255,255,.045);
-      padding:18px;
-    }
-
-    .contact-point strong{
-      display:block;
-      color:var(--green-light);
-      margin-bottom:6px;
-      font-size:17px;
-    }
-
-    .contact-point span{
-      color:var(--muted);
-      font-size:14px;
-    }
-
-    .contact-form-box{
-      border:1px solid rgba(141,182,63,.35);
-      border-radius:28px;
-      background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
-      box-shadow:var(--shadow);
-      padding:30px;
-    }
-
-    .contact-form{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:14px;
-      margin-top:22px;
-    }
-
-    .contact-form .full{
-      grid-column:1 / -1;
-    }
-
-    .contact-form textarea{
-      min-height:150px;
-      grid-column:1 / -1;
-    }
-
-    .contact-form button{
-      grid-column:1 / -1;
-    }
-
-    .notice-box{
-      border:1px solid var(--line);
-      border-radius:24px;
-      background:rgba(255,255,255,.04);
-      padding:26px;
-    }
-
-    .notice-box p{
-      color:var(--muted);
-      margin-bottom:10px;
-    }
-
-    .notice-box strong{
-      color:var(--green-light);
-    }
-
-    .reveal{
-      opacity:0;
-      transform:translateY(32px);
-      transition:opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal-left{
-      opacity:0;
-      transform:translateX(-32px);
-      transition:opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal-right{
-      opacity:0;
-      transform:translateX(32px);
-      transition:opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal.is-visible,
-    .reveal-left.is-visible,
-    .reveal-right.is-visible{
-      opacity:1;
-      transform:translate(0,0);
-    }
-
-    @media(max-width:980px){
-      .contact-grid{
-        grid-template-columns:1fr;
-      }
-    }
-
-    @media(max-width:640px){
-      .contact-form{
-        grid-template-columns:1fr;
-      }
-    }
-
-    @media(prefers-reduced-motion:reduce){
-      .reveal,
-      .reveal-left,
-      .reveal-right{
-        opacity:1;
-        transform:none;
-        transition:none;
-      }
-    }
-  
-    /* Navigation : passage au menu mobile avant que les liens ne débordent. */
-    @media (min-width:981px) and (max-width:1180px){
-      .topbar .burger{display:block}
-      .topbar .menu{position:absolute;left:18px;right:18px;top:82px;display:none;flex-direction:column;align-items:flex-start;gap:18px;background:#070907;border:1px solid var(--line);border-radius:18px;padding:22px}
-      .topbar .menu.open{display:flex}
-      .topbar .menu a.active:after{display:none}
-    }
-    @media (min-width:1181px){
-      .topbar .menu{gap:17px;font-size:13px}
-      .topbar .nav{gap:16px}
-      .topbar .menu a.btn{padding:12px 16px}
-    }
-
-    /* Accueil contact : photo préservée, contenu lisible sur une surface unie. */
-    .contact-start{min-width:0;overflow:hidden;border:1px solid rgba(179,223,104,.24);border-radius:24px;background:#111713;box-shadow:0 20px 55px rgba(0,0,0,.3)}
-    .contact-start-photo{position:relative;min-height:180px;aspect-ratio:2.5/1;background:linear-gradient(0deg,rgba(8,12,9,.72),transparent 75%),url("assets/images/exemple-couvreur.webp") center 48%/cover no-repeat;display:flex;align-items:flex-end;padding:20px 26px}
-    .contact-start-photo span{color:#fff;font-size:12px;letter-spacing:.045em;font-weight:750}
-    .contact-start-body{padding:clamp(22px,3vw,32px)}
-    .contact-start-body h2{font-size:clamp(25px,2.4vw,36px);margin:0 0 10px}
-    .contact-start-body>p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.55;margin-bottom:20px}
-    .contact-start-steps{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:12px}
-    .contact-start-steps li{display:flex;gap:12px;align-items:center;min-width:0}
-    .contact-start-steps li>span{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:10px;background:rgba(179,223,104,.08);border:1px solid rgba(179,223,104,.24);font-size:11px;font-weight:800;color:var(--green-light,#b3df68)}
-    .contact-start-steps strong,.contact-start-steps small{display:block}
-    .contact-start-steps strong{font-size:14px;line-height:1.3}
-    .contact-start-steps small{color:var(--muted);font-size:12px;line-height:1.45;margin-top:3px}
-    .contact-start-body .btn{width:100%;display:flex;justify-content:space-between;gap:12px}
-    @media(min-width:641px) and (max-width:980px){.contact-start{max-width:620px;width:100%;margin-inline:auto}}
-    @media(max-width:640px){.contact-start{border-radius:18px}.contact-start-photo{min-height:140px;padding:14px 20px}.contact-start-body{padding:20px}.contact-start-body h2{font-size:26px}}
-</style>
-  <link rel="stylesheet" href="assets/css/refonte-2026.css?v=3" />
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://www.basalte-web.fr/#business",
-      "name": "BASALTE-WEB",
-      "url": "https://www.basalte-web.fr/",
-      "description": "BASALTE-WEB est une activité indépendante de création et de refonte de sites internet vitrines basée à Durtol (63830), dans le Puy-de-Dôme, pour les artisans, commerçants, indépendants et associations.",
-      "logo": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
-      "image": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp",
-      "areaServed": [
-        "Durtol",
-        "Clermont-Ferrand",
-        "Riom",
-        "Thiers",
-        "Chamalières",
-        "Aubière",
-        "Cournon-d'Auvergne",
-        "Beaumont",
-        "Cébazat",
-        "Gerzat",
-        "Mozac",
-        "Volvic",
-        "Lezoux",
-        "Puy-de-Dôme"
-      ],
-      "email": "basalteweb@gmail.com",
-      "telephone": "+33670396322",
-      "priceRange": "499 € – 1990 € pour la création de sites",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "Demandes commerciales",
-        "email": "basalteweb@gmail.com",
-        "telephone": "+33670396322",
-        "url": "https://www.basalte-web.fr/contact.html",
-        "availableLanguage": "fr"
-      },
-      "hasOfferCatalog": {
-        "@id": "https://www.basalte-web.fr/offres.html#catalogue"
-      },
-      "legalName": "Arnaud BLANC, Entrepreneur individuel (EI)",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "SIREN",
-        "value": "842782724"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Durtol",
-        "postalCode": "63830",
-        "addressRegion": "Auvergne-Rhône-Alpes",
-        "addressCountry": "FR"
-      },
-      "founder": {
-        "@type": "Person",
-        "@id": "https://www.basalte-web.fr/a-propos.html#fondateur",
-        "name": "Arnaud BLANC"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.basalte-web.fr/#website",
-      "url": "https://www.basalte-web.fr/",
-      "name": "BASALTE-WEB",
-      "inLanguage": "fr-FR",
-      "publisher": {
-        "@id": "https://www.basalte-web.fr/#business"
-      }
-    },
-    {
-      "@type": "ContactPage",
-      "@id": "https://www.basalte-web.fr/contact.html#webpage",
-      "url": "https://www.basalte-web.fr/contact.html",
-      "name": "Contact BASALTE-WEB",
-      "inLanguage": "fr-FR",
-      "isPartOf": {
-        "@id": "https://www.basalte-web.fr/#website"
-      },
-      "about": {
-        "@id": "https://www.basalte-web.fr/#business"
-      },
-      "mainEntity": {
-        "@id": "https://www.basalte-web.fr/#business"
-      }
-    }
-  ]
-}
-  </script>
-</head>
-
-<body>
-  <noscript>
+  </script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.basalte-web.fr/#business", "name": "BASALTE-WEB", "url": "https://www.basalte-web.fr/", "description": "BASALTE-WEB est une activité indépendante de création et de refonte de sites internet vitrines basée à Durtol (63830), dans le Puy-de-Dôme, pour les artisans, commerçants, indépendants et associations.", "logo": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp", "image": "https://www.basalte-web.fr/assets/images/logobasaltenoir.webp", "areaServed": ["Durtol", "Clermont-Ferrand", "Riom", "Thiers", "Chamalières", "Aubière", "Cournon-d'Auvergne", "Beaumont", "Cébazat", "Gerzat", "Mozac", "Volvic", "Lezoux", "Puy-de-Dôme"], "email": "basalteweb@gmail.com", "telephone": "+33670396322", "contactPoint": {"@type": "ContactPoint", "contactType": "Demandes commerciales", "email": "basalteweb@gmail.com", "telephone": "+33670396322", "url": "https://www.basalte-web.fr/contact.html", "availableLanguage": "fr"}, "hasOfferCatalog": {"@id": "https://www.basalte-web.fr/offres.html#catalogue"}, "legalName": "Arnaud BLANC, Entrepreneur individuel (EI)", "identifier": {"@type": "PropertyValue", "propertyID": "SIREN", "value": "842782724"}, "address": {"@type": "PostalAddress", "addressLocality": "Durtol", "postalCode": "63830", "addressRegion": "Auvergne-Rhône-Alpes", "addressCountry": "FR"}, "founder": {"@type": "Person", "@id": "https://www.basalte-web.fr/a-propos.html#fondateur", "name": "Arnaud BLANC"}}, {"@type": "WebSite", "@id": "https://www.basalte-web.fr/#website", "url": "https://www.basalte-web.fr/", "name": "BASALTE-WEB", "inLanguage": "fr-FR", "publisher": {"@id": "https://www.basalte-web.fr/#business"}}, {"@type": "ContactPage", "@id": "https://www.basalte-web.fr/contact.html#webpage", "url": "https://www.basalte-web.fr/contact.html", "name": "Contact BASALTE-WEB", "inLanguage": "fr-FR", "isPartOf": {"@id": "https://www.basalte-web.fr/#website"}, "about": {"@id": "https://www.basalte-web.fr/#business"}, "mainEntity": {"@id": "https://www.basalte-web.fr/#business"}}]}</script>
+<link rel="stylesheet" href="/assets/studio/forms.css"></head><body><noscript>
     <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNDD93QP"
     height="0" width="0" style="display:none;visibility:hidden"></iframe>
-  </noscript>
-
-  <header class="topbar">
-    <div class="container nav">
-      <a href="index.html" class="logo" aria-label="Accueil BASALTE-WEB">
-        <img src="assets/images/logobasaltenoir.webp" alt="Logo BASALTE-WEB">
-      </a>
-
-      <button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button>
-
-      <nav class="menu" id="menu" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="offres.html">Offres & Tarifs</a>
-        <a href="exemples.html">Exemples</a>
-        <a href="realisations.html">Nos réalisations</a>
-        <a href="secteurs.html">Secteurs</a>
-        <a href="a-propos.html">À propos</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html" class="active">Contact</a>
-        <a href="devis.html" class="btn primary">Demander un devis</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">Contact</p>
-          <h1>Parlons de votre <span>site vitrine.</span></h1>
-          <p class="lead">
-            Vous avez un projet de site internet pour votre activité ?
-            Envoyez votre demande : BASALTE-WEB vous répond pour cadrer la solution la plus adaptée.
-          </p>
-
-          <div class="locations">
-            <span class="pill">Clermont-Ferrand</span>
-            <span class="pill">Riom</span>
-            <span class="pill">Thiers</span>
-            <span class="pill">Puy-de-Dôme</span>
-          </div>
-
-          <div class="hero-actions">
-            <a href="#formulaire-contact" class="btn primary">Remplir le formulaire</a>
-            <a href="offres.html" class="btn secondary">Voir les offres</a>
-          </div>
-        </div>
-
-        <aside class="contact-start" aria-labelledby="contact-start-title">
-          <div class="contact-start-photo" aria-hidden="true">
-            <span>De votre métier à votre site</span>
-          </div>
-          <div class="contact-start-body">
-            <p class="eyebrow">Un premier échange</p>
-            <h2 id="contact-start-title">Une demande claire,<br>une réponse utile.</h2>
-            <p>Site One Page, Premium ou Signature : identifions ensemble la formule adaptée à votre activité.</p>
-            <ol class="contact-start-steps">
-              <li><span class="bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12a20 20 0 0 0 18 0M12 12v3"/></svg></span><div><strong>Votre activité</strong><small>Présentez votre métier et vos besoins.</small></div></li>
-              <li><span class="bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m13 5 6 6M4 20l5-1 12-12a2.1 2.1 0 0 0-3-3L6 16l-2 4Z"/><path d="M13 20h8"/></svg></span><div><strong>Votre projet</strong><small>Création, refonte ou simple question.</small></div></li>
-              <li><span class="bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-4.5a8.5 8.5 0 1 1 15.1-5Z"/><path d="M8 11h7M8 14h5"/></svg></span><div><strong>Notre réponse</strong><small>Une orientation adaptée à votre projet.</small></div></li>
-            </ol>
-            <a href="#formulaire-contact" class="btn primary">Présenter mon projet <span aria-hidden="true">→</span></a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="formulaire-contact">
-      <div class="container contact-grid">
-        <aside class="contact-panel reveal-left">
-          <p class="eyebrow">Avant d’envoyer</p>
-          <h2>Quelques informations suffisent pour commencer.</h2>
-          <p>
-            Le formulaire permet de comprendre votre activité, votre zone géographique,
-            le type de site souhaité et l’objectif principal de votre présence en ligne.
-          </p>
-
-          <div class="contact-points">
-            <div class="contact-point">
-              <strong>Réponse claire</strong>
-              <span>Une réponse adaptée à votre demande, sans langage technique inutile.</span>
-            </div>
-
-            <div class="contact-point">
-              <strong>Projet cadré</strong>
-              <span>Votre besoin est analysé pour identifier la formule la plus cohérente.</span>
-            </div>
-
-            <div class="contact-point">
-              <strong>Zone locale</strong>
-              <span>Clermont-Ferrand, Riom, Thiers et les alentours sont les secteurs prioritaires.</span>
-            </div>
-          </div>
-        </aside>
-
-        <div class="contact-form-box reveal-right">
-          <p class="eyebrow">Formulaire de contact</p>
-          <h2>Présentez votre projet.</h2>
-          <p>Vous contactez directement BASALTE-WEB, l’activité indépendante d’Arnaud BLANC basée à Durtol (Puy-de-Dôme, 63). Notre domaine officiel est <a href="https://www.basalte-web.fr/">www.basalte-web.fr</a>.</p>
-          <p class="lead">
-            Plus votre demande est précise, plus la réponse pourra être utile.
-          </p>
-
-          <aside id="starter-candidature" hidden style="margin:18px 0;padding:18px;border:1px solid rgba(167,214,74,.55);border-radius:16px;background:rgba(141,182,63,.09)">
-            <p class="eyebrow">BASALTE STARTER · 99,90 €</p>
-            <p><strong>Votre candidature au coup de pouce entrepreneurs.</strong></p>
-            <p>Indiquez dans le message votre SIRET, la date de création de votre entreprise et votre activité. Le tarif s’applique après vérification de votre éligibilité et dans la limite des 10 premières candidatures acceptées. Hébergement et nom de domaine non inclus.</p>
-            <p><a href="offres.html#starter" style="text-decoration:underline">Relire toutes les conditions de l’offre</a></p>
-          </aside>
-
-          <form data-bw-source="contact" class="contact-form" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
+  </noscript><header class="bwTop">
+<div class="bwShell">
+  <a class="bwLogo" href="/index.html" aria-label="Basalte Web, accueil"><span><img src="/assets/images/logobasaltenoir.webp" alt="" width="100" height="100"></span><b>BASALTE<span>WEB</span></b></a>
+  <div class="bwMain" role="navigation" aria-label="Navigation principale">
+   <a href="/index.html">Accueil</a><a href="/exemples.html">Démos</a><a href="/realisations.html">Réalisations</a><a href="/offres.html">Solutions</a>
+   <details class="bwSub"><summary>Le studio<svg viewBox="0 0 18 18" aria-hidden="true"><path d="m4 7 5 5 5-5"/></svg></summary><div>
+   <a href="/a-propos.html">À propos</a><a href="/secteurs.html">Secteurs d’intervention</a><a href="/ai-ready.html">AI-Ready</a><a href="/faq.html">Questions fréquentes</a>
+   </div></details><a href="/contact.html" aria-current="page">Contact</a>
+  </div>
+  <div class="bwActions"><a href="/devis.html" class="bwQuote"><span>Demander un devis</span><span>Devis gratuit</span></a>
+  <details class="bwDrawer">
+   <summary aria-label="Menu"><span>Menu</span><i></i></summary>
+   <div role="navigation" aria-label="Menu du site" class="bwDrawerBody">
+   <a href="/index.html">Accueil</a><a href="/exemples.html">Démos par métier</a><a href="/realisations.html">Nos réalisations</a><a href="/offres.html">Solutions</a><a href="/a-propos.html">À propos</a><a href="/secteurs.html">Secteurs d’intervention</a><a href="/ai-ready.html">AI-Ready</a><a href="/faq.html">Questions fréquentes</a><a href="/contact.html" aria-current="page">Contact</a>
+   <a href="/devis.html">Demander un devis</a><a href="tel:+33670396322">06 70 39 63 22</a>
+   </div>
+  </details></div>
+</div></header>
+<main id="contenu"><section class="shell bf-layout" aria-labelledby="bf-contact">
+ <div class="bf-start">
+ <p class="kicker">Contact</p>
+ <h1 class="title" id="bf-contact">Parlons de <span class="accent">votre site.</span></h1>
+ <p class="lede">Une première idée, une refonte ou une question sur votre projet&nbsp;? Je vous réponds directement.</p>
+ 
+ <div class="bf-person">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+ <span>Arnaud BLANC <small>Durtol · Puy-de-Dôme</small></span></div>
+ <div class="bf-direct">
+ <a href="tel:+33670396322"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 3 2 5-3 2c1.4 3.2 3.8 5.6 7 7l2-3 5 2v3c0 1.2-.8 2-2 2A18 18 0 0 1 3 5c0-1.2.8-2 2-2Z"/></svg>06 70 39 63 22</a>
+ <a href="mailto:basalteweb@gmail.com" data-track="email_direct_contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>basalteweb@gmail.com</a>
+ </div>
+ <a href="devis.html" class="bf-link">Demander un devis gratuit</a>
+ </div>
+ <div class="bf-pane" id="formulaire-contact">
+ <h2 id="contact-start-title" class="bf-head">Votre message</h2>
+ <aside id="starter-candidature" hidden>
+ <strong>Basalte Starter · Premier site</strong>
+ <p>Pour un premier site, si votre entreprise a moins de 12 mois. Ajoutez votre SIRET, la date de création et votre activité dans le message. L’offre est réservée aux 10 premières candidatures acceptées après vérification, hors hébergement et nom de domaine.</p>
+ <a href="offres.html#starter">Consulter les conditions</a>
+ </aside>
+ <form data-bw-source="contact" class="contact-form" action="https://nbaurjdoyfgpqunllkwk.supabase.co/functions/v1/basalte-web-forms" method="POST">
 
 
 
 
             <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-            <input type="text" name="nom" placeholder="Nom / Prénom" required>
-            <input type="email" name="email" placeholder="Email" required>
-
-            <input type="text" name="entreprise" placeholder="Entreprise / activité" class="full">
-
-            <select name="type_projet" required>
-              <option value="">Type de projet</option>
-              <option>Site One Page</option>
-              <option>Site Premium</option>
-              <option>Site Signature</option>
-              <option>Je ne sais pas encore</option>
-            </select>
-
-            <select name="secteur" required>
-              <option value="">Zone concernée</option>
-              <option>Clermont-Ferrand</option>
-              <option>Riom</option>
-              <option>Thiers</option>
-              <option>Puy-de-Dôme / alentours</option>
-              <option>Autre secteur</option>
-            </select>
-
-            <textarea name="message" placeholder="Décrivez votre activité, votre besoin, vos objectifs ou le site que vous imaginez." required></textarea>
-
-            <button disabled  class="btn primary" type="submit">Envoyer ma demande</button>
-          <noscript><p>Activez JavaScript pour envoyer votre demande ou écrivez-nous à <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>.</p></noscript>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container reveal">
-        <div class="section-title">
-          <div>
-            <p class="eyebrow">Quel type de demande ?</p>
-            <h2>Un formulaire pensé pour aller droit au but.</h2>
-          </div>
-          <p>
-            Vous pouvez utiliser cette page pour une création de site, une refonte,
-            une question sur les offres ou une première prise de contact.
-          </p>
-        </div>
-
-        <div class="quote-grid">
-          <article class="testimonial">
-            <div class="quote bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 9v6M9 12h6"/></svg></div>
-            <p>Vous partez de zéro et souhaitez créer une présence professionnelle en ligne.</p>
-            <strong>Création</strong>
-          </article>
-
-          <article class="testimonial">
-            <div class="quote bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 7v5h-5M4 17v-5h5M5 8a8 8 0 0 1 13-3l2 2M4 17l2 2a8 8 0 0 0 13-3"/></svg></div>
-            <p>Vous avez déjà un site, mais il ne reflète plus votre niveau de qualité.</p>
-            <strong>Refonte</strong>
-          </article>
-
-          <article class="testimonial">
-            <div class="quote bw-picto-badge"><svg class="bw-picto" width="18" height="18" style="width:18px;height:18px;max-width:18px;max-height:18px;flex-shrink:0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6 6-2Z"/></svg></div>
-            <p>Vous hésitez entre plusieurs formules et souhaitez être orienté simplement.</p>
-            <strong>Conseil</strong>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container notice-box reveal">
-        <p class="eyebrow">Information utile</p>
-        <h2>Les demandes complètes sont traitées plus efficacement.</h2>
-        <p>
-          Pour gagner du temps, indiquez votre métier, votre zone d’intervention,
-          les services que vous souhaitez mettre en avant et l’objectif principal du site.
-        </p>
-        <p>
-          <strong>Exemple :</strong> présenter votre activité, obtenir plus de demandes de devis,
-          renforcer votre image locale ou remplacer un site existant.
-        </p>
-      </div>
-    </section>
-
-    <section class="form-section">
-      <div class="container">
-        <div class="form-box reveal-right">
-          <div class="section-title">
-            <div>
-              <p class="eyebrow">BASALTE-WEB</p>
-              <h2>Un site doit inspirer confiance avant même le premier échange.</h2>
-            </div>
-            <p>
-              La page contact est le point de départ. Le reste du projet consiste à construire une vitrine claire,
-              moderne et cohérente avec votre métier.
-            </p>
-          </div>
-
-          <div class="hero-actions">
-            <a href="#formulaire-contact" class="btn primary">Remplir le formulaire</a>
-            <a href="exemples.html" class="btn secondary">Voir les exemples</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-grid">
-      <div>
-        <img src="assets/images/logobasaltenoir.webp" alt="Logo BASALTE-WEB">
-        <p>Sites internet professionnels pour artisans, commerçants et indépendants en Auvergne.</p>
-      </div>
-
-      <div>
-        <h3>Navigation</h3>
-        <div class="footer-links">
-          <a href="index.html">Accueil</a>
-          <a href="offres.html">Offres & Tarifs</a>
-          <a href="exemples.html">Exemples</a>
-        <a href="realisations.html">Nos réalisations</a>
-          <a href="secteurs.html">Secteurs</a>
-          <a href="a-propos.html">À propos</a>
-          <a href="faq.html">FAQ</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </div>
-
-      <div>
-        <h3>Secteurs</h3>
-        <div class="footer-links">
-          <a href="secteurs/clermont-ferrand.html">Clermont-Ferrand</a>
-          <a href="secteurs/riom.html">Riom</a>
-          <a href="secteurs/thiers.html">Thiers</a>
-          <a href="secteurs.html">Et alentours</a>
-        </div>
-      </div>
-
-      <div>
-        <h3>Contact</h3>
-        <div class="footer-links">
-          <span>BASALTE-WEB · Arnaud BLANC</span>
-          <a href="tel:+33670396322">06 70 39 63 22</a>
-          <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>
-          <span>Basé à Durtol (63830), Puy-de-Dôme</span>
-          <span>SIREN : 842 782 724</span>
-          <a href="https://www.basalte-web.fr/">www.basalte-web.fr</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="container legal">
-      <span>© 2026 BASALTE-WEB — Tous droits réservés</span>
-      <span>
-  <a href="mentions-legales.html">Mentions légales</a> ·
-  <a href="confidentialite.html">Politique de confidentialité</a> ·
-  <a href="cgv.html">CGV</a>
-</span>
-    </div>
-  </footer>
-
-  <script>
-    const burger = document.getElementById("burger");
-    const menu = document.getElementById("menu");
-    if(burger && menu){
-      burger.addEventListener("click", () => menu.classList.toggle("open"));
-    }
-
-    const reveals = document.querySelectorAll(".reveal, .reveal-left, .reveal-right");
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if(entry.isIntersecting){
-          entry.target.classList.add("is-visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
-
-    reveals.forEach(el => revealObserver.observe(el));
-  </script>
-  <script>
-    (function(){
-      if(new URLSearchParams(location.search).get("offre") !== "starter") return;
-      var form=document.querySelector('form[data-bw-source="contact"]');
-      var intro=document.getElementById("starter-candidature");
-      if(!form || !intro) return;
-      intro.hidden=false;
-      form.elements.type_projet.value="Site One Page";
-      var msg=form.elements.message;
-      if(!msg.value.trim()) msg.value="Candidature BASALTE STARTER — 99,90 €\nSIRET : \nDate de création : \nActivité : \nPrésentation du projet : ";
-      msg.setAttribute("aria-label","Candidature Basalte Starter : SIRET, date de création, activité et projet");
-      form.querySelector('button[type="submit"]').textContent="Envoyer ma candidature";
-    })();
-  </script>
-  <script src="/assets/js/bw-forms.js?v=2.3"></script>
-</body>
-</html>
+ <div class="bf-grid">
+ <label>Nom et prénom<input type="text" name="nom" autocomplete="name" required></label>
+ <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
+ <label class="bf-wide"><span>Entreprise ou activité <small>(facultatif)</small></span><input type="text" name="entreprise" autocomplete="organization"></label>
+ <label>Type de projet<select name="type_projet" required>
+<option value="">Type de projet</option>
+<option>Site One Page</option>
+<option>Site Premium</option>
+<option>Site Signature</option>
+<option>Je ne sais pas encore</option>
+</select></label>
+ <label>Zone concernée<select name="secteur" required>
+<option value="">Zone concernée</option>
+<option>Clermont-Ferrand</option>
+<option>Riom</option>
+<option>Thiers</option>
+<option>Puy-de-Dôme / alentours</option>
+<option>Autre secteur</option>
+</select></label>
+ <label class="bf-wide">Votre projet<textarea name="message" rows="4" placeholder="Que devraient pouvoir faire vos clients sur votre site ?" required></textarea></label>
+ </div>
+ <p class="bf-note">Je me sers de ces informations pour étudier votre demande et vous répondre. <a href="confidentialite.html">Confidentialité</a></p>
+ <button disabled class="btn primary" type="submit">Envoyer ma demande</button>
+ <noscript><p>Activez JavaScript ou écrivez-moi à <a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a>.</p></noscript>
+ </form>
+ </div>
+</section>
+</main><footer class="bwFoot">
+<div class="shell"><div class="footCols"><div><a class="bwLogo" href="/index.html" aria-label="Basalte Web, accueil"><span><img src="/assets/images/logobasaltenoir.webp" alt="" width="100" height="100" loading="lazy"></span><b>BASALTE<span>WEB</span></b></a>
+<p>Création et refonte de sites vitrines pour les professionnels du Puy-de-Dôme.</p></div>
+<div><strong>Le studio</strong><a href="/exemples.html">Démos par métier</a><a href="/realisations.html">Réalisations</a><a href="/offres.html">Nos solutions</a><a href="/offres.html#starter">Basalte Starter</a><a href="/a-propos.html">À propos</a><a href="/faq.html">Questions fréquentes</a></div>
+<div><strong>En Auvergne</strong><a href="/secteurs/clermont-ferrand.html">Clermont-Ferrand</a><a href="/secteurs/riom.html">Riom</a><a href="/secteurs/thiers.html">Thiers</a><a href="/secteurs.html">Tous les secteurs</a><a href="/ai-ready.html">AI-Ready</a></div>
+<div><strong>Arnaud BLANC · Durtol</strong><a href="tel:+33670396322">06 70 39 63 22</a><a href="mailto:basalteweb@gmail.com">basalteweb@gmail.com</a><a href="/contact.html">Me contacter</a><a href="/devis.html" class="accent">Demander un devis gratuit</a></div></div>
+<div class="footLegal"><span>© 2026 Basalte Web · Arnaud BLANC EI · SIREN 842 782 724</span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a></div></div>
+</footer>
+<script src="/assets/js/navigation.js"></script><script src="/assets/studio/forms.js"></script><script src="/assets/js/bw-forms.js?v=2.3"></script></body></html>
