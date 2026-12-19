@@ -4,7 +4,7 @@
 .rf-intro{grid-area:intro;align-self:end}
 .rf-intro .title{font-size:clamp(3.2rem,6.6vw,6.9rem);line-height:.99;letter-spacing:-.065em}
 .rf-intro .accent{display:block}
-.rf-intro .lede{max-width:39ch;color:#d4d7cf;text-wrap:pretty}
+.rf-intro .lede{max-width:41ch;color:#d4d7cf;text-wrap:pretty}
 .rf-actions{grid-area:links;align-self:start;gap:19px 24px}
 .rf-actions .lineLink span{padding-left:4px}
 .rf-pair{grid-area:pair;align-self:center;justify-self:center;width:min(100%,615px);text-align:center;min-width:0}
@@ -21,17 +21,47 @@
 .rf-zoom svg,.rf-close svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .rf-zoom svg{position:absolute;width:34px;height:34px;bottom:4%;right:7%;border-radius:100%;color:#fff;background:#101210d9;padding:7px;box-shadow:0 1px 5px #0005;transition:background .16s,color .16s}
 .rf-zoom:is(:focus-visible,:hover) svg{background:var(--lime);color:#121611}
-.rf-past{font:18px/1.49 Arial,sans-serif;background:#f6f3f1;color:#484045;text-align:center;overflow:hidden}
-.rf-letter{font:italic 700 48px/1 Georgia,serif;color:#71344b;background:linear-gradient(#fff,#e3d3d9);padding:29px 0 21px;text-shadow:1px 1px white}
-.rf-letter small{display:block;text-transform:uppercase;letter-spacing:1px;margin-top:10px;font:13px Arial,sans-serif}
-.rf-oldnav{display:flex;justify-content:space-evenly;background:linear-gradient(#984c6c,#672d45);font:bold 15px/45px Arial,sans-serif;color:white}
-.rf-oldnav b{text-decoration:underline}
-.rf-oldbody{min-height:650px;padding:24px 23px;text-align:left;background:white;margin:0 9px;border-inline:1px solid #e3d7dd}
-.rf-oldbody b{font:bold 25px/1.3 Georgia,serif;color:#74334c;display:block;text-align:center}
-.rf-oldbody p{margin:13px 0;line-height:1.38}
-.rf-oldbody img{display:block;margin:18px auto;width:100%;object-fit:cover;object-position:50% 52%;border:5px solid white;box-shadow:0 0 0 1px #c9c4c6,1px 3px 6px #0002}
-.rf-oldbody div,.rf-oldbody u{color:#78374d;text-decoration:underline;font-weight:bold}
-.rf-oldbody div{margin:10px 0}
+/* The period styling stays inside the fictional old site. */
+.rf-past{font:14px/1.26 Verdana,Arial,sans-serif;color:#301736;background-color:#c3a3db;background-image:radial-gradient(ellipse at 50% 50%,#f1e4ff 8%,transparent 10%),repeating-linear-gradient(45deg,#70307d26 0 2px,transparent 2px 11px),repeating-linear-gradient(-45deg,#70307d26 0 2px,transparent 2px 11px);background-size:16px 16px;overflow:hidden;padding:18px 12px;text-align:center}
+.az-frame{background:#fffcff;border:3px ridge #bc8ecb;box-shadow:3px 4px 5px #36184ba8}
+.az-banner{position:relative;display:grid;align-content:center;justify-items:center;gap:8px;height:107px;padding-left:49px;isolation:isolate;color:#fff;background:radial-gradient(ellipse at 35% 20%,#f2b1f8,transparent 60%),linear-gradient(154deg,#3b0b56,#a840a8 39%,#6a187d 76%,#c776c9);border-bottom:3px ridge #d396e2;overflow:hidden}
+.az-banner:before,.az-banner:after{content:"";position:absolute;inset:auto -27% 8px 13%;height:102px;transform:rotate(-8deg);border-bottom:7px double #f09deb99;border-radius:50%;z-index:-1}
+.az-banner:after{inset:-64px 32% auto -42%;transform:rotate(-18deg)}
+.az-sign{font:italic 700 51px/.96 'Times New Roman',serif;letter-spacing:-3px;white-space:nowrap;transform:rotate(-3deg) translateY(-2px);text-shadow:1px 1px #fff,2px 3px #8e187b,4px 5px 1px #3a083c,0 0 8px #fbc0ff}
+.az-line{font:bold 12px/1.2 Arial,sans-serif;letter-spacing:3.8px;color:#ffefb2;text-shadow:1px 1px #231228}
+.az-scissors{position:absolute;width:66px;left:4px;top:15px;filter:drop-shadow(2px 2px 2px #370235cc)}
+.az-spark{position:absolute;right:9px;top:1px;font-size:23px;color:#fff8bc;text-shadow:-11px 58px 1px #fff,-254px 7px 0 #fff4bc,1px 1px 6px #fff}
+.az-ribbon,.az-bottom{font:bold 14px/28px 'Times New Roman',serif;letter-spacing:.3px;background:#520660;color:#fff7bb;text-align:center}
+.az-columns{display:grid;grid-template-columns:115px minmax(0,1fr);height:529px;border-block:2px solid #aa70bc}
+.az-sidebar{background:linear-gradient(90deg,#d9baea,#f3e5ff 50%,#cdacd9);border-right:3px ridge #b67bc6;padding:6px 5px}
+.az-title{color:#fff;font:bold italic 18px/26px Georgia,serif;background:linear-gradient(#a950b4,#590866);text-shadow:1px 1px 1px #25052b;border:2px outset #b77ac6}
+.az-menu{display:grid;gap:5px;margin:7px 0 12px}
+.az-menu button{position:relative;display:block;width:100%;height:33px;padding-left:6px;font:bold 13px/1 Arial,sans-serif;color:#311045;letter-spacing:-.3px;background:linear-gradient(#fff 0%,#edcbff 42%,#c188d6 51%,#eac2ff);border:2px outset #ebc7ff;border-radius:6px;text-shadow:1px 1px 1px #fffdff;box-shadow:1px 1px 1px #694777}
+.az-menu button:before{content:"";position:absolute;left:4px;top:10px;border:5px solid transparent;border-left:5px solid #751384}
+.az-menu button:is(:hover,[aria-pressed=true]){border-style:inset;background:linear-gradient(#df9ace,#fff7fe 52%,#f298c8);color:#82002e}
+.az-hours{background:#fffafa;border:1px solid #aa6aad;font:13px/1.28 Arial,sans-serif;padding-bottom:8px}
+.az-hours .az-title{margin-bottom:7px}
+.az-hours hr{border:0;border-bottom:1px dotted purple;width:80%}
+.az-count{font:12px/1.15 Arial,sans-serif;margin:12px -2px 0}
+.az-count div{margin:5px auto;display:flex;width:max-content;border:2px inset silver;background:#101010;color:#c5ff76}
+.az-count i{font:bold 17px/23px 'Courier New',monospace;width:15px;text-align:center;border-right:1px solid #666}
+.az-content{padding:9px 10px 0;background:#fffafe;font:14px/1.26 Arial,sans-serif;min-width:0}
+.az-content p{margin:9px 0;text-align:left}
+.az-content b{color:#64105d}
+.az-welcome{font:bold italic 25px/1.1 'Times New Roman',serif;color:#9e146d;text-decoration:underline;margin:0 0 10px;text-shadow:1px 1px #e6bed5}
+.az-picture,.az-montage img{display:block;object-fit:cover;border:4px ridge #dab6db;padding:2px;background:#fff;margin-inline:auto}
+.az-divider{font:14px/1.2 serif;color:#a554a2;margin:7px 0}
+.az-montage{display:flex;justify-content:center;margin:5px 0 1px}
+.az-montage img{border-width:3px}
+.az-link{display:inline-block;font:700 13px/1.22 Arial,sans-serif;text-decoration:underline;color:#0000c0;min-height:32px}
+.az-link:hover{color:#a41651}
+.rf-past button:focus-visible{outline:2px solid #1e1270;outline-offset:1px}
+.az-note{border:1px dashed #b02d8f;background:#ffeffa;margin:5px 0 0;padding:6px 2px 0;font:14px/1.32 'Times New Roman',serif}
+.az-note b{font-size:16px;color:#a00044}
+.az-album{display:grid;gap:9px}
+.az-bottom{font:700 13px/27px Arial,sans-serif;color:white}
+.az-footer{background:#f8e3fc;color:#4e2452;font:11px/1.35 Arial,sans-serif;padding:7px 5px}
+#rf-large .rf-past{pointer-events:auto}
 #rf-dialog{width:min(94vw,420px,calc(48dvh - 45px));max-width:96vw;max-height:98dvh;overflow:auto;border:1px solid #ffffff36;border-radius:20px;padding:12px;background:#131613;color:white;box-shadow:0 16px 75px #0009}
 #rf-dialog::backdrop{background:#040504de;backdrop-filter:blur(8px)}
 html:has(#rf-dialog[open]){overflow:hidden}
@@ -42,7 +72,7 @@ html:has(#rf-dialog[open]){overflow:hidden}
 #rf-large .rf-window{border-radius:10px}
 #rf-dialog .btn{width:100%;min-height:44px;margin-top:10px;padding-block:11px}
 .rf-changes{grid-template-columns: .9fr 1.1fr}
-.rf-changes .btn{margin-top:28px}
+.rf-trials{margin-top:28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}.rf-trials [hidden]{display:none}
 .rf-changes-list{list-style:none;padding:0;counter-reset:gain}
 .rf-changes-list li{position:relative;counter-increment:gain;padding:26px 0 26px clamp(40px,4.5vw,72px);border-top:1px solid var(--line)}
 .rf-changes-list li:last-child{border-bottom:1px solid var(--line)}

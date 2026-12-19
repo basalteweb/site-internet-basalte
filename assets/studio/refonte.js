@@ -34,12 +34,34 @@
    tabs.forEach((tab,i) => tab.setAttribute('aria-pressed',String(i===index)));
    if (stage.firstElementChild) resize.unobserve(stage.firstElementChild);
    const screen = views[index].cloneNode(true);
+   const old = index === 0;
+   stage.toggleAttribute('inert', !old);
+   stage.setAttribute('aria-hidden', String(!old));
+   if (old) {
+     screen.removeAttribute('inert');
+     screen.removeAttribute('aria-hidden');
+   }
    stage.replaceChildren(screen);
    fit(screen);
    resize.observe(screen);
  }
  if (typeof lightbox.showModal === 'function') {
-   document.querySelectorAll('.rf-zoom').forEach(button => {
+   const tryOld = document.getElementById('rf-old-try');
+   tryOld.dataset.view = '0';
+   stage.addEventListener('click', event => {
+     const next = event.target.closest('button[data-old]');
+     if (!next) return;
+     const page = next.dataset.old;
+     for (const panel of stage.querySelectorAll('[data-old-page]')) {
+       panel.hidden = panel.dataset.oldPage !== page;
+     }
+     for (const link of stage.querySelectorAll('.az-menu button')) {
+       const active = link.dataset.old === page;
+       link.setAttribute('aria-pressed', String(active));
+       if (active && next.classList.contains('az-link')) link.focus({preventScroll:true});
+     }
+   });
+   document.querySelectorAll('.rf-zoom, #rf-old-try').forEach(button => {
      button.hidden = false;
      button.addEventListener('click', () => {
        lightbox.showModal();
