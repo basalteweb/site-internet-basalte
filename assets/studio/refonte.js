@@ -27,10 +27,14 @@
  }
  const resize = new ResizeObserver(items => items.forEach(item => fit(item.target)));
  views.forEach(box => {fit(box);resize.observe(box)});
+ const openLinks = document.querySelectorAll('.rf-sample .rf-open');
+ const openSite = document.getElementById('rf-open');
  const lightbox = document.getElementById('rf-dialog');
  const stage = document.getElementById('rf-large');
  const tabs = Array.from(lightbox.querySelectorAll('[data-choice]'));
  function show(index) {
+   openSite.href = openLinks[index].href;
+   openSite.firstElementChild.textContent = openLinks[index].getAttribute('aria-label');
    tabs.forEach((tab,i) => tab.setAttribute('aria-pressed',String(i===index)));
    if (stage.firstElementChild) resize.unobserve(stage.firstElementChild);
    const screen = views[index].cloneNode(true);
@@ -46,12 +50,11 @@
    resize.observe(screen);
  }
  if (typeof lightbox.showModal === 'function') {
-   const tryOld = document.getElementById('rf-old-try');
-   tryOld.dataset.view = '0';
    stage.addEventListener('click', event => {
      const next = event.target.closest('button[data-old]');
      if (!next) return;
      const page = next.dataset.old;
+     openSite.hash = page === 'debut' ? '' : page;
      for (const panel of stage.querySelectorAll('[data-old-page]')) {
        panel.hidden = panel.dataset.oldPage !== page;
      }
@@ -61,7 +64,7 @@
        if (active && next.classList.contains('az-link')) link.focus({preventScroll:true});
      }
    });
-   document.querySelectorAll('.rf-zoom, #rf-old-try').forEach(button => {
+   document.querySelectorAll('.rf-zoom').forEach(button => {
      button.hidden = false;
      button.addEventListener('click', () => {
        lightbox.showModal();

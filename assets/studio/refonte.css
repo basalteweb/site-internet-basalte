@@ -6,20 +6,36 @@
 .rf-intro .accent{display:block}
 .rf-intro .lede{max-width:41ch;color:#d4d7cf;text-wrap:pretty}
 .rf-actions{grid-area:links;align-self:start;gap:19px 24px}
-.rf-actions .lineLink span{padding-left:4px}
+
 .rf-pair{grid-area:pair;align-self:center;justify-self:center;width:min(100%,615px);text-align:center;min-width:0}
 .rf-examples{display:grid;grid-template-columns:minmax(0,1fr) 12% minmax(0,1fr);align-items:center}
 .rf-arrow{width:77%;justify-self:center;color:var(--lime);filter:drop-shadow(0 3px 6px #000b)}
 .rf-tag{font:700 clamp(1.06rem,1.52vw,1.36rem)/1.2 var(--font);letter-spacing:-.03em;margin-bottom:16px}
-.rf-pair figcaption{font-size:.84rem;margin-top:24px;color:#d0d5cc}
+.rf-pair figcaption{font-size:.84rem;margin-top:9px;color:#d0d5cc}
 .rf-device{position:relative;background:linear-gradient(123deg,#b2b4b1,#3b3e40 12%,#8c8f89 38%,#26292b 68%,#929692);border-radius:14% / 7.3%;padding:3.3%;box-shadow:0 12px 27px #000a,inset 0 0 0 1px #ffffff57}
 .rf-device::before{content:'';position:absolute;inset:.8% 1.4%;border-radius:13.6% / 7%;background:#070807}
 .rf-window{position:relative;overflow:hidden;aspect-ratio:1/2;width:100%;border-radius:11.2% / 5.6%;container-type:inline-size;background:#372329}
 .rf-art{display:block;width:390px;height:780px;border:0;pointer-events:none;transform-origin:top left;transform:scale(var(--rf-scale,.46))}
 .rf-current{background:#28151a url('/assets/images/demo-coiffeur-hero.webp') 80% 30%/cover}
-.rf-zoom{position:absolute;inset:0;width:100%;height:100%;border-radius:14% / 7.3%;cursor:zoom-in}
+
+.rf-sample{position:relative;min-width:0}
+.rf-open{display:flex;align-items:center;justify-content:center;gap:.35em;min-height:44px;margin-top:8px;font-size:clamp(.77rem,1.46vw,1rem);line-height:1.28;font-weight:700;letter-spacing:-.02em;color:white}
+.rf-open svg{width:1em;height:1em;flex:none;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.rf-open span{display:block;border-bottom:1px solid #ffffff80;padding-block:3px}
+.rf-open:before{content:'';position:absolute;inset:0;z-index:1}
+.rf-open:hover,.rf-open:focus-visible{color:var(--lime)}
+.rf-open:focus-visible span{outline:2px solid currentColor;outline-offset:3px}
+.rf-sample:has(.rf-open:focus-visible) .rf-device{outline:3px solid var(--lime);outline-offset:3px}
+.rf-zoom{position:absolute;z-index:2;bottom:2.5%;right:5%;width:44px;height:44px;border-radius:100%;cursor:zoom-in}
+@media(max-width:760px){.rf-open{margin-top:4px;font-size:clamp(.72rem,3.38vw,.95rem);gap:.22em}}
+@media(max-width:460px),(min-width:761px) and (max-width:835px){
+ .rf-open{font-size:clamp(.85rem,3.8vw,.94rem);gap:.32em}
+ .rf-open b{display:none}
+ .rf-open span:first-letter{text-transform:uppercase}
+}
+
 .rf-zoom svg,.rf-close svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-.rf-zoom svg{position:absolute;width:34px;height:34px;bottom:4%;right:7%;border-radius:100%;color:#fff;background:#101210d9;padding:7px;box-shadow:0 1px 5px #0005;transition:background .16s,color .16s}
+.rf-zoom svg{display:block;margin:auto;width:34px;height:34px;border-radius:100%;color:#fff;background:#101210d9;padding:7px;box-shadow:0 1px 5px #0005;transition:background .16s,color .16s}
 .rf-zoom:is(:focus-visible,:hover) svg{background:var(--lime);color:#121611}
 /* The period styling stays inside the fictional old site. */
 .rf-past{font:14px/1.26 Verdana,Arial,sans-serif;color:#301736;background-color:#c3a3db;background-image:radial-gradient(ellipse at 50% 50%,#f1e4ff 8%,transparent 10%),repeating-linear-gradient(45deg,#70307d26 0 2px,transparent 2px 11px),repeating-linear-gradient(-45deg,#70307d26 0 2px,transparent 2px 11px);background-size:16px 16px;overflow:hidden;padding:18px 12px;text-align:center}
@@ -36,9 +52,9 @@
 .az-sidebar{background:linear-gradient(90deg,#d9baea,#f3e5ff 50%,#cdacd9);border-right:3px ridge #b67bc6;padding:6px 5px}
 .az-title{color:#fff;font:bold italic 18px/26px Georgia,serif;background:linear-gradient(#a950b4,#590866);text-shadow:1px 1px 1px #25052b;border:2px outset #b77ac6}
 .az-menu{display:grid;gap:5px;margin:7px 0 12px}
-.az-menu button{position:relative;display:block;width:100%;height:33px;padding-left:6px;font:bold 13px/1 Arial,sans-serif;color:#311045;letter-spacing:-.3px;background:linear-gradient(#fff 0%,#edcbff 42%,#c188d6 51%,#eac2ff);border:2px outset #ebc7ff;border-radius:6px;text-shadow:1px 1px 1px #fffdff;box-shadow:1px 1px 1px #694777}
-.az-menu button:before{content:"";position:absolute;left:4px;top:10px;border:5px solid transparent;border-left:5px solid #751384}
-.az-menu button:is(:hover,[aria-pressed=true]){border-style:inset;background:linear-gradient(#df9ace,#fff7fe 52%,#f298c8);color:#82002e}
+.az-menu :is(button,a){position:relative;display:block;width:100%;height:33px;padding-left:6px;font:bold 13px/1 Arial,sans-serif;color:#311045;letter-spacing:-.3px;background:linear-gradient(#fff 0%,#edcbff 42%,#c188d6 51%,#eac2ff);border:2px outset #ebc7ff;border-radius:6px;text-shadow:1px 1px 1px #fffdff;box-shadow:1px 1px 1px #694777}
+.az-menu :is(button,a):before{content:"";position:absolute;left:4px;top:10px;border:5px solid transparent;border-left:5px solid #751384}
+.az-menu :is(button,a):is(:hover,[aria-pressed=true]){border-style:inset;background:linear-gradient(#df9ace,#fff7fe 52%,#f298c8);color:#82002e}
 .az-hours{background:#fffafa;border:1px solid #aa6aad;font:13px/1.28 Arial,sans-serif;padding-bottom:8px}
 .az-hours .az-title{margin-bottom:7px}
 .az-hours hr{border:0;border-bottom:1px dotted purple;width:80%}
@@ -72,7 +88,7 @@ html:has(#rf-dialog[open]){overflow:hidden}
 #rf-large .rf-window{border-radius:10px}
 #rf-dialog .btn{width:100%;min-height:44px;margin-top:10px;padding-block:11px}
 .rf-changes{grid-template-columns: .9fr 1.1fr}
-.rf-trials{margin-top:28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}.rf-trials [hidden]{display:none}
+.rf-trials{margin-top:28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .rf-changes-list{list-style:none;padding:0;counter-reset:gain}
 .rf-changes-list li{position:relative;counter-increment:gain;padding:26px 0 26px clamp(40px,4.5vw,72px);border-top:1px solid var(--line)}
 .rf-changes-list li:last-child{border-bottom:1px solid var(--line)}
@@ -86,7 +102,7 @@ html:has(#rf-dialog[open]){overflow:hidden}
  .rf-intro .lede{font-size:1rem}
  .rf-actions{margin-top:22px}
  .rf-actions .btn{padding-inline:19px}
- .rf-zoom svg{width:29px;height:29px;padding:5px}
+ .rf-zoom svg{width:29px;height:29px;padding:5px}.rf-zoom{right:2%;bottom:1.2%}
 }
 @media(max-width:760px){
  .rf-layout{display:flex;flex-direction:column;align-items:center;padding-block:32px 38px}
@@ -99,10 +115,10 @@ html:has(#rf-dialog[open]){overflow:hidden}
  .rf-intro .lede{margin-inline:auto;font-size:clamp(.925rem,3.83vw,1.08rem);line-height:1.54;max-width:42ch;text-wrap:balance}
  .rf-pair{width:min(100%,465px);margin-top:24px}
  .rf-tag{font-size:1.02rem;margin-bottom:10px}
- .rf-pair figcaption{margin-top:15px;font-size:.78rem}
+ .rf-pair figcaption{margin-top:4px;font-size:.78rem}
  .rf-actions{justify-content:center;width:100%;gap:16px;margin-top:19px}
  .rf-actions .btn{width:min(100%,375px)}
- .rf-actions .lineLink{font-size:.91rem}
+
  .rf-changes{grid-template-columns:100%;gap:32px}
  .rf-changes-list li{padding-block:21px}
  .rf-changes-list li:before{top:22px}

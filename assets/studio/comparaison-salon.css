@@ -1,0 +1,24 @@
+@font-face{font-family:BwDemo;src:url('/assets/fonts/basalte-demos/Manrope_700Bold.woff') format('woff');font-weight:700;font-display:swap}
+html.bw-comparing{--bw-height:66px;scroll-padding-top:var(--bw-height)}
+.bw-duo{position:sticky;top:0;z-index:10;min-height:var(--bw-height);padding:7px 4.5%;display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;color:#fff;background:#0b0d0c;border-bottom:1px solid #fff3;font:700 15px/1.25 BwDemo,Arial,sans-serif}
+.bw-duo a{display:flex;align-items:center;justify-content:center;min-height:44px;gap:9px;color:inherit;text-decoration:none}
+.bw-duo a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.bw-duo a:hover:not([aria-current]){color:#c2f66a}
+.bw-duo .bw-back{justify-self:start}
+.bw-duo .bw-project{justify-self:end;color:#c2f66a}
+.bw-versions{display:flex;background:#252824;padding:3px;border-radius:10px}
+.bw-versions a{min-width:110px;padding:0 12px;border-radius:7px}
+.bw-versions [aria-current]{background:#c2f66a;color:#10120f}
+.bw-comparing .hero{min-height:max(680px,calc(100svh - var(--bw-height)))}
+.bw-comparing .editorial figure{top:calc(var(--bw-height) + 1.5rem)}
+@media(max-width:760px){
+ html.bw-comparing{--bw-height:60px}
+ .bw-duo{display:flex;justify-content:space-between;font-size:14px;padding:4px max(12px,4vw);gap:8px}
+ .bw-duo .bw-back{gap:6px}
+ .bw-duo .bw-project{display:none}
+ .bw-versions a{min-width:clamp(72px,21vw,100px)}
+ .bw-comparing .hero{min-height:max(650px,calc(100svh - var(--bw-height)))}
+ .bw-comparing .editorial figure{top:auto}
+}
+@media(max-width:355px){.bw-duo{padding-inline:9px;font-size:13px}.bw-versions a{min-width:65px;padding-inline:8px}}
+@media(max-width:820px),(max-aspect-ratio:1/1){.bw-comparing .editorial figure{top:auto}}

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr" class="bw-comparing">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0b0d0c">
+<title>Atelier Éclat en 2006 · Avant la refonte | Démo Basalte Web</title>
+<meta name="description" content="Parcourez le site fictif d’un salon de coiffure en 2006 et comparez-le à sa refonte par Basalte Web.">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="stylesheet" href="/assets/studio/comparaison-salon.css?v=1">
+<link rel="stylesheet" href="/assets/studio/refonte.css?v=2006-2">
+<style>*{box-sizing:border-box}
+body,h1,h2{margin:0}
+body{background:#c3a3db}
+.rf-past{min-height:calc(100vh - var(--bw-height));min-height:calc(100svh - var(--bw-height));padding:clamp(12px,2.7vw,32px) 12px;overflow:visible}
+.az-frame{width:min(100%,800px);margin:auto}
+.az-banner{height:142px}
+.az-sign{font-size:clamp(52px,9vw,78px)}
+.az-scissors{left:10%;width:92px;top:13px}
+.az-spark{right:11%;font-size:32px;top:6px;text-shadow:38px 73px 1px #fff,-23px 36px 0 #fffda9,-454px -7px 0 #fff,1px 1px 7px #fff}
+.az-line{font-size:14px;letter-spacing:6px}
+.az-ribbon{font-size:17px;line-height:32px}
+.az-columns{height:auto;grid-template-columns:clamp(142px,25%,190px) minmax(0,1fr)}
+.az-sidebar{padding:10px}
+.az-menu{gap:6px;margin-block:8px 18px}
+.az-menu a{height:auto;min-height:43px;display:grid;align-items:center;text-decoration:none;font-size:15px}
+.az-menu a:before{top:calc(50% - 5px);left:8px}
+.az-menu a[aria-current]{background:linear-gradient(#df9ace,#fff7fe 52%,#f298c8);color:#82002e;border-style:inset}
+.az-hours{font-size:14px}
+.az-hours hr{margin:6px auto}
+.az-hours b br{display:none}
+.az-hours b{display:inline-block}
+.az-count{font-size:13px;margin:17px auto 4px}
+.az-count i{font-size:20px;line-height:26px;width:18px}
+.az-content [data-rubrique]{scroll-margin-top:330px}
+.az-content{font-size:16px;line-height:1.42;padding:16px clamp(15px,3vw,38px)}
+.az-welcome{font-size:32px;margin:0 0 14px}
+.az-content p{margin:12px 0}
+.az-picture{width:100%;height:auto;max-height:292px}
+#debut .az-picture{height:210px}
+#salon .az-picture{max-height:345px;object-position:50% 35%}
+.az-montage{gap:15px}
+.az-montage img{width:40%;height:100px}
+.az-divider{margin:9px 0}
+.az-note{font-size:16px;margin-top:8px;padding:9px 5px}
+.az-note b{font-size:19px}
+.az-link{font-size:15px;padding:10px 0;min-height:42px}
+.az-note .az-link{padding-bottom:2px;min-height:0}
+.az-album{gap:16px}
+.az-album img{height:196px}
+.az-footer{font-size:12px}
+.rf-past a:focus-visible{outline:2px solid #371753;outline-offset:2px}
+.az-credit{font:700 13px/1.3 Arial,sans-serif;color:#371753;margin:18px auto 0}
+.az-credit a{color:inherit;display:inline-block;padding:8px}
+@media(max-width:710px){
+ .az-banner{height:122px}
+ .az-scissors{width:76px;left:5%}
+ .az-spark{right:5%}
+ .az-hours b br{display:initial}
+ .az-content{font-size:15px}
+ .az-sidebar{padding:7px}
+ .az-menu a{font-size:14px}
+ .az-montage img{width:46%;height:clamp(62px,17vw,108px)}
+}
+@media(max-width:530px){
+ .rf-past{padding:12px 7px}
+ .az-banner{height:105px;padding-left:13vw}
+ .az-sign{font-size:min(12.6vw,57px);letter-spacing:-.05em}
+ .az-line{font-size:clamp(10px,3vw,13px);letter-spacing:.28em}
+ .az-scissors{left:1.5%;width:16vw;max-width:70px;top:50%;transform:translateY(-50%)}
+ .az-spark{right:3%;font-size:20px;top:7px;text-shadow:-10px 62px 1px #fff,-66vw -4px 0 #fff4bc,1px 1px 6px #fff}
+ .az-ribbon{font-size:clamp(12px,3.55vw,16px);letter-spacing:0;line-height:29px}
+ .az-columns{grid-template-columns:30.5% minmax(0,1fr)}
+ .az-title{font-size:17px}
+ .az-sidebar{padding:6px 4px}
+ .az-menu a{min-height:44px;font-size:clamp(12px,3.45vw,15px);padding-left:6px}
+ .az-menu a:before{left:3px;border-width:4px;top:calc(50% - 4px)}
+ .az-content{font-size:15px;line-height:1.34;padding:11px 9px}
+ .az-content p{margin:10px 0}
+ .az-welcome{font-size:25px;margin-bottom:12px}
+ #debut .az-picture{height:clamp(112px,36vw,190px)}
+ .az-album img{height:38vw}
+ .az-montage{gap:4%}
+ .az-link{font-size:14px}
+ .az-hours{font-size:13px}
+ .az-count{font-size:12px;line-height:1.2}
+ .az-count i{font-size:16px;line-height:24px;width:clamp(12px,3.7vw,17px)}
+ .az-note{font-size:15px;padding:8px 3px}
+ .az-note b{font-size:17px}
+}
+@media(max-width:365px){
+ .az-menu a:before{display:none}
+ .az-menu a{padding-left:0}
+ .az-title{font-size:15px}
+ .az-count i{width:11px}
+ .az-content{font-size:14px;padding-inline:7px}
+ .az-hours{font-size:12px}
+}
+</style>
+</head>
+<body>
+<div role="navigation" aria-label="Comparaison des sites d’Atelier Éclat" class="bw-duo">
+ <a href="/refonte.html" class="bw-back">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Comparatif
+ </a>
+ <div class="bw-versions">
+  <a href="/demos/coiffeur-2006.html" data-site="avant" aria-current="page">Avant</a>
+  <a href="/demos/coiffeur.html?refonte=1" data-site="apres">Après</a>
+ </div>
+ <a href="/refonte.html#mon-site" class="bw-project">Parler de ma refonte <span aria-hidden="true">↗</span></a>
+</div>
+
+<main class="rf-past">
+
+        <div class="az-frame">
+         <div class="az-banner">
+          <svg aria-hidden="true" class="az-scissors" viewBox="0 0 84 100" fill="none">
+           <g transform="rotate(-16 42 50)" stroke-linejoin="round">
+            <path d="M37 54 15 3 Q11 9 21 29 L42 58 54 75 58 71 47 49" stroke="#41304f" stroke-width="2" fill="#ece7f1"/>
+            <path d="M44 47 17 9 35 46 53 69" fill="#948799"/>
+            <path d="M48 53 72 3 Q76 12 62 34 L32 72 26 69 37 49" stroke="#41304f" stroke-width="2" fill="white"/>
+            <path d="M44 53 70 9 54 39 29 69" fill="#9793a1"/>
+            <path d="m31 66 8-11 5-1 10 14" stroke="#fff" stroke-width="3"/>
+            <g stroke="#3b2148" stroke-width="10"><circle cx="22" cy="79" r="13"/><circle cx="62" cy="79" r="13"/></g>
+            <g stroke="#fdf2ff" stroke-width="6"><circle cx="22" cy="79" r="13"/><circle cx="62" cy="79" r="13"/></g>
+            <circle cx="42" cy="51" r="5" stroke="#402343" fill="#dbd6d7"/><path d="m40 53 4-4" stroke="#453641"/>
+           </g>
+          </svg>
+          <h1 class="az-sign">Atelier Éclat</h1>
+          <div class="az-line">COIFFURE MIXTE</div>
+          <span class="az-spark" aria-hidden="true">✦</span>
+         </div>
+         <div class="az-ribbon">★ &nbsp; Bienvenue sur notre site Internet ! &nbsp; ★</div>
+         <div class="az-columns">
+          <div class="az-sidebar">
+           <div class="az-title">Menu</div>
+           <div class="az-menu" role="navigation" aria-label="Rubriques du site de 2006">
+            <a href="#debut">Accueil</a>
+            <a href="#salon">Le salon</a>
+            <a href="#services">Prestations</a>
+            <a href="#prix">Nos tarifs</a>
+            <a href="#album">Photos</a>
+            <a href="#contact">Contact</a>
+           </div>
+           <div class="az-hours">
+            <div class="az-title">Horaires</div>
+            <b>Du mardi <br>au vendredi</b><br>9h00 - 19h00
+            <hr>
+            <b>Samedi</b><br>9h00 - 17h00
+           </div>
+           <div class="az-count">Visiteurs<div aria-label="4 128"><i>0</i><i>0</i><i>4</i><i>1</i><i>2</i><i>8</i></div></div>
+          </div>
+          <div class="az-content" aria-live="polite" aria-atomic="true">
+           <div id="debut" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Bienvenue !</h2>
+            <img class="az-picture" src="/assets/images/demo-coiffeur-salon.webp" width="211" height="131" alt="Intérieur du salon de coiffure">
+            <p>Le salon <b>Atelier Éclat</b> est heureux de vous accueillir sur son site Internet.</p>
+            <p>Située à Clermont-Ferrand, notre équipe vous propose coupes, couleurs, mèches et brushings.</p>
+            <div class="az-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+            <div class="az-montage">
+             <img width="91" height="63" src="/assets/images/demo-coiffeur-coupe.webp" alt="Coupe">
+             <img width="91" height="63" src="/assets/images/demo-coiffeur-coloration.webp" alt="Coloration">
+            </div>
+            <a class="az-link" href="#album">Voir notre album photos</a>
+            <div class="az-note"><b>Sur rendez-vous</b><br>Par téléphone uniquement<br><a class="az-link" href="#contact">Cliquez ici pour nous joindre</a></div>
+           </div>
+           <div id="salon" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Le salon</h2>
+            <img class="az-picture" width="211" height="196" src="/assets/images/demo-coiffeur-portrait.webp" alt="La coiffeuse">
+            <p>À Clermont-Ferrand, notre salon de coiffure mixte vous accueille du mardi au samedi dans un cadre chaleureux.</p>
+            <p>Notre équipe est à votre disposition pour vous conseiller.</p>
+            <a class="az-link" href="#services">Voir nos prestations</a>
+           </div>
+           <div id="services" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Prestations</h2>
+            <img class="az-picture" width="211" height="135" src="/assets/images/demo-coiffeur-coupe.webp" alt="Coupe aux ciseaux">
+            <p><b>Coiffure dames et hommes</b></p>
+            <p>Shampooing, coupe, séchage, brushing et mise en plis.</p>
+            <p><b>Coloration</b></p><p>Couleurs, mèches, balayages et soins capillaires.</p>
+            <a class="az-link" href="#prix">Consulter les tarifs</a>
+           </div>
+           <div id="prix" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Nos tarifs</h2>
+            <img class="az-picture" width="211" height="135" src="/assets/images/demo-coiffeur-coloration.webp" alt="Balayage au pinceau">
+            <p>Nos tarifs varient en fonction de la longueur des cheveux et de la prestation demandée.</p>
+            <p><b>Pour connaître le prix d’un balayage, merci de téléphoner au salon.</b></p>
+            <p>La grille complète est à votre disposition à l’accueil du salon.</p>
+            <a class="az-link" href="#contact">Nous contacter</a>
+           </div>
+           <div id="album" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Album photos</h2>
+            <div class="az-album">
+             <img class="az-picture" width="211" height="130" src="/assets/images/demo-coiffeur-salon.webp" alt="Les fauteuils du salon">
+             <img class="az-picture" width="211" height="130" src="/assets/images/demo-coiffeur-coupe.webp" alt="Une coupe">
+             <img class="az-picture" width="211" height="130" src="/assets/images/demo-coiffeur-coloration.webp" alt="Le travail de la couleur">
+            </div>
+            <a class="az-link" href="#debut">Retour à l’accueil</a>
+           </div>
+           <div id="contact" data-rubrique>
+            <h2 tabindex="-1" class="az-welcome">Contact</h2>
+            <p><b>Atelier Éclat</b><br>Clermont-Ferrand (63)</p>
+            <div class="az-note"><b>Prise de rendez-vous par téléphone uniquement</b></div>
+            <p>Merci de nous appeler du mardi au vendredi de 9h à 19h ou le samedi de 9h à 17h.</p>
+            <p>Le salon est fermé le dimanche et le lundi.</p>
+            <div class="az-divider">✦ &nbsp; ✦ &nbsp; ✦</div>
+            <p><i>Exemple fictif. Aucun appel réel.</i></p>
+            <a class="az-link" href="#debut">Retour à l’accueil</a>
+           </div>
+          </div>
+         </div>
+         <div class="az-bottom">Dernière mise à jour le 14/09/2006</div>
+         <div class="az-footer">© Atelier Éclat 2006 · Tous droits réservés<br>Site optimisé pour un affichage en 800 × 600</div>
+        </div>
+       
+<p class="az-credit">Démo fictive · Basalte Web<br><a href="/refonte.html#mon-site">Parler de ma refonte ↗</a></p>
+</main>
+<script>
+(() => {
+ const pages = Array.from(document.querySelectorAll('[data-rubrique]'));
+ const menu = document.querySelectorAll('.az-menu a');
+ const next = document.querySelector('[data-site="apres"]');
+ const destinations = new Map([
+   ['salon','atelier'], ['album','atelier'], ['services','prestations'],
+   ['prix','prestations'], ['contact','horaires']
+ ]);
+ function navigate(moveFocus) {
+   const current = pages.find(page => '#'+page.id === location.hash) || pages[0];
+   for (const page of pages) page.hidden = page !== current;
+   for (const item of menu) {
+     if (item.hash === '#'+current.id) item.setAttribute('aria-current','page');
+     else item.removeAttribute('aria-current');
+   }
+   next.hash = destinations.get(current.id) || '';
+   if (moveFocus) current.querySelector('h2').focus({preventScroll:true});
+   window.scrollTo(0,0);
+ }
+ navigate(false);
+ window.addEventListener('hashchange', () => navigate(true));
+})();
+</script>
+</body>
+</html>
